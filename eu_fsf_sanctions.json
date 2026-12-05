@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T02:45:04.988098+00:00",
+  "generated_at": "2026-12-05T10:00:39.131890+00:00",
   "items": [
     {
       "name": "OJSC EHMZ named after N. D. Zelinsky",
@@ -14010,12 +14010,6 @@
       "schema": "Person",
       "sanctions": "UKR - 2022/878 (OJ L153) - 2022-06-03",
       "aliases": "German Nikolajevitj KULEMIN;Герман Николаевич КУЛЕМИН"
-    },
-    {
-      "name": "Mikhail Nikolaevich KUSHAKOV",
-      "schema": "Person",
-      "sanctions": "UKR - 2023/1765 (OJ L226) - 2022-04-08",
-      "aliases": "Michail Nikolajevitj KUSJAKOV;Михаил Николаевич КУШАКОВ;Михайло Миколайович КУШАКОВ"
     },
     {
       "name": "Marina Nikolaevna ZHEYNOVA",
@@ -28512,6 +28506,12 @@
       "schema": "Person",
       "sanctions": "IRN - 2023/2196 (OJ L17102023) - 2023-10-17;IRN - 2025/1982 (OJ L202501982) - 2025-09-29",
       "aliases": "Mehrdada Akhlaghi Ketabachi;مهرداد اخلاقی کتابچی"
+    },
+    {
+      "name": "Mikhail Nikolaevich KUSHAKOV",
+      "schema": "Person",
+      "sanctions": "UKR - 2023/1765 (OJ L226) - 2022-04-08",
+      "aliases": "Michail Nikolajevitj KUSJAKOV;Михаил Николаевич КУШАКОВ;Михайло Миколайович КУШАКОВ"
     },
     {
       "name": "Bassam AL HASSAN",
