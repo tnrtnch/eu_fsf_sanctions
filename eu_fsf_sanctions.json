@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T09:44:11.706672+00:00",
+  "generated_at": "2026-12-07T10:50:45.299576+00:00",
   "items": [
     {
       "name": "OJSC EHMZ named after N. D. Zelinsky",
@@ -11396,6 +11396,12 @@
       "aliases": "Russian: Открытое Акционерное Общество “ОБОРОНТЕСТ”"
     },
     {
+      "name": "ISLAMIC STATE IN THE GREATER SAHARA (ISGS)",
+      "schema": "Organization",
+      "sanctions": "TAQA - 2020/288 (OJ L61) - 2020-02-23",
+      "aliases": "ISIS in the Greater Sahara;ISIS in the Greater Sahel;ISIS in the Islamic Sahel;Islamic State in Iraq and Syria – Greater Sahara (ISIS-GS);Islamic State of Iraq and Syria – Greater Sahara (ISIS-GS);Islamic State of Iraq and the Levant - Greater Sahara (ISIL-GS);Islamic State of the Greater Sahel"
+    },
+    {
       "name": "JSC NPO Elektromechaniki",
       "schema": "Organization",
       "sanctions": "UKR - 2024/753 (OJ L23022024) - 2024-02-23",
@@ -19398,12 +19404,6 @@
       "schema": "Person",
       "sanctions": "SYR - 2024/1517 (OJ L28052024) - 2012-01-23",
       "aliases": "رمضان محمود رمضان"
-    },
-    {
-      "name": "ISLAMIC STATE IN THE GREATER SAHARA (ISGS)",
-      "schema": "Organization",
-      "sanctions": "TAQA - 2020/288 (OJ L61) - 2020-02-23",
-      "aliases": "ISIS in the Greater Sahara;ISIS in the Greater Sahel;ISIS in the Islamic Sahel;Islamic State in Iraq and Syria – Greater Sahara (ISIS-GS);Islamic State of Iraq and Syria – Greater Sahara (ISIS-GS);Islamic State of Iraq and the Levant - Greater Sahara (ISIL-GS);Islamic State of the Greater Sahel"
     },
     {
       "name": "Igor Yurievich ANTIPOV",
