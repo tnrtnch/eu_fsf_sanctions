@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T16:13:29.685732+00:00",
+  "generated_at": "2026-12-11T17:27:36.012954+00:00",
   "items": [
     {
       "name": "OJSC EHMZ named after N. D. Zelinsky",
@@ -162,6 +162,12 @@
       "schema": "Person",
       "sanctions": "AFG - 2017/404 (OJ L63) - 2001-02-23",
       "aliases": "Janan Agha"
+    },
+    {
+      "name": "Limited Liability Company MORSKOY STANDARD",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": ""
     },
     {
       "name": "Nizhny Novgorod Sokol Aircraft Plant",
@@ -420,6 +426,12 @@
       "schema": "Organization",
       "sanctions": "CYB - 2026/2550 (OJ L202602550) - 2026-11-16",
       "aliases": "05716nnm;Nnm05716;NoName057;NoName057(16)"
+    },
+    {
+      "name": "Limited Liability Company Kord-Bunker",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": ""
     },
     {
       "name": "Syrian Company for Information Technology",
@@ -1022,6 +1034,12 @@
       "aliases": "TPD;Tous Pour la Paix et le développement"
     },
     {
+      "name": "FSUE 18th Central Research Institute of the Ministry of Defence of the Russian Federation",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": "FGUP 18 TsNII MO RF;FSUE 18 Central Research Institute;Federal State Unitary Enterprise 18th Central Research Institute of the Ministry of Defence of the Russian Federation;ФГУП 18 ЦНИИ МО РФ;Федеральное Государственное Унитарное Предприятие 18 Центральный Научно-Исследовательский Институт Министерства Обороны Российской Федерации"
+    },
+    {
       "name": "185th Center for Combat Use and Combat Purpose of the Aerospace Forces “Ashuluk”",
       "schema": "Organization",
       "sanctions": "UKR - 2024/753 (OJ L23022024) - 2024-02-23",
@@ -1067,6 +1085,12 @@
       "name": "Mohammad-Kazem BAHRAMI",
       "schema": "Person",
       "sanctions": "IRN - 2022/592 (OJ L114) - 2011-10-10",
+      "aliases": ""
+    },
+    {
+      "name": "Alacritas Shipping FZE",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
       "aliases": ""
     },
     {
@@ -1224,6 +1248,12 @@
       "schema": "Organization",
       "sanctions": "HR - 2024/417 (OJ L29012024) - 2024-01-29",
       "aliases": "Biztonságos Internet Liga;Lega għal Internet Sikur;Liga Bezpiecznego Internetu;Liga bezpečného internetu;Liga da Internet Segura;Liga für ein sicheres Internet;Liga pentru un internet sigur;Liga por un Internet Seguro;Liga za siguran internet;Ligan för ett säkert internet;Lige za varen internet;Ligue pour un internet sûr;Saugaus interneto lyga;Turvalise Interneti Liiga;Turvallinen internet-järjestö;an Léig um Idirlíon Sábháilte;Лига безопасного интернета;Лигата за безопасен интернет"
+    },
+    {
+      "name": "LLC IONOS",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": "ООО ИОНОС"
     },
     {
       "name": "Zhanna Vladimirovna BATURITSKAYA",
@@ -1952,6 +1982,12 @@
       "aliases": "Eвгений Анатольевич АРХИРЕЕВ;Jauhen Anatoljevitj ARCHIREJEU;Jevgenij Anatoljevitj ARCHIREJEV;Yauhen Anatolevich ARKHIREEU;Яўген Анатольевіч АРХІРЭЕЎ"
     },
     {
+      "name": "Gran Ravine",
+      "schema": "Organization",
+      "sanctions": "HR - 2026/2569 (OJ L202602569) - 2026-11-16",
+      "aliases": ""
+    },
+    {
       "name": "Vitaliy Mikhaylovich KISHKINOV",
       "schema": "Person",
       "sanctions": "UKR - 2022/581 (OJ L110) - 2022-04-08",
@@ -2354,9 +2390,21 @@
       "aliases": "Anna Jurjevna TODOROVA;Hanna Jurjivna TODOROVA;Анна Юрьевна ТОДОРОВА;Ганна Юрiївна ТОДОРОВА"
     },
     {
+      "name": "JSC NPO LAVOCHKINA",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": "JSC Lavochkin Research and Production Association;Joint Stock Company Research and Production Association Named After S.A. Lavochkina;Lavochkin Association;NPO Lavochkin;АО НПО ЛАВОЧКИНА;Акционерное Общество Научно-Производственное Объединение им. С.А.Лавочкина;Ассоциация Лавочкина"
+    },
+    {
       "name": "Mohammad Reza REZVANIANZADEH",
       "schema": "Person",
       "sanctions": "IRN - 2025/1980 (OJ L202501980) - 2025-09-29",
+      "aliases": ""
+    },
+    {
+      "name": "Krazé Baryè",
+      "schema": "Organization",
+      "sanctions": "HR - 2026/2569 (OJ L202602569) - 2026-11-16",
       "aliases": ""
     },
     {
@@ -3878,6 +3926,12 @@
       "aliases": "Liberaal-Democratische Partij van Rusland;Liberal-demokratische Partei Russlands;Liberalna demokratična stranka Rusije;Liberalna demokratska stranka Rusije;Liberalno-Demokratyczna Partia Rosji;Liberálnodemokratická strana Ruska;Liberálně-demokratická strana Ruska;Oroszországi Liberális Demokrata Párt;Parti libéral-démocrate de Russie;Partido Democrata Liberal da Rússia;Partido Democrático Liberal de Rusia;Partidul Liberal Democrat din Rusia;Partito liberaldemocratico della Russia;Rusijos liberalų-demokratų partija;Rysslands liberaldemokratiska parti;Venemaa Liberaaldemokraatlik Partei;Φιλελεύθερο Δημοκρατικό Κόμμα της Ρωσίας;Либерално-демократичната партия на Русия;Либерально-демократическая партия России"
     },
     {
+      "name": "Limited Liability Company KORD COMPANY",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": ""
+    },
+    {
       "name": "LLC OBORONLOGISTICS",
       "schema": "Organization",
       "sanctions": "UKR - 2023/2875 (OJ L18122023) - 2023-12-18",
@@ -4392,6 +4446,12 @@
       "schema": "Person",
       "sanctions": "UKR - 2024/753 (OJ L23022024) (2) - 2024-02-23",
       "aliases": "Andrej Kazazajev;Андрей Петрович КАЗАЗАЕВ"
+    },
+    {
+      "name": "Limited Liability Company KONTUR SPB",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": "Общество с Ограниченной Ответственностью КОНТУР СПБ"
     },
     {
       "name": "Iskra Engineering Design Bureau JSC named after I.I. Kartukov",
@@ -4986,6 +5046,12 @@
       "schema": "Person",
       "sanctions": "UKR - 2022/353 (OJ L66) - 2022-03-02",
       "aliases": "Dmitrij Leontievitj Bekren;Дмитрий Леонтьевич БЕКРЕНЬ"
+    },
+    {
+      "name": "LLC Engineering Group",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": "Inzhiniring Grupp OOO;OOO Izovak Engineering;ООО Инжиниринг Групп"
     },
     {
       "name": "Mohammad Ziad GHRIWATI",
@@ -7124,6 +7190,12 @@
       "aliases": "通用技术集团大连机床进出口有限公司"
     },
     {
+      "name": "Limited Liability Company Lukoil-Western Siberia",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": ""
+    },
+    {
       "name": "PJSC Mostotrest",
       "schema": "Organization",
       "sanctions": "UKR - 2023/571 (OJ L75 I) - 2018-07-31",
@@ -7152,6 +7224,12 @@
       "schema": "Person",
       "sanctions": "UKR - 2024/753 (OJ L23022024) - 2024-02-23",
       "aliases": "Ігор Володимирович АСТРАНІН;Игорь Владимирович АСТРАНИН"
+    },
+    {
+      "name": "JSC Elekond",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": "JSC Elecond;Joint Stock Company Elekond;АО Элеконд"
     },
     {
       "name": "Skywalker Technology Co., Ltd",
@@ -7440,6 +7518,12 @@
       "schema": "Organization",
       "sanctions": "UKR - 2026/1845 (OJ L202601845) - 2026-07-23",
       "aliases": "ARMORGRUPP, societate cu răspundere limitată;Cuideachta faoi Dhliteanas Teoranta ARMORGRUPP;Gesellschaft mit beschränkter Haftung (Limited Liability Company) ARMORGRUPP;Kumpanija b'Responsabbiltà Limitata ARMORGRUPP;Limited Liability Company ARMORGRUPP;ООО АРМОРГРУПП"
+    },
+    {
+      "name": "JSC Serpukovsky Plant Metallist",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": "JSC Serpukhov Plant Metallist;JSC Serpukhovsky Zavod Metallist;АО Серпуховский Завод Металлист"
     },
     {
       "name": "Juhang Aviation",
@@ -8268,6 +8352,12 @@
       "schema": "Organization",
       "sanctions": "UKR - 2025/2035 (OJ L202502035) - 2025-10-23",
       "aliases": "BUMMASH;BUMMASH« Gyár Korlátolt Felelősségű Társaság;LLC Plant BUMMASH;Limited Liability Company Plant BUMMASH;Oбщество с ограниченной ответственностью завод БУММАШ;Societatea cu răspundere limitată Uzina - BUMMASH;Zavod BUMMASH"
+    },
+    {
+      "name": "Transbunker-Novo Company Limited",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": ""
     },
     {
       "name": "Seyed Ali-Asghar POURBEHESHT",
@@ -10760,6 +10850,12 @@
       "aliases": "Gacharsan Oil Gas Co.;شرکت بهرهبرداری نفت و گاز گچساران"
     },
     {
+      "name": "LLC Morskoy Standart-Bunker",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": ""
+    },
+    {
       "name": "Maxim Sergeevich VAKSTEIN",
       "schema": "Person",
       "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
@@ -11318,6 +11414,12 @@
       "aliases": "Alena Tsimafeeuna NYAKRASAVA;Alena Tsimafejeuna NJAKRASAVA;Jelena Timofejevna NEKRASOVA;Алена Цімафееўна НЯКРАСАВА;Елена Тимофеевна НЕКРАСОВА"
     },
     {
+      "name": "Dreamer Shipmanagement LLC-FZ",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": ""
+    },
+    {
       "name": "Daedong Credit Bank",
       "schema": "Organization",
       "sanctions": "PRK - 2022/1503 (OJ L235) - 2016-03-02",
@@ -11460,6 +11562,12 @@
       "schema": "Person",
       "sanctions": "UKR - 2026/613 (OJ L202600613) - 2026-03-16",
       "aliases": "Сергей Викторович ЧУБАРЫКИН"
+    },
+    {
+      "name": "Valkur LLC",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": ""
     },
     {
       "name": "IRGC SSJO",
@@ -11628,6 +11736,12 @@
       "schema": "Person",
       "sanctions": "HR - 2024/952 (OJ L22032024) - 2024-03-22",
       "aliases": "Juri Vasiljevitš Sitnikov;Jurij Vasilievič Sitnikov;Jurij Vasiljevič Sitnikov;Юрий Василиевич Ситников;Юрий Васильевич СИТНИКОВ"
+    },
+    {
+      "name": "5 Segond",
+      "schema": "Organization",
+      "sanctions": "HR - 2026/2569 (OJ L202602569) - 2026-11-16",
+      "aliases": ""
     },
     {
       "name": "Shahid Ahmad Kazemi Industrial Group (SAKIG)",
@@ -12200,6 +12314,12 @@
       "aliases": "Jelena Jevgeňjevna Morozová;Jelena Morozova;Jelena Morozovová;Елена Евгеньевна МОРОЗОВА"
     },
     {
+      "name": "EMT Gemi İşletmeciliği AS",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": ""
+    },
+    {
       "name": "Songdowon International Children’s Camp",
       "schema": "Organization",
       "sanctions": "UKR - 2026/2184 (OJ L202602184) - 2026-09-28",
@@ -12746,6 +12866,12 @@
       "aliases": "Abdul Manan Agha;Abdul Man’am Saiyid;Saiyid Abd al-Man;عبد المنان آغا"
     },
     {
+      "name": "JSC Sokol Asset",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1779 (OJ L202601779) - 2026-07-17",
+      "aliases": "JSC Sokol Essets;Joint Stock Company Sokol Asset;Акционерное общество Сокол Эссет"
+    },
+    {
       "name": "Unica",
       "schema": "Vessel",
       "sanctions": "PRK - 2022/2429 (OJ L318I) - 2022-12-12",
@@ -13128,6 +13254,12 @@
       "schema": "Organization",
       "sanctions": "IRN - 2023/1779 (OJ L228 I) - 2023-09-15",
       "aliases": "Fardis Prison;Fardis börtön;Fardis cietums;Fardis-fängelset;Fængslet i Kachui;Gefängnis Fardis;Gefängnis Kachouii;Gefängnis Kachui;Gefängnis Kachuyi;Gefängnis Kechoui;Kachouii Prison;Kachouii cietums;Kachui börtön;Kachui cietums;Kachui kalėjimas;Kachui vangla;Kachui-fängelset;Kachui-vankila;Kachuigevangenis;Kachuii börtön;Kachuyi Prison;Kachuyi börtön;Kachuyi cietums;Kechoui Prison;Kechoui börtön;Kechoui cietums;Penitenciária de Fardis;Penitenciária de Kachouii;Penitenciária de Kachui;Penitenciária de Kachuyi;Penitenciária de Kechoui;Prison de Kachui;Príosún Fardis;Príosún Kachouii;Príosún Kachui;Príosún Kachuyi;Príosún Kechoui;Väznica Kachui;Věznice Kachui;Więzienie Kachui;fængslet i Fardis;fængslet i Kachouii;fængslet i Kachuyi;fængslet i Kechoui;prigione di Kachui;prisión de Kachui;prison de Fardis;prison de Kachouii;prison de Kachuyi;prison de Kechoui;więzienie Fardis;więzienie Kachouii;więzienie Kachuyi;więzienie Kechoui;zatvor Fardis;zatvor Kachouii;zatvor Kachui;zatvor Kachuyi;zatvor Kechoui;închisoarea Kachui;Φυλακές Fardis;Φυλακές Kachouii;Φυλακές Kachui;Φυλακές Kachuyi;Φυλακές Kechoui;Затворът Kachui"
+    },
+    {
+      "name": "OOO Sea Engineering Limited",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": "OOO Si Inzhenering"
     },
     {
       "name": "Sofia Avraamovna ZAKHAROVA",
@@ -13514,6 +13646,12 @@
       "aliases": "Shafik MASA;Shafik Massa;Shafiq MASA;Sha’afiq MASA;Sha’afiq Massa;شفيق ماسا"
     },
     {
+      "name": "Gaza Now",
+      "schema": "Organization",
+      "sanctions": "HAM - 2026/2568 (OJ L202602568) - 2026-11-16",
+      "aliases": "غزة الآن"
+    },
+    {
       "name": "Abhinav KAMAL",
       "schema": "Person",
       "sanctions": "UKR - 2025/1476 (OJ L202501476) - 2025-07-19",
@@ -13776,6 +13914,12 @@
       "schema": "Person",
       "sanctions": "IRN - 2023/152 (OJ L20 I) - 2023-01-23",
       "aliases": "Hassan ASKARI;حسن عسگری;حسن‬ عسکری"
+    },
+    {
+      "name": "Glory Shipping HK Limited",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": ""
     },
     {
       "name": "Alexander Yurievich GLADYSHEV",
@@ -14492,6 +14636,12 @@
       "aliases": "Intershipping Services Kft.;Intershipping Services Korlátolt Felelősségű Társaság;Intershipping Services Limited Liability Company;Societatea cu răspundere limitată Intershipping Services"
     },
     {
+      "name": "LLC Izhevsk Aviation Plant",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": "LLC IAZ;LLC Izhevsk Aircraft Plant;Limited Liability Company Izhevsk Aviation Plant;ООО ИАЗ;Общество с ограниченной ответственностью Ижевский Авиационный Завод"
+    },
+    {
       "name": "Sergey Vladimirovich BLINOV",
       "schema": "Person",
       "sanctions": "RUS - 2024/1488 (OJ L27052024) - 2024-05-27",
@@ -14714,6 +14864,12 @@
       "aliases": "Abdul Samad Achekzai"
     },
     {
+      "name": "JSC ABS ZEIM Automation",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1779 (OJ L202601779) - 2026-07-17",
+      "aliases": "Joint Stock Company ABS ZEIM Automation;Акционерное общество АБС ЗЭИМ Автоматизация"
+    },
+    {
       "name": "Islamic Revolutionary Guard Corps Navy",
       "schema": "Organization",
       "sanctions": "IRN - 2024/90388 (OJ L11072024) - 2024-05-31",
@@ -14934,6 +15090,12 @@
       "schema": "Person",
       "sanctions": "UKR - 2024/3183 (OJ L16122024) - 2024-12-16",
       "aliases": "Олег Юрьевич БАРАНОВ"
+    },
+    {
+      "name": "400 Mawozo",
+      "schema": "Organization",
+      "sanctions": "HR - 2026/2569 (OJ L202602569) - 2026-11-16",
+      "aliases": ""
     },
     {
       "name": "Byong Chol Min",
@@ -15548,6 +15710,12 @@
       "aliases": "مرادی علی-رضا"
     },
     {
+      "name": "ERA Military Innovation Technopolis",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": "FGAU VIT ERA;VIT ERA FSAI;Военный Инновационный Техноролис ЭРА;Техноролис ЭРА;ФГАУ ВИТ ЭРА"
+    },
+    {
       "name": "Al-Sayyad Company for Guarding and Protection Services Ltd",
       "schema": "Organization",
       "sanctions": "UKR - 2022/1274 (OJ L194) - 2022-07-21",
@@ -15828,6 +15996,12 @@
       "schema": "Person",
       "sanctions": "COD - 2017/396 (OJ L60) - 2010-12-01",
       "aliases": "Zimulinda"
+    },
+    {
+      "name": "Orchid Shipmanagement LLC-FZ",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": ""
     },
     {
       "name": "Gwo Lwa",
@@ -16376,6 +16550,12 @@
       "aliases": "JSC VNIIR-Progress;Societatea pe acțiuni VNIIR-Progress;VNIIR-Haladás Rt.;VNIIR-Haladás Részvénytársaság;Акционерное общество ВНИИР-Прогресс"
     },
     {
+      "name": "LLC TKH-Invest",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": "Limited Liability Company TKH-Invest;Общество с ограниченной ответственностью ТКХ-Инвест"
+    },
+    {
       "name": "JSC Bank “Khlynov”",
       "schema": "Organization",
       "sanctions": "UKR - 2026/1845 (OJ L202601845) - 2026-07-23",
@@ -16646,6 +16826,12 @@
       "aliases": "رجبپور سرنگ حسین"
     },
     {
+      "name": "LLC ASFPV",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": "Limited Liability Company ASFPV;ООО АСФПВ;Общество с Ограниченной Ответственностью АСФПВ"
+    },
+    {
       "name": "Hamid Reza EMADI",
       "schema": "Person",
       "sanctions": "IRN - 2023/721 (OJ L94) - 2013-03-12",
@@ -16790,6 +16976,12 @@
       "aliases": "ПАО АК БАРС Банк"
     },
     {
+      "name": "Global Ship Solutions LLC",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": ""
+    },
+    {
       "name": "Bahmanyar Morteza Bahmanyar",
       "schema": "Person",
       "sanctions": "IRN - 2025/1982 (OJ L202501982) - 2023-10-17",
@@ -16848,6 +17040,12 @@
       "schema": "Organization",
       "sanctions": "RUSDA - 2025/965 (OJ L202500965) - 2025-05-20",
       "aliases": ""
+    },
+    {
+      "name": "JSC Research Institute of Precision Instruments NII TP",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": "АО НИИ ТП"
     },
     {
       "name": "Alexander Pavlovich DYAGOVETS",
@@ -17256,6 +17454,12 @@
       "schema": "Person",
       "sanctions": "IRN - 2023/379 (OJ L51 I) - 2023-02-20",
       "aliases": "Mehdi SHAMSABAD;آباد شمس مهدی"
+    },
+    {
+      "name": "Moonstone Maritime Corporation",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": ""
     },
     {
       "name": "JSC “NPO ECHELON”",
@@ -17858,6 +18062,12 @@
       "aliases": ""
     },
     {
+      "name": "Limited Liability Company GAZPROMNEFT SHIPPING",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": ""
+    },
+    {
       "name": "PMC Andreevsky Krest",
       "schema": "Organization",
       "sanctions": "UKR - 2023/2875 (OJ L18122023) - 2023-12-18",
@@ -18102,6 +18312,12 @@
       "schema": "Organization",
       "sanctions": "UKR - 2025/2035 (OJ L202502035) - 2025-10-23",
       "aliases": "A Luhanszki Népköztársaság »Lugansk Communications« Központosított Szövetségi Állami Vállalata;Entreprise unitaire d'État de la République populaire de Lougansk “Lugansk Communications”;SUE LPR Lugakom;SUE LPR RDC;State Unitary Enterprise of the Lugansk People’s Republic Republican Digital Communication;Întreprinderea unitară de stat a Republicii Populare Luhansk «Lugansk Communications»;Κρατική διαχειριστική επιχείρηση της Λαϊκής Δημοκρατίας του Λουγκάνσκ “Lugansk Communications”;Государственное Унитарное Предприятие Луганской Народной Республики Республиканские Цифровые Коммуникации;Государственное Унитарное редприятие Луганской Народной Республики Луганские Коммуникации;Държавно единно предприятие на Луганската народна република „Лугански Комуникации“"
+    },
+    {
+      "name": "Volga Oil Shipping Company",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": ""
     },
     {
       "name": "Communist Party of the Russian Federation",
@@ -19256,6 +19472,12 @@
       "aliases": "Marina Jurjevna ZACHAROVA;Marina Zacharova;Марина Юрьевна ЗАХАРОВА"
     },
     {
+      "name": "Rustakt LLC",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": "ООО РУСТАКТ"
+    },
+    {
       "name": "Aleksei Viktorovich RTISHCHEV",
       "schema": "Person",
       "sanctions": "UKR - 2026/509 (OJ L202600509) - 2026-04-23",
@@ -19464,6 +19686,12 @@
       "schema": "Person",
       "sanctions": "UKR - 2024/2455 (OJ L13092024) - 2022-02-25",
       "aliases": "Andrej LUKJANOVITJ;Andrej Lukianovič;Andrej Lukjanovič;Андрей Юльянович Лукьянович"
+    },
+    {
+      "name": "Foundation for Advanced Research",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": "Advanced Research Foundation for the Financing of Advanced Military and Dual-Use Technologies;Foundation for Advanced Studies;Фонд Перспективных Исследований"
     },
     {
       "name": "Riyadus-Salikhin Reconnaissance and Sabotage Battalion of Chechen Martyrs",
@@ -19946,6 +20174,12 @@
       "aliases": ""
     },
     {
+      "name": "JSC Research Institute of Technical Systems Sinvent",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": "JSC Research Institute of Transport Systems Sinvent;JSC Scientific Research Institute of Technical Systems Synvent;NIITS Sinvent;АО НИИТС Синвент;Акционерное Общество Научно-Исследовательский Институт Технических Систем Синвент"
+    },
+    {
       "name": "Eun Song Ri",
       "schema": "Person",
       "sanctions": "PRK - 2023/2576 (OJ L14112023) - 2017-12-22",
@@ -20034,6 +20268,12 @@
       "schema": "Organization",
       "sanctions": "UKR - 2025/527 (OJ L202500527) - 2023-02-25",
       "aliases": "Alfa Bank SA;Société par actions Alfa-Bank;Альфа-Банк"
+    },
+    {
+      "name": "Nord Axis Ltd",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": ""
     },
     {
       "name": "Poly Science and Technology Corporation",
@@ -21128,6 +21368,12 @@
       "aliases": "Den nationella polisen i Nicaragua;Nacionalna policija Nikaragve;National Police of Nicaragua;Nationale politie van Nicaragua;Nationalpolizei Nicaraguas;Nicaragua riiklik politsei;Nicaraguai Nemzeti Rendőrség;Nicaraguan kansallinen poliisi;Nicaraguas nationale politi;Nikaraguańska Policja Państwowa;Nikaragujská státní policie;Nikaragujská štátna polícia;Nikaragvas Valsts policija;Nikaragvos nacionalinė policija;Police nationale du Nicaragua;Policía Nacional de Nicaragua;Polizia nazionale del Nicaragua;Poliția Națională din Nicaragua;Polícia Nacional da Nicarágua;Pulizija Nazzjonali tan-Nikaragwa;Εθνική Αστυνομία της Νικαράγουας;Национална полиция на Никарагуа"
     },
     {
+      "name": "Association League for Assistance to Defence Enterprises",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": "Ассоциация Лига Содействия Оборонным Предприятиям"
+    },
+    {
       "name": "Shemal Cement Company",
       "schema": "Organization",
       "sanctions": "IRN - 2025/1980 (OJ L202501980) - 2025-09-29",
@@ -21377,6 +21623,12 @@
       "name": "Benjamin MBONIMPA",
       "schema": "Person",
       "sanctions": "COD - 2024/2065(OJ L202402065) - 2024-07-26",
+      "aliases": ""
+    },
+    {
+      "name": "ESEA Venture Shipping Management LLC",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
       "aliases": ""
     },
     {
@@ -21864,6 +22116,12 @@
       "schema": "Organization",
       "sanctions": "UKR - 2023/571 (OJ L75 I) - 2022-04-08",
       "aliases": "JSC Sozvezdie -konserni;Koncern JSC Sozvezdie;Koncern Sozwezdije SA;АО Концерн “Созвездие”"
+    },
+    {
+      "name": "JSC EOKB Signal named after A.I. Glukharev",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": "Joint-Stock Company Engels Experimental Design Bureau Signal named after A.I. Glukharev;АО ЭОКБ Сигнал им. А.И. Глухарева;Акционерное Общество Энгельсское Опытно-Конструкторское Бюро Сигнал им. А.И. Глухарева"
     },
     {
       "name": "Korea General Corporation for External Construction",
@@ -22874,6 +23132,12 @@
       "aliases": ""
     },
     {
+      "name": "Trans KA Tankers Management Company Limited",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": ""
+    },
+    {
       "name": "Harakat Sham Al-Islam",
       "schema": "Organization",
       "sanctions": "TAQA - 2016/307 (OJ L58) - 2016-02-29",
@@ -23606,6 +23870,12 @@
       "aliases": "Asdrúbal José BRITO HERNÁNDEZT"
     },
     {
+      "name": "Limited Liability Company Dilmas",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": "ООО ДИЛМАС"
+    },
+    {
       "name": "Islamic State of Iraq and Syria – West Africa (ISIS-WA)",
       "schema": "Organization",
       "sanctions": "TAQA - 2020/288 (OJ L61) - 2020-02-23",
@@ -23706,6 +23976,12 @@
       "schema": "Organization",
       "sanctions": "IRN - 2024/2074 (OJ L29072024) - 2023-10-17",
       "aliases": "E.S. Co.;E.X. Co.;Electro Sanam;Electro Sanam Company;Electro Sanam Industries;Electro Sanam Vállalat;Sanam Electronics;Sanam Industrial Group"
+    },
+    {
+      "name": "JSC NPP Zvukotekhnika",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": "JSC NPP Zvukotechnika;JSC Research and Production Enterprise Zvukotekhnika;АО НПП Звукотехника;Акционерное Общество Научно-Производственное Предприятие Звукотехника"
     },
     {
       "name": "Mzee Kajaju",
@@ -23856,6 +24132,12 @@
       "schema": "Person",
       "sanctions": "PRK - 2022/1503 (OJ L235) - 2017-06-02",
       "aliases": "Chol Cho;Chol Jo;Il U Cho;Il Woo Cho"
+    },
+    {
+      "name": "East Gemi İşletmeciliği AS",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": ""
     },
     {
       "name": "Al-Haramain & Al Masjed Al-Aqsa Charity Foundation",
@@ -24378,6 +24660,12 @@
       "schema": "Organization",
       "sanctions": "UKR - 2025/933 (OJ L202500933) - 2025-05-20",
       "aliases": "\"AO \"\"НИИ КП\"\"\";Instituto de investigação de instrumentação espacial;Joint Stock Company Research Institute of Space Instrumentation;»Űrműszerészeti Kutatóintézet« Részvénytársaság;Űrműszerészeti Kutatóintézet Rt.;Акционерно дружество „Научно-изследователски институт по космическо приборостроене“;Акционерное общество “Научно-Исследовательский Институт Космического Приборостроения”"
+    },
+    {
+      "name": "Xinxiang Richful Lubricant Additive Company",
+      "schema": "Organization",
+      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
+      "aliases": "Xinxiang Ruifeng New Materials Co., Ltd;瑞丰新材"
     },
     {
       "name": "PMC Patriot",
@@ -37710,300 +37998,6 @@
       "schema": "Person",
       "sanctions": "HR - 2025/1111 (OJ L202501111) - 2025-05-28",
       "aliases": "Saif ABU BAKR;Sayf BALUD;Sayf Boulad ABU BAKR;Seyf EBUBEKIR;سيف أبو بكر;سيف بولاد;سيف بولاد أبو بكر"
-    },
-    {
-      "name": "400 Mawozo",
-      "schema": "Organization",
-      "sanctions": "HR - 2026/2569 (OJ L202602569) - 2026-11-16",
-      "aliases": ""
-    },
-    {
-      "name": "5 Segond",
-      "schema": "Organization",
-      "sanctions": "HR - 2026/2569 (OJ L202602569) - 2026-11-16",
-      "aliases": ""
-    },
-    {
-      "name": "Alacritas Shipping FZE",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": ""
-    },
-    {
-      "name": "Association League for Assistance to Defence Enterprises",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": "Ассоциация Лига Содействия Оборонным Предприятиям"
-    },
-    {
-      "name": "CJSC GEFEST I T",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": "CJSC Gefest and T;ЗАО Гефест и Т"
-    },
-    {
-      "name": "Dreamer Shipmanagement LLC-FZ",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": ""
-    },
-    {
-      "name": "East Gemi İşletmeciliği AS",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": ""
-    },
-    {
-      "name": "EMT Gemi İşletmeciliği AS",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": ""
-    },
-    {
-      "name": "ERA Military Innovation Technopolis",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": "FGAU VIT ERA;VIT ERA FSAI;Военный Инновационный Техноролис ЭРА;Техноролис ЭРА;ФГАУ ВИТ ЭРА"
-    },
-    {
-      "name": "ESEA Venture Shipping Management LLC",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": ""
-    },
-    {
-      "name": "FSUE 18th Central Research Institute of the Ministry of Defence of the Russian Federation",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": "FGUP 18 TsNII MO RF;FSUE 18 Central Research Institute;Federal State Unitary Enterprise 18th Central Research Institute of the Ministry of Defence of the Russian Federation;ФГУП 18 ЦНИИ МО РФ;Федеральное Государственное Унитарное Предприятие 18 Центральный Научно-Исследовательский Институт Министерства Обороны Российской Федерации"
-    },
-    {
-      "name": "Foundation for Advanced Research",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": "Advanced Research Foundation for the Financing of Advanced Military and Dual-Use Technologies;Foundation for Advanced Studies;Фонд Перспективных Исследований"
-    },
-    {
-      "name": "Gaza Now",
-      "schema": "Organization",
-      "sanctions": "HAM - 2026/2568 (OJ L202602568) - 2026-11-16",
-      "aliases": "غزة الآن"
-    },
-    {
-      "name": "Global Ship Solutions LLC",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": ""
-    },
-    {
-      "name": "Glory Shipping HK Limited",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": ""
-    },
-    {
-      "name": "Gran Ravine",
-      "schema": "Organization",
-      "sanctions": "HR - 2026/2569 (OJ L202602569) - 2026-11-16",
-      "aliases": ""
-    },
-    {
-      "name": "JSC ABS ZEIM Automation",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1779 (OJ L202601779) - 2026-07-17",
-      "aliases": "Joint Stock Company ABS ZEIM Automation;Акционерное общество АБС ЗЭИМ Автоматизация"
-    },
-    {
-      "name": "JSC Elekond",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": "JSC Elecond;Joint Stock Company Elekond;АО Элеконд"
-    },
-    {
-      "name": "JSC Sokol Asset",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1779 (OJ L202601779) - 2026-07-17",
-      "aliases": "JSC Sokol Essets;Joint Stock Company Sokol Asset;Акционерное общество Сокол Эссет"
-    },
-    {
-      "name": "JSC EOKB Signal named after A.I. Glukharev",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": "Joint-Stock Company Engels Experimental Design Bureau Signal named after A.I. Glukharev;АО ЭОКБ Сигнал им. А.И. Глухарева;Акционерное Общество Энгельсское Опытно-Конструкторское Бюро Сигнал им. А.И. Глухарева"
-    },
-    {
-      "name": "JSC NPO LAVOCHKINA",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": "JSC Lavochkin Research and Production Association;Joint Stock Company Research and Production Association Named After S.A. Lavochkina;Lavochkin Association;NPO Lavochkin;АО НПО ЛАВОЧКИНА;Акционерное Общество Научно-Производственное Объединение им. С.А.Лавочкина;Ассоциация Лавочкина"
-    },
-    {
-      "name": "JSC NPP Zvukotekhnika",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": "JSC NPP Zvukotechnika;JSC Research and Production Enterprise Zvukotekhnika;АО НПП Звукотехника;Акционерное Общество Научно-Производственное Предприятие Звукотехника"
-    },
-    {
-      "name": "JSC Research Institute of Precision Instruments NII TP",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": "АО НИИ ТП"
-    },
-    {
-      "name": "JSC Research Institute of Technical Systems Sinvent",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": "JSC Research Institute of Transport Systems Sinvent;JSC Scientific Research Institute of Technical Systems Synvent;NIITS Sinvent;АО НИИТС Синвент;Акционерное Общество Научно-Исследовательский Институт Технических Систем Синвент"
-    },
-    {
-      "name": "JSC Serpukovsky Plant Metallist",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": "JSC Serpukhov Plant Metallist;JSC Serpukhovsky Zavod Metallist;АО Серпуховский Завод Металлист"
-    },
-    {
-      "name": "Krazé Baryè",
-      "schema": "Organization",
-      "sanctions": "HR - 2026/2569 (OJ L202602569) - 2026-11-16",
-      "aliases": ""
-    },
-    {
-      "name": "LLC ASFPV",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": "Limited Liability Company ASFPV;ООО АСФПВ;Общество с Ограниченной Ответственностью АСФПВ"
-    },
-    {
-      "name": "Limited Liability Company Dilmas",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": "ООО ДИЛМАС"
-    },
-    {
-      "name": "Limited Liability Company GAZPROMNEFT SHIPPING",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": ""
-    },
-    {
-      "name": "LLC Izhevsk Aviation Plant",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": "LLC IAZ;LLC Izhevsk Aircraft Plant;Limited Liability Company Izhevsk Aviation Plant;ООО ИАЗ;Общество с ограниченной ответственностью Ижевский Авиационный Завод"
-    },
-    {
-      "name": "Limited Liability Company KONTUR SPB",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": "Общество с Ограниченной Ответственностью КОНТУР СПБ"
-    },
-    {
-      "name": "Limited Liability Company KORD COMPANY",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": ""
-    },
-    {
-      "name": "Limited Liability Company Kord-Bunker",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": ""
-    },
-    {
-      "name": "Limited Liability Company Lukoil-Western Siberia",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": ""
-    },
-    {
-      "name": "Limited Liability Company MORSKOY STANDARD",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": ""
-    },
-    {
-      "name": "LLC TKH-Invest",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": "Limited Liability Company TKH-Invest;Общество с ограниченной ответственностью ТКХ-Инвест"
-    },
-    {
-      "name": "LLC Engineering Group",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": "Inzhiniring Grupp OOO;OOO Izovak Engineering;ООО Инжиниринг Групп"
-    },
-    {
-      "name": "LLC IONOS",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": "ООО ИОНОС"
-    },
-    {
-      "name": "LLC Morskoy Standart-Bunker",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": ""
-    },
-    {
-      "name": "Moonstone Maritime Corporation",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": ""
-    },
-    {
-      "name": "Nord Axis Ltd",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": ""
-    },
-    {
-      "name": "OOO Sea Engineering Limited",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": "OOO Si Inzhenering"
-    },
-    {
-      "name": "Orchid Shipmanagement LLC-FZ",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": ""
-    },
-    {
-      "name": "Rustakt LLC",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": "ООО РУСТАКТ"
-    },
-    {
-      "name": "Trans KA Tankers Management Company Limited",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": ""
-    },
-    {
-      "name": "Transbunker-Novo Company Limited",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": ""
-    },
-    {
-      "name": "Valkur LLC",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": ""
-    },
-    {
-      "name": "Volga Oil Shipping Company",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": ""
-    },
-    {
-      "name": "Xinxiang Richful Lubricant Additive Company",
-      "schema": "Organization",
-      "sanctions": "UKR - 2026/1361 (OJ L202601361) - 2026-06-15",
-      "aliases": "Xinxiang Ruifeng New Materials Co., Ltd;瑞丰新材"
     }
   ]
 }
