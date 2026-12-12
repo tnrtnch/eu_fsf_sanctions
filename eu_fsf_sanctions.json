@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T17:27:36.012954+00:00",
+  "generated_at": "2026-12-12T16:20:13.307404+00:00",
   "items": [
     {
       "name": "OJSC EHMZ named after N. D. Zelinsky",
@@ -18500,12 +18500,6 @@
       "aliases": "Aljona Andrijivna TROKAJ;Aljona Trokajová;Aľona Trokajová;Альона Андріївна ТРОКАЙ"
     },
     {
-      "name": "Inocencio Antonio FIGUEROA ARIZALETA",
-      "schema": "Person",
-      "sanctions": "VEN - 2025/44 (OJ L10012025) - 2025-01-10",
-      "aliases": "Inocencio Antonio FIGUEROA ARIZALETAN;Inocencio Antonio FIGUEROA ARIZALETAS"
-    },
-    {
       "name": "Bank Melli Printing and Publishing Company",
       "schema": "Organization",
       "sanctions": "IRN - 2025/1980 (OJ L202501980) - 2025-09-29",
@@ -29352,6 +29346,12 @@
       "schema": "Person",
       "sanctions": "UKR - 2023/571 (OJ L75 I) - 2022-04-08",
       "aliases": "Ivan Vladimirovich SANAYEV;Ivan Vladimirovitj SANAJEV;Иван Владимирович САНАЕВ"
+    },
+    {
+      "name": "Inocencio Antonio FIGUEROA ARIZALETA",
+      "schema": "Person",
+      "sanctions": "VEN - 2025/44 (OJ L10012025) - 2025-01-10",
+      "aliases": "Inocencio Antonio FIGUEROA ARIZALETAN;Inocencio Antonio FIGUEROA ARIZALETAS"
     },
     {
       "name": "Vladimirovich DVORKOVICH",
