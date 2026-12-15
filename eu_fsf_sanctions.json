@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T16:41:30.921215+00:00",
+  "generated_at": "2026-12-15T21:02:16.413910+00:00",
   "items": [
     {
       "name": "OJSC EHMZ named after N. D. Zelinsky",
@@ -46,7 +46,7 @@
     {
       "name": "Andrei Nikolaevich SHEKUN",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Андрей Николаевич ШЕКУН"
     },
     {
@@ -70,7 +70,7 @@
     {
       "name": "Ministry of Interior [Syria]",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Belügyminisztérium;Iekšlietu ministrija;Indenrigsministeriet;Innenministerium;Inrikesministeriet;Ministerie van Binnenlandse Zaken;Ministerio del Interior;Ministero dell'interno;Ministerstvo vnitra;Ministerstvo vnútra;Ministerstwo Spraw Wewnętrznych;Ministeru tal-Intern;Ministerul de Interne;Ministrstvo za notranje zadeve;Ministère de l'intérieur;Ministério do Interior;Siseministeerium;Sisäasiainministeriö;Vidaus reikalų ministerija;Υπουργείο Εσωτερικών;Министерство на вътрешните работи"
     },
     {
@@ -100,7 +100,7 @@
     {
       "name": "Hassan SAFIYEH",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Hassan Safiye"
     },
     {
@@ -118,7 +118,7 @@
     {
       "name": "Jalila Bent Mohamed Ben Rhouma TRABELSI",
       "schema": "Person",
-      "sanctions": "TUN - 2026/238 (OJ L202600238) - 2026-01-30",
+      "sanctions": "TUN - 2026/238 (OJ L202600238)",
       "aliases": ""
     },
     {
@@ -136,7 +136,7 @@
     {
       "name": "Hassan HIJAZI",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": ""
     },
     {
@@ -316,13 +316,13 @@
     {
       "name": "Directorate for Internal Security of the Iranian Ministry for Intelligence and Security",
       "schema": "Organization",
-      "sanctions": "TERR - 2025/206 (L 202500206) - 2025-02-01",
+      "sanctions": "TERR - 2025/206 (L 202500206)",
       "aliases": "Az iráni Hírszerzési és Biztonsági Minisztérium Belső Biztonsági Igazgatósága;Den inre säkerhetstjänsten vid iranska underrättelse- och säkerhetsministeriet;Dirección de la Seguridad Interior del Ministerio de Inteligencia y Seguridad iraní;Direction de la sécurité intérieure du ministère iranien du renseignement et de la sécurité;Directoraat binnenlandse veiligheid van het Iraanse Ministerie voor Inlichtingen en Veiligheid;Direcția pentru securitate internă a Ministerului iranian pentru Informații și Securitate;Direktion für innere Sicherheit des iranischen Ministeriums für Nachrichtenwesen und Sicherheit;Direktorat za notranjo varnost iranskega Ministrstva za obveščevalno dejavnost in varnost;Direktoratet for intern sikkerhed under Irans efterretnings- og sikkerhedsministerium;Direzione della sicurezza interna del ministero iraniano dell’intelligence e della sicurezza;Direção da Segurança Interna do Ministério das Informações e Segurança do Irão;Id-Direttorat għas-Sigurtà Interna tal-Ministeru Iranjan għall-Intelliġenza u s-Sigurtà;Iraani luure- ja julgeolekuministeeriumi sisejulgeoleku direktoraat;Iranin tiedustelu- ja turvallisuusministeriön sisäisen turvallisuuden osasto;Irano žvalgybos ir saugumo ministerijos Vidaus saugumo direktoratas;Irānas Izlūkošanas un drošības ministrijas Iekšējās drošības departaments;Riaditeľstvo pre vnútornú bezpečnosť iránskeho ministerstva spravodajstva a bezpečnosti;Stiúrthóireacht na Slándála Inmheánaí in Aireacht Faisnéise agus Slándála na hIaráine;Uprava za unutarnju sigurnost iranskog Ministarstva obavještajne djelatnosti i sigurnosti;Wydział Bezpieczeństwa Wewnętrznego irańskiego Ministerstwa Wywiadu i Bezpieczeństwa;Ředitelství pro vnitřní bezpečnost íránského Ministerstva pro zpravodajskou činnost a bezpečnost;Διεύθυνση εσωτερικής ασφάλειας του ιρανικού Υπουργείου Πληροφοριών και Ασφάλειας;Дирекция за вътрешна сигурност на Министерството на разузнаването и сигурността на Иран"
     },
     {
       "name": "Gennadii Vladimirovich KOVALENKO",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Геннадий Владимирович КОВАЛЕНКО"
     },
     {
@@ -346,13 +346,13 @@
     {
       "name": "Anna Igorevna EREMENKO",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Анна Игоревна ЕРЕМЕНКО"
     },
     {
       "name": "Denis Evgenyevich KARAYANI",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Денис Евгеньевич КАРАЯНИ"
     },
     {
@@ -376,7 +376,7 @@
     {
       "name": "Andrei Aleksandrovich KOSITCHENKOV",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": ""
     },
     {
@@ -436,7 +436,7 @@
     {
       "name": "Syrian Company for Information Technology",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "SCIT"
     },
     {
@@ -472,7 +472,7 @@
     {
       "name": "Army Supply Bureau",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": ""
     },
     {
@@ -484,7 +484,7 @@
     {
       "name": "Slim Ben Mohamed Salah Ben Ahmed ZARROUK",
       "schema": "Person",
-      "sanctions": "TUN - 2026/238 (OJ L202600238) - 2026-01-30",
+      "sanctions": "TUN - 2026/238 (OJ L202600238)",
       "aliases": ""
     },
     {
@@ -508,7 +508,7 @@
     {
       "name": "Taras Sergeevich GENOV",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Taras Sergeyevich GENOV;Тарас Сергеевич ГЕНОВ;Тарас Сергійович ГЕНОВ"
     },
     {
@@ -520,13 +520,13 @@
     {
       "name": "Tosse Silooha",
       "schema": "Organization",
-      "sanctions": "IRN - 2025/1559 (OJ L202501559) - 2025-07-29",
+      "sanctions": "IRN - 2025/1559 (OJ L202501559)",
       "aliases": "Tosseh Jahad E Silo"
     },
     {
       "name": "Roman Anatolyevich YUKHNENKO",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Роман Анатольевич ЮХНЕНКО"
     },
     {
@@ -538,7 +538,7 @@
     {
       "name": "Tharwat Salah Shihata Ali",
       "schema": "Person",
-      "sanctions": "TAQA - 36/2011 (OJ L14) - 2011-01-18",
+      "sanctions": "TAQA - 36/2011 (OJ L14)",
       "aliases": "Salah Shihata Thirwat;Shahata Thirwat;Tarwat Salah Abdallah;Tharwat Salah Shihata"
     },
     {
@@ -700,7 +700,7 @@
     {
       "name": "Taymuraz Magometovich MALKAROV",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Таймураз Магометович МАЛКАРОВ"
     },
     {
@@ -880,7 +880,7 @@
     {
       "name": "Mohammad Safwan KATAN",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Mohammad Safwan Qattan;محمد صفوان قطان"
     },
     {
@@ -892,7 +892,7 @@
     {
       "name": "Andrey Andreevich BONDARENKO",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Андрей Андреевич БОНДАРЕНКО"
     },
     {
@@ -946,7 +946,7 @@
     {
       "name": "Samir Izzat Qadi AMIN",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": ""
     },
     {
@@ -1150,7 +1150,7 @@
     {
       "name": "Khudr Urfali",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Khodr ORFALI;Khud Orphaly;Khud Urfali;Khudr Orphaly"
     },
     {
@@ -1288,7 +1288,7 @@
     {
       "name": "Jemmah Ansharut Tauhid",
       "schema": "Organization",
-      "sanctions": "TAQA - 2018/1033 (OJ L185) - 2018-07-24",
+      "sanctions": "TAQA - 2018/1033 (OJ L185)",
       "aliases": "JAT;Jamaah Ansharut Tauhid;Jama’ah Ansharut Tauhid;Jemaah Anshorut Tauhid;Jemmah Anshorut Tauhid;Jem’mah Ansharut Tauhid;Laskar 99"
     },
     {
@@ -1312,7 +1312,7 @@
     {
       "name": "Aleksandr Vladimirovich TUROV",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Александр Владимирович ТУРОВ"
     },
     {
@@ -1330,7 +1330,7 @@
     {
       "name": "Oksana Viktorovna VYUNIK",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Оксана Викторовна ВЬЮНИК"
     },
     {
@@ -1438,7 +1438,7 @@
     {
       "name": "Manal AL AHMAD",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Manal AL JADAAN;Manal AL-ASSAD;منال الأسد"
     },
     {
@@ -1510,7 +1510,7 @@
     {
       "name": "Sergei Nikolaevich ZINOVYEV",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Сергей Николаевич ЗИНОВЬЕВ"
     },
     {
@@ -1582,7 +1582,7 @@
     {
       "name": "Al-Bashair Trading Company, Ltd",
       "schema": "Organization",
-      "sanctions": "IRQ - 785/2006 (OJ L138) - 2006-05-23",
+      "sanctions": "IRQ - 785/2006 (OJ L138)",
       "aliases": "Al-Basha'ir Trading Company, Ltd;Al-Bashaair Trading Company, Ltd;Al-Bashaer Trading Company, Ltd;Al-Bashir Trading Company, Ltd;Al-Bushair Trading Company, Ltd"
     },
     {
@@ -1606,7 +1606,7 @@
     {
       "name": "Olga Mikhailovna PANOVA",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Ольга Михайловна ПАНОВА"
     },
     {
@@ -1642,7 +1642,7 @@
     {
       "name": "Ivan Vladimirovich SHUMAKOV",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Иван Владимирович ШУМАКОВ"
     },
     {
@@ -1828,7 +1828,7 @@
     {
       "name": "Noavaran Tejarat Paya",
       "schema": "Organization",
-      "sanctions": "IRN - 2018/827 (OJ L140) - 2018-06-07",
+      "sanctions": "IRN - 2018/827 (OJ L140)",
       "aliases": "Bastan Tejerat Mabna;Bazarganis Behdis Tejarat Alborz Company;Behdis Tejarat;Behdis Tejarat General Trading Company;Fanavaran Mojpooya;Faramoj Company;Green Emirate Paya;Mehbang Sana;Mohandesi Hedayat Control Paya;Noavaran Pooyamoj;Pooya Wave Company;Tosee Danesh Fanavari Faramoj;Towsee Fanavari Boshra"
     },
     {
@@ -1900,7 +1900,7 @@
     {
       "name": "Rahim HAMLBAR",
       "schema": "Person",
-      "sanctions": "IRN - 2020/510 (OJ L113) - 2020-04-08",
+      "sanctions": "IRN - 2020/510 (OJ L113)",
       "aliases": ""
     },
     {
@@ -1948,7 +1948,7 @@
     {
       "name": "Abdelhamid Khamis ABDULLAH",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Abdelhamid Khamis Ahmad Adballa;Abdulhamid Khamis Abdullah;Hamid Khamis"
     },
     {
@@ -2044,7 +2044,7 @@
     {
       "name": "Ami Irza",
       "schema": "Person",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": "Abu Obaida;Abu Obaidah;Abu Obayda;Abu Obeida;Abu Ubaidah;Ami Iraq;Ami Kusoman;Ammy Erza;Ammy Izza;Amy Erja;Eric Yacub;Izza Kusoman;Obaidah;Taufek Refke;Taufik Rifki;Taufik Rifqi;Tawfiq Rifqi"
     },
     {
@@ -2080,7 +2080,7 @@
     {
       "name": "Daniil Sergeevich SHUPENYA",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Даниил Сергеевич ШУПЕНЯ"
     },
     {
@@ -2104,13 +2104,13 @@
     {
       "name": "Saji' DARWISH",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Sajee Darwish;Saji Jamil Darwish;Sjaa Darwis;ساجي درويش"
     },
     {
       "name": "Pyotr Nikolaevich DANILIN",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Пётр Николаевич ДАНИЛИН"
     },
     {
@@ -2182,7 +2182,7 @@
     {
       "name": "Meezar Sawan",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Mayzar 'Abdu SAWAN;مايزار عبد الصوان"
     },
     {
@@ -2338,7 +2338,7 @@
     {
       "name": "Ghazoua Bent Hamed Ben Taher BOUAOUINA",
       "schema": "Person",
-      "sanctions": "TUN - 2026/238 (OJ L202600238) - 2026-01-30",
+      "sanctions": "TUN - 2026/238 (OJ L202600238)",
       "aliases": ""
     },
     {
@@ -2446,13 +2446,13 @@
     {
       "name": "Mohamed Adel Ben Mohamed Ben Rehouma TRABELSI",
       "schema": "Person",
-      "sanctions": "TUN - 2026/238 (OJ L202600238) - 2026-01-30",
+      "sanctions": "TUN - 2026/238 (OJ L202600238)",
       "aliases": ""
     },
     {
       "name": "Georgii Konstantinovich SELEZNYOV",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Георгий Константинович СЕЛЕЗНЁВ"
     },
     {
@@ -2608,7 +2608,7 @@
     {
       "name": "Jaber Abdallah Jaber Ahmad Al-Jalahmah",
       "schema": "Person",
-      "sanctions": "TAQA - 110/2010 (OJ L36) - 2010-02-05",
+      "sanctions": "TAQA - 110/2010 (OJ L36)",
       "aliases": "Abdul-Ghani;Abu Muhammad;Abu Muhammad Al-Jalahmah;Jaber Al-Jalamah;Jabir 'Abdallah Jabir Ahmad Al-Jalamah;Jabir Abdallah Jabir Ahmad Jalahmah;Jabir Al-Jalhami"
     },
     {
@@ -2644,7 +2644,7 @@
     {
       "name": "Fawaz Al Atto",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Fawwaz EL-ATOU;فواز الاطو"
     },
     {
@@ -2680,7 +2680,7 @@
     {
       "name": "Mohamed Ben Belkacem Aouadi",
       "schema": "Person",
-      "sanctions": "TAQA - 2016/294 (OJ L55) - 2016-03-03",
+      "sanctions": "TAQA - 2016/294 (OJ L55)",
       "aliases": "Fathi Hannachi;Mohamed Ben Belgacem Ben Abdallah Al-Aouadi"
     },
     {
@@ -2824,7 +2824,7 @@
     {
       "name": "Hassib Elias SHAMMAS",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Hasib"
     },
     {
@@ -2878,7 +2878,7 @@
     {
       "name": "Mohamed Naceur Ben Mohamed Ben Rhouma TRABELSI",
       "schema": "Person",
-      "sanctions": "TUN - 2026/238 (OJ L202600238) - 2026-01-30",
+      "sanctions": "TUN - 2026/238 (OJ L202600238)",
       "aliases": ""
     },
     {
@@ -2914,13 +2914,13 @@
     {
       "name": "Alexandr Sergeevich GRIDENKO",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Александр Сергеевич ГРИДЕНКО"
     },
     {
       "name": "Mohammad Mouti' MOUAYYAD",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Mohammad Muti'a Moayyad"
     },
     {
@@ -3046,7 +3046,7 @@
     {
       "name": "Hojatollah KHODAEI SOURI",
       "schema": "Person",
-      "sanctions": "IRN - 2020/510 (OJ L113) - 2020-04-08",
+      "sanctions": "IRN - 2020/510 (OJ L113)",
       "aliases": ""
     },
     {
@@ -3058,7 +3058,7 @@
     {
       "name": "Nefissa Bent Mohamed Ben Rhouma TRABELSI",
       "schema": "Person",
-      "sanctions": "TUN - 2026/238 (OJ L202600238) - 2026-01-30",
+      "sanctions": "TUN - 2026/238 (OJ L202600238)",
       "aliases": ""
     },
     {
@@ -3094,7 +3094,7 @@
     {
       "name": "Sergei Alekandrovich YEROPUTOV",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Сергей Александрович ЕРОПУТОВ"
     },
     {
@@ -3112,7 +3112,7 @@
     {
       "name": "Hamed ABDOLLAHI",
       "schema": "Person",
-      "sanctions": "TERR - 2025/206 (L 202500206) - 2025-02-01",
+      "sanctions": "TERR - 2025/206 (L 202500206)",
       "aliases": "Hamed ABDULLAHI;Mustafa Abdullahi"
     },
     {
@@ -3262,7 +3262,7 @@
     {
       "name": "Andrey Anatolyevich KOVGANKO",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Андрей Анатольевич КОВГАНКО"
     },
     {
@@ -3316,7 +3316,7 @@
     {
       "name": "Yuriy Ivanovich KOVALEV",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Юрий Иванович КОВАЛЕВ"
     },
     {
@@ -3328,7 +3328,7 @@
     {
       "name": "Abdelkader Laagoub",
       "schema": "Person",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": "Rachid"
     },
     {
@@ -3382,7 +3382,7 @@
     {
       "name": "Muhammad Ashraf Munsha",
       "schema": "Person",
-      "sanctions": "TAQA - 754/2013 (OJ L210) - 2013-08-05",
+      "sanctions": "TAQA - 754/2013 (OJ L210)",
       "aliases": "Haji M. Ashraf;Haji Muhammad Ashraf;Muhammad Ashraf Manshah"
     },
     {
@@ -3460,7 +3460,7 @@
     {
       "name": "Oleg Aleksandrovich SLYUSARENKO",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Олег Александрович СЛЮСАРЕНКО"
     },
     {
@@ -3520,7 +3520,7 @@
     {
       "name": "Douraied Ben Hamed Ben Taher BOUAOUINA",
       "schema": "Person",
-      "sanctions": "TUN - 2026/238 (OJ L202600238) - 2026-01-30",
+      "sanctions": "TUN - 2026/238 (OJ L202600238)",
       "aliases": ""
     },
     {
@@ -3880,7 +3880,7 @@
     {
       "name": "Redouane El Habhab",
       "schema": "Person",
-      "sanctions": "TAQA - 1142/2012 (OJ L332) - 2012-12-03",
+      "sanctions": "TAQA - 1142/2012 (OJ L332)",
       "aliases": "Abdelrahman"
     },
     {
@@ -3976,7 +3976,7 @@
     {
       "name": "So-called ‘Luhansk Guard’",
       "schema": "Organization",
-      "sanctions": "UKR - 2020/398 (OJ L78) - 2020-03-14",
+      "sanctions": "UKR - 2020/398 (OJ L78)",
       "aliases": "Луганская гвардия"
     },
     {
@@ -4030,7 +4030,7 @@
     {
       "name": "Vadim Vladimirovich KOLESNIK",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Вадим Владимирович КОЛЕСНИК;Вадим Володимирович КОЛЕСНИК"
     },
     {
@@ -4054,13 +4054,13 @@
     {
       "name": "Djamel Lounici",
       "schema": "Person",
-      "sanctions": "TAQA - 2018/816 (OJ L137) - 2018-06-05",
+      "sanctions": "TAQA - 2018/816 (OJ L137)",
       "aliases": "Jamal Lounici"
     },
     {
       "name": "People's Union (Narodny Soyuz)",
       "schema": "Organization",
-      "sanctions": "UKR - 2019/1403 (OJ L236) - 2019-09-14",
+      "sanctions": "UKR - 2019/1403 (OJ L236)",
       "aliases": "People's Union;Народный союз"
     },
     {
@@ -4090,13 +4090,13 @@
     {
       "name": "Khala Afarin Pars",
       "schema": "Organization",
-      "sanctions": "IRN - 2025/1559 (OJ L202501559) - 2025-07-29",
+      "sanctions": "IRN - 2025/1559 (OJ L202501559)",
       "aliases": "PISHRO KHALA AFARIN COMPANY"
     },
     {
       "name": "Mohammad Darar KHALUDI",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Mohammad Darar Khloudi;محمد ضرار خلودي"
     },
     {
@@ -4366,7 +4366,7 @@
     {
       "name": "Asbat al-Ansar",
       "schema": "Organization",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": ""
     },
     {
@@ -4384,7 +4384,7 @@
     {
       "name": "National Standards & Calibration Laboratory",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "NSCL"
     },
     {
@@ -4426,7 +4426,7 @@
     {
       "name": "Khalil Pareja",
       "schema": "Person",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": "Akmad;Dinno Amor Rosalejos Pareja;Johnny Pareja;Mighty;Mohammad;Rash"
     },
     {
@@ -4630,7 +4630,7 @@
     {
       "name": "Ivan Petrovich PAVLICHENKO",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Iван Петрович ПАВЛIЧЕНКО;Иван Петрович ПАВЛИЧЕНКО"
     },
     {
@@ -4642,7 +4642,7 @@
     {
       "name": "Groupe Islamique Combattant Marocain",
       "schema": "Organization",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": "GICM;Grupo Islámico Combatiente Marroquí;Grupo islâmico combatente marroquino;Gruppo islamico combattente marocchino;Marokkaanse Groep van Islamitische Strijders;Moroccan Islamic Combatant Group"
     },
     {
@@ -4714,7 +4714,7 @@
     {
       "name": "Hala SIRHAN",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Halah Sirhan;هالة سرحان"
     },
     {
@@ -4732,7 +4732,7 @@
     {
       "name": "Farid Ben Haj Hamda Ben Haj Hassen BEN ALI",
       "schema": "Person",
-      "sanctions": "TUN - 2026/238 (OJ L202600238) - 2026-01-30",
+      "sanctions": "TUN - 2026/238 (OJ L202600238)",
       "aliases": ""
     },
     {
@@ -5030,12 +5030,6 @@
       "aliases": "Anastasia Ignatovová;Anastasija IGNATOVA;Anastasija Ignatovová;Anastazija IGNATOVA;Анастасия ИГНАТОВА"
     },
     {
-      "name": "Герман ПРОКОПИВ",
-      "schema": "Person",
-      "sanctions": "UKR - 2020/1267 (OJ L298) - 2014-04-29",
-      "aliases": "German PROKOPIV;Herman PROKOPIV;Li Van Chol;Герман ПРОКОПІВ;Ли Ван Чоль"
-    },
-    {
       "name": "Mahamat SALLEH Adoum Kette",
       "schema": "Person",
       "sanctions": "HR - 2023/1499 (OJ L183 I) - 2023-07-20",
@@ -5086,7 +5080,7 @@
     {
       "name": "Andrei Vladimirovich BOROVSKIKH",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Андрей Владимирович БОРОВСКИХ"
     },
     {
@@ -5244,12 +5238,6 @@
       "schema": "Person",
       "sanctions": "UKR - 2023/1496 (OJ L183 I) - 2023-07-20",
       "aliases": "محمد رضا محمدی"
-    },
-    {
-      "name": "Akin KOCAK",
-      "schema": "Person",
-      "sanctions": "UKR - 2025/2588 (OJ L202502588) - 2025-12-15",
-      "aliases": "Etibar EYYUB"
     },
     {
       "name": "JSC Lantan",
@@ -5434,7 +5422,7 @@
     {
       "name": "Marine Industries",
       "schema": "Organization",
-      "sanctions": "IRN - 267/2012 (OJ L88) - 2012-03-23",
+      "sanctions": "IRN - 267/2012 (OJ L88)",
       "aliases": "Industrias Marítimas;Industrie nautiche;Industries maritimes;Industriji Marittimi;Indústrias Marinhas;Námorný priemysel;Pomorska industrija;Závod námořního průmyslu"
     },
     {
@@ -5554,7 +5542,7 @@
     {
       "name": "Roman Alexandrovich CHESTNY",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Роман Александрович ЧЕСТНЫЙ"
     },
     {
@@ -5590,7 +5578,7 @@
     {
       "name": "Rawafed Tributary Damascus Private Joint Stock Company",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Rawafed Damascus Private Joint Stock Company;Rawafid Damascus Private Joint Stock Company;Rawafid Tributary Damascus Private Joint Stock Company"
     },
     {
@@ -5644,7 +5632,7 @@
     {
       "name": "Alhaj Qari Ayub Bashar",
       "schema": "Person",
-      "sanctions": "TAQA - 2018/1033 (OJ L185) - 2018-07-24",
+      "sanctions": "TAQA - 2018/1033 (OJ L185)",
       "aliases": "Ayyub Bashir;Qari Muhammad Ayub"
     },
     {
@@ -5662,7 +5650,7 @@
     {
       "name": "Andrei Petrovich KRAMAR",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Андрей Петрович КРАМАР"
     },
     {
@@ -5728,13 +5716,13 @@
     {
       "name": "Liberation Tigers of Tamil Eelam",
       "schema": "Organization",
-      "sanctions": "TERR - 2025/206 (L 202500206) - 2025-02-01",
+      "sanctions": "TERR - 2025/206 (L 202500206)",
       "aliases": "A Tamil Eelam Felszabadító Tigrisei;Befreiungstiger von Tamil Eelam;Bevrijdingstijgers van Tamil Eelam;De Tamilske Tigre;It-Tigri għal-Liberazzjoni tat-Tamil Eelam;LTTE;Oslobodilački tigrovi tamilskog Eelama;Osvobodilni tigri tamilskega Eelama;TITE;Tamil Eelami Vabadusvõitluse Tiigrid;Tamil Eelamin vapautuksen tiikerit;Tamil Elamo išlaisvinimo tigrai (TEIT);Tamili Eelami Vabastustiigrid;Tamilska befrielsetigrarna;Tamilų Elamo išlaisvinimo tigrai;Tigre oslobodenia tamilského Ílamu;Tigres de Libertação do Elam Tamil;Tigres de libération de l'Eelam tamoul (TLET);Tigres para la Liberación de la Patria Tamil;Tigri għal-Liberazzjoni ta' Tamil Eelam;Tigri per la liberazione della patria Tamil;Tigrii Eliberării din Tamil Eelam;Tygrysy Wyzwolenia Tamilskiego Ilamu;Tygrysy – Wyzwoliciele Tamilskiego Ilamu;Tygři osvobození tamilského Ílamu;Tíogair Shaortha Tamil Eelam;Τίγρεις για την Απελευθέρωση του Ταμίλ Ιλάμ;Тигри за освобождение на Тамил Илам;Тигри за освобождението на Tamil Eelam"
     },
     {
       "name": "Halima Bent Zine El Abidine Ben Haj Hamda BEN ALI",
       "schema": "Person",
-      "sanctions": "TUN - 2026/238 (OJ L202600238) - 2026-01-30",
+      "sanctions": "TUN - 2026/238 (OJ L202600238)",
       "aliases": ""
     },
     {
@@ -6004,7 +5992,7 @@
     {
       "name": "Nikolai Georgievich POPOV",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Николай Георгиевич ПОПОВ"
     },
     {
@@ -6202,13 +6190,13 @@
     {
       "name": "Mojtaba MALEKI",
       "schema": "Person",
-      "sanctions": "IRN - 2020/510 (OJ L113) - 2020-04-08",
+      "sanctions": "IRN - 2020/510 (OJ L113)",
       "aliases": ""
     },
     {
       "name": "Egyptian Islamic Jihad",
       "schema": "Organization",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": "Al-Jihad;Al-Jihad égyptien;Egyptian Al-Jihad;Egyptian Islamic Movement;Jihad Group;Jihad islamique égyptien;Movimento Islâmico Egípcio;New Jihad;mouvement islamique égyptien;nouveau Jihad;Групата джихад;Египетски Al-Jihad;Египетски ислямски джихад;Египетски ислямско движение;Нов джихад"
     },
     {
@@ -6244,7 +6232,7 @@
     {
       "name": "Tidewater Middle East Co.",
       "schema": "Organization",
-      "sanctions": "IRN - 2025/1559 (OJ L202501559) - 2025-07-29",
+      "sanctions": "IRN - 2025/1559 (OJ L202501559)",
       "aliases": "Faraz Royal Qeshm Company LLC;Tidewater"
     },
     {
@@ -6280,7 +6268,7 @@
     {
       "name": "El-Tel. Middle East Company",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Abraj Tech;El-Tel. Co."
     },
     {
@@ -6364,13 +6352,13 @@
     {
       "name": "Jaber BANESHI",
       "schema": "Person",
-      "sanctions": "IRN - 2020/510 (OJ L113) - 2020-04-08",
+      "sanctions": "IRN - 2020/510 (OJ L113)",
       "aliases": ""
     },
     {
       "name": "Abdul Karim Ayeras",
       "schema": "Person",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": "Abdul Kareem Ayeras;Abdul Mujib;Isaac Jay Galang Perez;Jimboy;Ricardo Perez Ayeras;Ricky Ayeras"
     },
     {
@@ -6634,7 +6622,7 @@
     {
       "name": "The Islamic Special Purpose Regiment",
       "schema": "Organization",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": "Islamic Regiment of Special Meaning;Regimento Islâmico Especial al-Jihad-Fisi-Sabililah;Regimento Islâmico de Operações Especiais;Regimento Islâmico de Significado Especial;SPIR;Special Purpose Islamic Regiment;The al-Jihad-Fisi-Sabililah Special Islamic Regiment"
     },
     {
@@ -6676,7 +6664,7 @@
     {
       "name": "Army of Mohammed",
       "schema": "Organization",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": "ARMÉE de MOHAMMED;ESERCITO DI MAOMETTO;Jaish-I-Momhammed"
     },
     {
@@ -6766,7 +6754,7 @@
     {
       "name": "Passive Defense Organization",
       "schema": "Organization",
-      "sanctions": "IRN - 267/2012 (OJ L88) - 2012-03-23",
+      "sanctions": "IRN - 267/2012 (OJ L88)",
       "aliases": "Organizace pasivní obrany"
     },
     {
@@ -6832,7 +6820,7 @@
     {
       "name": "Muklis Yunos",
       "schema": "Person",
-      "sanctions": "TAQA - 2017/1773 (OJ L251) - 2017-09-30",
+      "sanctions": "TAQA - 2017/1773 (OJ L251)",
       "aliases": "Hadji Onos;Mukhlis Yunos;Saifulla Moklis Yunos;Saifullah Mukhlis Yunos;Yunos Umpara Moklis"
     },
     {
@@ -6910,7 +6898,7 @@
     {
       "name": "Muhammad Muhammad Abdullah Al-Ahdal",
       "schema": "Person",
-      "sanctions": "TAQA - 110/2010 (OJ L36) - 2010-02-05",
+      "sanctions": "TAQA - 110/2010 (OJ L36)",
       "aliases": "Abu Asim Al-Makki;Ahmed;Mohamed Mohamed Abdullah Al-Ahdal;Mohammad Hamdi Mohammad Sadiq Al-Ahdal;Muhammad Al-Hamati"
     },
     {
@@ -7024,7 +7012,7 @@
     {
       "name": "Vladimir Alekseevich BRAKOVENKO",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Владимир Алексеевич БРАКОВЕНКО;Володимир Олексійович БРАКОВЕНКО"
     },
     {
@@ -7204,13 +7192,13 @@
     {
       "name": "Al-Azhar Ben Khalifa Ben Ahmed Rouine",
       "schema": "Person",
-      "sanctions": "TAQA - 2016/294 (OJ L55) - 2016-03-03",
+      "sanctions": "TAQA - 2016/294 (OJ L55)",
       "aliases": "Lazhar;Salmane"
     },
     {
       "name": "Mohamed Aouani",
       "schema": "Person",
-      "sanctions": "TAQA - 2015/64 (OJ L11) - 2015-01-17",
+      "sanctions": "TAQA - 2015/64 (OJ L11)",
       "aliases": "Abu Obeida;Al-As’ad Ben Hani;Lased Ben Heni;Mohamed Abu Abda;Mohamed Ben Belgacem Awani;Mohamed Lakhal"
     },
     {
@@ -7276,7 +7264,7 @@
     {
       "name": "Groupe Islamiste Combattant Tunisien",
       "schema": "Organization",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": "GICT;Groupe Combattant Tunisien;Grupo Combatiente Tunecino;Tunezyjska Grupa Bojowa;Tunisian Combatant Group;Tunéziai Harcoló Csoportok;Тунизийска бойна група"
     },
     {
@@ -7330,7 +7318,7 @@
     {
       "name": "Sergei Aleksandrovich BELOKOPYTOV",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Сергей Александрович БЕЛОКОПЫТОВ"
     },
     {
@@ -7558,7 +7546,7 @@
     {
       "name": "Naeem Jasem SULEIMAN",
       "schema": "Person",
-      "sanctions": "SYR - 2024/1517 (OJ L28052024) - 2024-05-28",
+      "sanctions": "SYR - 2024/1517 (OJ L28052024)",
       "aliases": "Naaeem Jasem SULEIMAN;Naaim Jasem SULEIMAN;Naim Jasem SULEIMAN;Na’eem Jasem SULEIMAN;Na’im Jasem SULEIMAN;نعيم جاسم سليمان"
     },
     {
@@ -7612,7 +7600,7 @@
     {
       "name": "Global Relief Foundation (GRF)",
       "schema": "Organization",
-      "sanctions": "TAQA - 329/2014 (OJ L98) - 2014-03-31",
+      "sanctions": "TAQA - 329/2014 (OJ L98)",
       "aliases": ""
     },
     {
@@ -7642,13 +7630,13 @@
     {
       "name": "Beik Mohammadlu",
       "schema": "Person",
-      "sanctions": "IRN - 267/2012 (OJ L88) - 2012-03-23",
+      "sanctions": "IRN - 267/2012 (OJ L88)",
       "aliases": ""
     },
     {
       "name": "Al-Haramain (Afghanistan branch)",
       "schema": "Organization",
-      "sanctions": "TAQA - 316/2012 (OJ L103) - 2012-04-12",
+      "sanctions": "TAQA - 316/2012 (OJ L103)",
       "aliases": ""
     },
     {
@@ -7684,7 +7672,7 @@
     {
       "name": "Al-Haramain (Albanian branch)",
       "schema": "Organization",
-      "sanctions": "TAQA - 316/2012 (OJ L103) - 2012-04-12",
+      "sanctions": "TAQA - 316/2012 (OJ L103)",
       "aliases": ""
     },
     {
@@ -7930,7 +7918,7 @@
     {
       "name": "Samir DABUL",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Samir Daaboul"
     },
     {
@@ -8008,7 +7996,7 @@
     {
       "name": "Ja'miyat Al Ta'awun Al Islamiyya",
       "schema": "Organization",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": "JIT;Jam'yah Ta'awun Al-Islamia;SOCIEDADE DE COOPERAÇÃO ISLÂMICA;SOCIETÀ COOPERATIVA ISLAMICA;SOCIÉTÉ de COOPÉRATION ISLAMIQUE;Society of Islamic Cooperation"
     },
     {
@@ -8032,7 +8020,7 @@
     {
       "name": "Aly Soliman Massoud Abdul Sayed",
       "schema": "Person",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": "Adam;Ibn El Qaim;Mohamed Osman"
     },
     {
@@ -8212,7 +8200,7 @@
     {
       "name": "Gennadii Viktorovich TARAKANOV",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Геннадий Викторович ТАРАКАНОВ"
     },
     {
@@ -8566,7 +8554,7 @@
     {
       "name": "Shahid Beheshti University",
       "schema": "Organization",
-      "sanctions": "IRN - 2025/1559 (OJ L202501559) - 2025-07-29",
+      "sanctions": "IRN - 2025/1559 (OJ L202501559)",
       "aliases": ""
     },
     {
@@ -8578,7 +8566,7 @@
     {
       "name": "Razan OTHMAN",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "رزان عثمان"
     },
     {
@@ -8764,7 +8752,7 @@
     {
       "name": "Bashar Sabawi Ibrahim Hasan Al-Tikriti",
       "schema": "Person",
-      "sanctions": "IRQ - 2025/1751 (OJ L202501751) - 2025-08-14",
+      "sanctions": "IRQ - 2025/1751 (OJ L202501751)",
       "aliases": "Ali Zafir ‘Abdullah’;Bashar Al-Nasiri;Bashar Sabawi Ibrahim Hasan Al-Bayjat;Bashar Sab’awi Ibrahim Hasan Al-Tikriti;Bashir Sabawi Ibrahim Al-Hassan Al-Tikriti;Bashir Sab’awi Ibrahim Al-Hasan Al-Tikriti"
     },
     {
@@ -8794,7 +8782,7 @@
     {
       "name": "Megatrade",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": ""
     },
     {
@@ -8896,7 +8884,7 @@
     {
       "name": "Ahlu Sunna wa Jamaah",
       "schema": "Organization",
-      "sanctions": "EUAQ - 2023/845 (OJ L109 I) - 2023-04-24;TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "EUAQ - 2023/845 (OJ L109 I) - 2023-04-24;TAQA - 34/2012 (OJ L15)",
       "aliases": "ASwJ;Ahl al-Sunna wa al-Jamaa;Ahlu Sunnah Wajamo;Ahlu al-Sunnah wal-Jamaah;Al-Shabaab;Al-Shabaab em Moçambique;Al-Shabaab in Mozambique;Al-Shabaab în Mozambic;Ansar Al-Sunna;Ansar al-Islam;Ansar al-Sunna Army;Apoiantes Curdos do Islão;Apoiantes do Islão no Curdistão;Asz-Szabab;Asz-Szabab w Mozambiku;Devotees of Islam;Devotos del Islam;Devotos do Islão;Ejército Ansar al-Sunna;Estado Islâmico do Iraque e da Síria — Moçambique;Estado Islâmico — Moçambique;Exército Ansar al-Sunna;Followers of Islam in Kurdistan;ISIL-M;ISIS-Mosambik;ISIS-Mozambic;ISIS-Mozambik;ISIS-Mozambique;ISIS-Moçambique;ISIS–Mozambik;Irako ir Sirijos Islamo valstybės Mozambiko atšaka;Islamic State -Mozambique;Islamic State of Iraq and Syria – Mozambique;Islamitische Staat in Irak en Syrië — Mozambique;Islamitische Staat — Mozambique;Islamo valstybės Mozambiko atšaka;Islamska država Iraka in Sirije – Mozambik,;Islamska država – Mozambik;Islámský stát - Mosambik;Islámský stát v Iráku a Sýrii - Mosambik;Jaish Ansar al-Sunna;Jund al-Islam;Kurdish Taliban;Kurdistan Supporters of Islam;Mozambique Wilaya of the Islamic State;Mozambique Wilaya van de Islamitische Staat;Państwo Islamskie w Iraku i Syrii – Mozambik;Państwo Islamskie – Mozambik;Provincia Mozambic a Statului Islamic;Seguidores del Islam en Kurdistán;Seguidores do Islão no Curdistão;Simpatizantes del Islam en Kurdistán;Simpatizantes kurdos del Islam;Soldados de Deus;Soldados de Dios;Soldados del Islam;Soldados do Islão;Soldiers of God;Soldiers of Islam;Statul Islamic din Irak și Siria – Mozambic;Statul Islamic – Mozambic;Supporters of Islam in Kurdistan;Swahili Sunna;Talibanes kurdos;Wilaja Mozambik Państwa Islamskiego;aš-Šabáb;aš-Šabáb v Mosambiku;Войници на бог;Войници на исляма;Кюрдски поддръжници на исляма;Кюрдски талибани;Поданици на исляма;Поддръжници на исляма в Кюрдистан;Последователи на исляма в Кюрдистан"
     },
     {
@@ -8980,7 +8968,7 @@
     {
       "name": "Abdelhalim Hafed Abdelfattah Remadna",
       "schema": "Person",
-      "sanctions": "TAQA - 36/2011 (OJ L14) - 2011-01-18",
+      "sanctions": "TAQA - 36/2011 (OJ L14)",
       "aliases": "Abdelhalim Remadna;Jalloul"
     },
     {
@@ -9004,7 +8992,7 @@
     {
       "name": "Ahmad Islam Santos",
       "schema": "Person",
-      "sanctions": "TAQA - 2017/1773 (OJ L251) - 2017-09-30",
+      "sanctions": "TAQA - 2017/1773 (OJ L251)",
       "aliases": "Abu Abdullah Santos;Abu Hamsa;Ahmed Islam;Aki;Akmad Santos;Aqi;Faisal Santos;Hilarion Del Rosario Santos;Hilarion Del Rosario Santos, III;Hilarion Santos, III;Lakay"
     },
     {
@@ -9064,7 +9052,7 @@
     {
       "name": "Mohammad JABER",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Mohamed JABER;Mohamed JABIR;Mohammad JABIR;Mohammed JABER;Mohammed JABIR;Muhammad JABER;Muhammad JABIR;محمد جابر"
     },
     {
@@ -9130,7 +9118,7 @@
     {
       "name": "Kamal CHEIKHA",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Kamal al-Sheikha"
     },
     {
@@ -9142,7 +9130,7 @@
     {
       "name": "Riyad Shalish",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Riyad CHALICHE;Riyad SHALEESH;رياض شاليش"
     },
     {
@@ -9172,7 +9160,7 @@
     {
       "name": "Nikolai Olegovich SYTOV",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Николай Олегович СЫТОВ"
     },
     {
@@ -9226,7 +9214,7 @@
     {
       "name": "Isam Ali Mohamed Alouche",
       "schema": "Person",
-      "sanctions": "TAQA - 1102/2009 (OJ L303) - 2009-11-16",
+      "sanctions": "TAQA - 1102/2009 (OJ L303)",
       "aliases": "Mansour Thaer"
     },
     {
@@ -9238,7 +9226,7 @@
     {
       "name": "Abdallah al- Masri",
       "schema": "Person",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": "Abdullah Ragab;Abu Al-Ward;Abu Naim;Salem Nor Eldin Amohamed Al-Dabski"
     },
     {
@@ -9274,7 +9262,7 @@
     {
       "name": "Saman Tose'e Asia",
       "schema": "Organization",
-      "sanctions": "IRN - 2025/1559 (OJ L202501559) - 2025-07-29",
+      "sanctions": "IRN - 2025/1559 (OJ L202501559)",
       "aliases": "SATA"
     },
     {
@@ -9352,7 +9340,7 @@
     {
       "name": "Igor Grigoryevich SHCHEPELIN",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Игорь Григорьевич ЩЕПЕЛИН"
     },
     {
@@ -9412,7 +9400,7 @@
     {
       "name": "International Union of Public Associations ‘Great Don Army’",
       "schema": "Organization",
-      "sanctions": "UKR - 2020/398 (OJ L78) - 2020-03-14",
+      "sanctions": "UKR - 2020/398 (OJ L78)",
       "aliases": "Международный Союз Общественных Объединений ‘Всевеликое Войско Донское’"
     },
     {
@@ -9526,7 +9514,7 @@
     {
       "name": "Andrey Borisovich SHEIN",
       "schema": "Person",
-      "sanctions": "UKR - 2020/398 (OJ L78) - 2020-03-14",
+      "sanctions": "UKR - 2020/398 (OJ L78)",
       "aliases": "Андрей Борисович ШЕИН"
     },
     {
@@ -9562,7 +9550,7 @@
     {
       "name": "General Intelligence Directorate [Syria]",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Bendrosios žvalgybos direktoratas [Sirija];Dirección de Información general [Siria];Directoraat algemene inlichtingen [Syrië];Directorat des renseignements généraux [Syrie];Direcção de Informações Gerais [Síria];Direcția informațiilor generale [Siria];Direktorat Allgemeiner Nachrichtendienst [Syrien];Direktoratet for almindelige ef-terretninger [Syrien];Direktoratet för säkerhetstjänsten [Syrien];Direttorat tal-informazzjoni ġenerali [Sirja];Direzione delle informazioni generali [Siria];Dyrekcja wywiadu ogólnego [Syria];Galvenā izlūkdienesta direktorāts [Sīrija];Pealuuredirektoraat [Süüria];Riaditeľstvo pre všeobecné spravodajstvo [Sýria];Splošna obveščevalna služba [Sirija];yleisen tiedustelun pääosasto [Syyria];Általános Hírszerzési Igazgatóság [szíria];ředitelství pro všeobecné zpravodajství [Sýrie];Διεύθυνση γενικών πληροφοριών [Συρία];Дирекция „Общо разузнаване“ [Сирия]"
     },
     {
@@ -9634,7 +9622,7 @@
     {
       "name": "Iran Saffron Co.",
       "schema": "Organization",
-      "sanctions": "IRN - 2025/1559 (OJ L202501559) - 2025-07-29",
+      "sanctions": "IRN - 2025/1559 (OJ L202501559)",
       "aliases": "Iran Saffron;Iran Saffron Company;Iran Safron;Iransaffron Co.;Iráni Sáfrány;Iráni Sáfrány Vállalat"
     },
     {
@@ -9820,19 +9808,19 @@
     {
       "name": "Abou Ismail el Jendoubi",
       "schema": "Person",
-      "sanctions": "TAQA - 36/2011 (OJ L14) - 2011-01-18",
+      "sanctions": "TAQA - 36/2011 (OJ L14)",
       "aliases": "Abou Ismail Al Djoundoubi;Abu Ismail;Tarek Ben Habib Ben Al-Toumi Al-Maaroufi"
     },
     {
       "name": "Sheikh Hassan Dahir Aweys",
       "schema": "Person",
-      "sanctions": "TAQA - 290/2013 (OJ L87) - 2013-03-26",
+      "sanctions": "TAQA - 290/2013 (OJ L87)",
       "aliases": "Ahmed Dahir Aweys;Aweys Hassan Dahir;Hassan Dahir Awes;Hassan Dahir Aweys;Hassan Tahir Oais;Hassan Tahir Uways;Hassen Dahir Aweyes;Mohammed Hassan Ibrahim;Shaykh Hassan Dahir Awes;Sheikh Aweys;Sheikh Hassan;Sheikh Hassan Dahir Aweys Ali"
     },
     {
       "name": "Aleksandr Vladimirovich BUYANOV",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Александр Владимирович БУЯНОВ"
     },
     {
@@ -9940,7 +9928,7 @@
     {
       "name": "Yurii Petrovich ONISHCHUK",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Юрий Петрович ОНИЩУК;Юрій Петрович ОНИЩУК"
     },
     {
@@ -10006,7 +9994,7 @@
     {
       "name": "Political Security Directorate [Syria]",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Dirección de Seguridad política [Siria];Directoraat politieke veiligheid [Syrië];Directorat de la sécurité politique [Syrie];Direcção de Segurança Política [Síria];Direcția de securitate politică [Siria];Direktorat Politische Sicherheit [Syrien];Direktorat za politično varnost [Sirija];Direktoratet for politisk sikkerhed [Syrien];Direktoratet för statens säkerhet [Syrien];Direttorat tal-politika ta' sigurtà [Sirja];Direzione della sicurezza politica [Siria];Dyrekcja bezpieczeństwa politycznego [Syria];Poliitilise julgeoleku direktoraat [Süüria];Politikai Biztonsági Igazgatóság [szíria];Politinio saugumo direktoratas [Sirija];Politiskās drošības direktorāts [Sīrija];Riaditeľstvo pre politickú bezpečnosť [Sýria];poliittisen turvallisuuden pääosasto [Syyria];ředitelství pro bezpečnostní politiku [Sýrie];Διεύθυνση πολιτικής ασφάλειας [Συρία];Дирекция за политическа сигурност [Сирия]"
     },
     {
@@ -10204,7 +10192,7 @@
     {
       "name": "Hammam al-Jazairi",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Houmam JAZA'IRI;Humam al-Jazaeri"
     },
     {
@@ -10216,7 +10204,7 @@
     {
       "name": "Mourad Ben Hédi Ben Ali MEHDOUI",
       "schema": "Person",
-      "sanctions": "TUN - 2026/238 (OJ L202600238) - 2026-01-30",
+      "sanctions": "TUN - 2026/238 (OJ L202600238)",
       "aliases": ""
     },
     {
@@ -10252,7 +10240,7 @@
     {
       "name": "Pyotr Vladimirovich VAKULENKO",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Пётр Владимирович ВАКУЛЕНКО"
     },
     {
@@ -10264,7 +10252,7 @@
     {
       "name": "Ministry of Defence [Syria]",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Aizsardzības ministrija;Forsvarsministeriet;Försvarsministeriet;Gynybos ministerija;Kaitseministeerium;Ministerie van Defensie;Ministero della difesa;Ministerstvo obrany;Ministerstwo Obrony;Ministeru tad-Difiża;Ministerul Apărării;Ministrerio de Defensa;Ministrstvo za obrambo;Ministère de la défense;Ministério da Defesa;Puolustusministeriö;Syrský národní bezpečnostní úřad;Verteidigungs-ministerium;Védelmi Minisztérium;Υπουργείο Άμυνας;Министерство на отбраната"
     },
     {
@@ -10276,7 +10264,7 @@
     {
       "name": "Luís PÉREZ OLIVAS",
       "schema": "Person",
-      "sanctions": "NIC - 2024/2672 (OJ L09102024) - 2024-10-10",
+      "sanctions": "NIC - 2024/2672 (OJ L09102024)",
       "aliases": ""
     },
     {
@@ -10318,13 +10306,13 @@
     {
       "name": "Habib Ben Kaddour Ben Mustapha BEN ZAKIR",
       "schema": "Person",
-      "sanctions": "TUN - 2026/238 (OJ L202600238) - 2026-01-30",
+      "sanctions": "TUN - 2026/238 (OJ L202600238)",
       "aliases": ""
     },
     {
       "name": "Sofiene Ben Habib Ben Haj Hamda BEN ALI",
       "schema": "Person",
-      "sanctions": "TUN - 2026/238 (OJ L202600238) - 2026-01-30",
+      "sanctions": "TUN - 2026/238 (OJ L202600238)",
       "aliases": ""
     },
     {
@@ -10414,13 +10402,13 @@
     {
       "name": "Meherez ben Ahdoud ben Amdouni",
       "schema": "Person",
-      "sanctions": "TAQA - 577/2011 (OJ L159) - 2011-06-16",
+      "sanctions": "TAQA - 577/2011 (OJ L159)",
       "aliases": "Abu Thale;Amdouni Mehrez ben Tah;Fabio Fusco;Meherez Hamdouni;Mehrez Ben Mahmoud Ben Sassi Al-Amdouni;Mohamed Hassan"
     },
     {
       "name": "Aviatrans Anstalt",
       "schema": "Organization",
-      "sanctions": "IRQ - 785/2006 (OJ L138) - 2006-05-23",
+      "sanctions": "IRQ - 785/2006 (OJ L138)",
       "aliases": "Aviatrans Establishment"
     },
     {
@@ -10444,7 +10432,7 @@
     {
       "name": "Calib Trinidad",
       "schema": "Person",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": "Abdukahlil;Abdul Khalil;Abu Khalil;Angelo Ramirez Trinidad;Anis;Kalib Trinidad"
     },
     {
@@ -10456,7 +10444,7 @@
     {
       "name": "Adel Ben Al-Azhar Ben Youssef Ben Soltane",
       "schema": "Person",
-      "sanctions": "TAQA - 2015/64 (OJ L11) - 2015-01-17",
+      "sanctions": "TAQA - 2015/64 (OJ L11)",
       "aliases": "Adel Ben Al-Azhar Ben Youssef Hamdi;Zakariya"
     },
     {
@@ -10504,7 +10492,7 @@
     {
       "name": "Fayez al-Asi",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Fayez ASI;فايز أساي"
     },
     {
@@ -10588,7 +10576,7 @@
     {
       "name": "Slaheddine Ben Haj Hamda Ben Haj Hassen BEN ALI",
       "schema": "Person",
-      "sanctions": "TUN - 2026/238 (OJ L202600238) - 2026-01-30",
+      "sanctions": "TUN - 2026/238 (OJ L202600238)",
       "aliases": ""
     },
     {
@@ -10654,7 +10642,7 @@
     {
       "name": "Al Jazerra",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "El Jazireh"
     },
     {
@@ -10816,7 +10804,7 @@
     {
       "name": "Al-Haramain Foundation (Union of the Comoros)",
       "schema": "Organization",
-      "sanctions": "TAQA - 316/2012 (OJ L103) - 2012-04-12",
+      "sanctions": "TAQA - 316/2012 (OJ L103)",
       "aliases": "Al-Haramain Foundation (Comore-szigetek);Al-Haramain Foundation (Komorerna);Al-Haramain Foundation (Komorien liitto);Al-Haramain Foundation (Komoru salas);Al-Haramain Foundation (Komorų Sąjunga);Al-Haramain Foundation (Unie der Comoren);Al-Haramain Foundation (Union der Komoren);Al-Haramain Foundation (Unione delle Comore);Al-Haramain Foundation (Unionen Comorerne);Al-Haramain Foundation (União das Ilhas Comores);Al-Haramain Foundation (Unión de la Comoras);Al-Haramain Foundation (Κομόρες);Fondation Al-Haramain (Union des Comores)"
     },
     {
@@ -10942,7 +10930,7 @@
     {
       "name": "Islamic Movement of Uzbekistan",
       "schema": "Organization",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": "IMU;MIU;Mouvement islamique de l'Ouzbékistan;Movimento Islâmico do Usbequistão;Movimento islamico dell'Uzbekistan;Ισλαµικό Κίνηµα του Ουζµπεκιστάν"
     },
     {
@@ -11014,7 +11002,7 @@
     {
       "name": "Darya Vitalyevna KRIVOPALOVA",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Дарья Витальевна КРИВОПАЛОВА"
     },
     {
@@ -11128,7 +11116,7 @@
     {
       "name": "Leila Bent Mohamed Ben Rhouma TRABELSI",
       "schema": "Person",
-      "sanctions": "TUN - 2020/115 (OJ L22) - 2020-01-29",
+      "sanctions": "TUN - 2020/115 (OJ L22)",
       "aliases": ""
     },
     {
@@ -11200,7 +11188,7 @@
     {
       "name": "Organisation for Technological Industries",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Technical Industries Corporation (TIC)"
     },
     {
@@ -11270,12 +11258,6 @@
       "aliases": "Buycombank"
     },
     {
-      "name": "Evgeniy Grigorievitch KAPSHUK",
-      "schema": "Person",
-      "sanctions": "UKR - 2023/806 (OJ L101) - 2022-12-16",
-      "aliases": "Jevgenij Grigorjevitj KAPSJUK;Jevgenij Kapšuk;Евгений Григорьевич КАПШУК"
-    },
-    {
       "name": "Houshang Nobari",
       "schema": "Person",
       "sanctions": "IRN - 2025/1982 (OJ L202501982) - 2025-09-29",
@@ -11320,7 +11302,7 @@
     {
       "name": "Than Oo",
       "schema": "Person",
-      "sanctions": "MMR - 2020/562 (OJ L130) - 2020-04-25",
+      "sanctions": "MMR - 2020/562 (OJ L130)",
       "aliases": ""
     },
     {
@@ -11350,13 +11332,13 @@
     {
       "name": "Mohamed Montassar Ben Kbaier Ben Mohamed MEHERZI",
       "schema": "Person",
-      "sanctions": "TUN - 2026/238 (OJ L202600238) - 2026-01-30",
+      "sanctions": "TUN - 2026/238 (OJ L202600238)",
       "aliases": ""
     },
     {
       "name": "Sergei Anatolyevich AGEEV",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Сергей Анатольевич АГЕЕВ"
     },
     {
@@ -11530,7 +11512,7 @@
     {
       "name": "Specialized Devices and Systems",
       "schema": "Organization",
-      "sanctions": "UKR - 2025/527 (OJ L202500527) - 2025-03-16",
+      "sanctions": "UKR - 2025/527 (OJ L202500527)",
       "aliases": "Dispozitive și sisteme specializate;Nejavno dioničko društvo ,Istraživački i proizvodni centar’ Specijalizirani uređaji i sustav;Non-Public Joint Stock Company “Research and Production Center” Specialized Devices and Systems;SPS CJSC;Societatea pe acțiuni de tip închis «Centrul pentru cercetare și producție» Dispozitive și sisteme specializate;nejavna delniška družba ,Research and Production Center‘ Specialized Devices and Systems;Непубличное Акционерное Общество “Научно-Производственный Центр ‘Специализированные Приборы И Системы’”"
     },
     {
@@ -11596,7 +11578,7 @@
     {
       "name": "Nikolai Aleksandrovich NOVIKOV",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Николай Александрович НОВИКОВ"
     },
     {
@@ -11650,7 +11632,7 @@
     {
       "name": "PRO-GAIN GROUP CORPORATION",
       "schema": "Organization",
-      "sanctions": "PRK - 2018/1231 (OJ L231/11) - 2017-09-14",
+      "sanctions": "PRK - 2018/1231 (OJ L231/11) - 2018-03-30",
       "aliases": ""
     },
     {
@@ -11812,7 +11794,7 @@
     {
       "name": "Al-Arabi Trading Company",
       "schema": "Organization",
-      "sanctions": "IRQ - 785/2006 (OJ L138) - 2006-05-23",
+      "sanctions": "IRQ - 785/2006 (OJ L138)",
       "aliases": ""
     },
     {
@@ -11824,7 +11806,7 @@
     {
       "name": "Sergey Nikolayevich STANKEVICH",
       "schema": "Person",
-      "sanctions": "UKR - 2020/398 (OJ L78) - 2020-03-14",
+      "sanctions": "UKR - 2020/398 (OJ L78)",
       "aliases": "Сергей Николаевич СТАНКЕВИЧ"
     },
     {
@@ -11848,7 +11830,7 @@
     {
       "name": "National Liberation Army",
       "schema": "Organization",
-      "sanctions": "TERR - 2025/206 (L 202500206) - 2025-02-01",
+      "sanctions": "TERR - 2025/206 (L 202500206)",
       "aliases": "Armata de Eliberare Națională;Armée de libération nationale;Den Nationale Befrielseshær;Ejército de Liberación Nacional;Esercito di Liberazione Nazionale;Exército de Libertaçao Nacional;Exército de Libertação Nacional;Kansallinen vapautusarmeija;L-Armata għal-Liberazzjoni Nazzjonali;Nacionalinė išlaisvinimo armija;Nacionalna oslobodilačka vojska;Nacionalna osvobodilna vojska;Nacionālā atbrīvošanās armija;Narodowa Armia Wyzwolenia;Nationaal Bevrijdingsleger;Nationale Befreiungsarmee;Nationella befrielsearmén;Nemzeti Felszabadítási Hadsereg;Národná oslobodzovacia armáda;Národně osvobozenecká armáda;Rahvuslik Vabastusarmee;an tArm um Shaoradh Náisiúnta;Εθνικός Απελευθερωτικός Στρατός;Национална армия за освобождение"
     },
     {
@@ -11884,7 +11866,7 @@
     {
       "name": "Le Groupe Salafiste pour la Prédiction et le Combat",
       "schema": "Organization",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": "AQIM;AQMI;Al Qaïda au Maghreb islamique;Al-Qaida organizācija Islama Magrebas valstīs;GSPC;Grupo Salafista de Prédica e Combate;Grupo Salafista para la Predicación y el Combate;Gruppo salafista per la predicazione e il combattimento;Organização da Al-Qaida no Magrebe Islâmico;Organizația Al-Qaida în Magrebul islamic;Salafist Group for Call and Combat;The Organization of Al-Qaida in the Islamic Maghreb;Οµάδα σαλαφιστών µαχητών και ιεροκηρύκων"
     },
     {
@@ -11908,7 +11890,7 @@
     {
       "name": "Al-Aqsa e.V.",
       "schema": "Organization",
-      "sanctions": "TERR - 2025/206 (L 202500206) - 2025-02-01",
+      "sanctions": "TERR - 2025/206 (L 202500206)",
       "aliases": "Al-Aqsa Martelarenbrigade;Sdružení Al-Aksá e.V.;Stowarzyszenie Al-Aksa;Združenie al-Aksá;Σωματείο Αλ-Ακσά;сдружение „Ал-Акса“"
     },
     {
@@ -11926,7 +11908,7 @@
     {
       "name": "Hizbul Mujahideen",
       "schema": "Organization",
-      "sanctions": "TERR - 2025/206 (L 202500206) - 2025-02-01",
+      "sanctions": "TERR - 2025/206 (L 202500206)",
       "aliases": "HM;Hisbollah-Mudschaheddin;Hizb al-Mudžáhidín;Hizbu-l-mudžáhidín;Hizbul Mudjahideen;Hizbul Mudzsahedin;Hizbul Mudżahedin;Hizbul Mujahedin;Hizbul Mujahidin;Hizbul Mujaidine;Hizbul Muyahidín;Partido dos Mujaidines;Χιζμπουλ Μουτζαχεντιν;Муджахидини на Хизбула"
     },
     {
@@ -12010,7 +11992,7 @@
     {
       "name": "Saeid HASHEMI MOGHADAM",
       "schema": "Person",
-      "sanctions": "TERR - 2025/206 (L 202500206) - 2025-02-01",
+      "sanctions": "TERR - 2025/206 (L 202500206)",
       "aliases": ""
     },
     {
@@ -12046,7 +12028,7 @@
     {
       "name": "Ahmed Sultan",
       "schema": "Person",
-      "sanctions": "IRQ - 1086/2004 (OJ L207) - 2004-06-09",
+      "sanctions": "IRQ - 1086/2004 (OJ L207)",
       "aliases": "Adnan S. Hasan Ahmed;Hasan Ahmed S. Adnan"
     },
     {
@@ -12172,7 +12154,7 @@
     {
       "name": "Al Akhtar Trust",
       "schema": "Organization",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": "Akhtarabad Medical Camp;Al-Akhtar Medical Centre;Al-Akhtar Trust International;Azmat Pakistan Trust;Azmat-e-Pakistan Trust;Pakistan Relief Foundation;Pakistani Relief Foundation"
     },
     {
@@ -12256,7 +12238,7 @@
     {
       "name": "Korea National Insurance Corporation",
       "schema": "Organization",
-      "sanctions": "PRK - 2017/1509 (OJ L224) - 2017-09-01",
+      "sanctions": "PRK - 2017/1509 (OJ L224)",
       "aliases": "Korea Foreign Insurance Company;Korean National Insurance Corporation (KNIC)"
     },
     {
@@ -12286,7 +12268,7 @@
     {
       "name": "Munir Al-Kubaysi",
       "schema": "Person",
-      "sanctions": "IRQ - 1086/2004 (OJ L207) - 2004-06-09",
+      "sanctions": "IRQ - 1086/2004 (OJ L207)",
       "aliases": "Muneer Al-Kubaisi;Munir A Mamduh Awad;Munir Al Qubaysi;Munir Awad"
     },
     {
@@ -12460,7 +12442,7 @@
     {
       "name": "Bunyan Damascus Private JSC",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Bunyan Damascus Private Joint Stock Company"
     },
     {
@@ -12526,7 +12508,7 @@
     {
       "name": "Abdul Abdillah",
       "schema": "Person",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": "Abubakar Abdillah;Feliciano Semborio Delos Reyes (jr)"
     },
     {
@@ -12622,7 +12604,7 @@
     {
       "name": "Svetlana Vasilievna ZAPOROZHSKAYA",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Светлана Васильевна ЗАПОРОЖСКАЯ"
     },
     {
@@ -12706,7 +12688,7 @@
     {
       "name": "Aleksandr Gennadyevich KOMBAROV",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Aleksandr Gaennadyevich KOMBAROV;Александр Геннадьевич КОМБАРОВ"
     },
     {
@@ -12754,7 +12736,7 @@
     {
       "name": "Technology Cooperation Office of the Iranian President’s Office",
       "schema": "Organization",
-      "sanctions": "IRN - 2025/1559 (OJ L202501559) - 2025-07-29",
+      "sanctions": "IRN - 2025/1559 (OJ L202501559)",
       "aliases": "Amt für technologische Zusammenarbeit;Biroul de cooperare tehnologică al Biroului președintelui iranian;Biuro Współpracy w zakresie Technologii w gabinecie prezydenta Iranu;Bureau de coopération technologique du Bureau du Président iranien;CITC;Center for Innovation and Technology;Center za inovacije in tehnologijo;Centro de Inovação e Tecnologia;Centro di innovazione e tecnologia;Centrul pentru inovare și tehnologie;Centrum Innowacji i Technologii;Gabinete de Cooperação Tecnológica da Presidência Iraniana;Iraani presidendi kantselei Technology Cooperation Office (TCO);Irano prezidentūros technologinio bendradarbiavimo biuras;TCO of the Iranian President’s Office;Technology Cooperation Office (TCO) under den iranske præsidents kontor;Technology Cooperation Office (TCO) vid den iranske presidentens kansli;Ufficio per la cooperazione tecnologica;Urad za tehnološko sodelovanje urada iranskega predsednika;dar žinomas kaip Inovacijų ir technologijų centras;innovatsiooni- ja tehnoloogiakeskus;tal-Uffiċċju tal-President Iranjan;Úřad pro technologickou spolupráci (TCO) Kanceláře íránského prezidenta;Γραφείο Τεχνολογικής Συνεργασίας της Ιρανικής Προεδρίας;Κέντρο Καινοτομίας και Τεχνολογίας;Служба за сътрудничество в областта на технологиите към службата на иранския президент;Център за иновации и технологии"
     },
     {
@@ -12922,7 +12904,7 @@
     {
       "name": "Khalid Qaddour",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30;SYR - 2022/840 (OJ L148) - 2015-01-27",
+      "sanctions": "SYR - 2020/716 (OJ L168);SYR - 2022/840 (OJ L148) - 2015-01-27",
       "aliases": "Khaled Kaddour;Khaled Qaddour;Khaled Qaddur;Khaled Qadour;Khalid Kaddour;Khalid QADDUR;Khalid Qadour;خالد قدور"
     },
     {
@@ -13054,7 +13036,7 @@
     {
       "name": "Harakat-ul Jihad Islami",
       "schema": "Organization",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": "Al-Faran;Al-Hadid;Al-Hadith;HUA;HUJI;HUM;Harakat Ul-Ansar;Harakat Ul-Mujahideen;Harakat Ul-Mujahidin;Harakat ul Jihad-e-Islami;Harakat-ul-Ansar;Harkat-al-Jihad-ul Islami;Harkat-ul-Jehad-al-Islami;Harkat-ul-Jihad-al Islami;Mouvement de la guerre sainte islamique;Movement of Islamic Holy War;Movimento da Guerra Santa Islâmica;Движение на ислямската свещена война"
     },
     {
@@ -13192,7 +13174,7 @@
     {
       "name": "Bassam HANNA",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "بسام حنا"
     },
     {
@@ -13312,7 +13294,7 @@
     {
       "name": "Farah MELIAD",
       "schema": "Person",
-      "sanctions": "TERR - 2025/206 (L 202500206) - 2025-02-01",
+      "sanctions": "TERR - 2025/206 (L 202500206)",
       "aliases": ""
     },
     {
@@ -13552,7 +13534,7 @@
     {
       "name": "Hayet Bent Haj Hamda Ben Haj Hassen BEN ALI",
       "schema": "Person",
-      "sanctions": "TUN - 2026/238 (OJ L202600238) - 2026-01-30",
+      "sanctions": "TUN - 2026/238 (OJ L202600238)",
       "aliases": ""
     },
     {
@@ -13576,7 +13558,7 @@
     {
       "name": "Agus Dwikarna",
       "schema": "Person",
-      "sanctions": "TAQA - 583/2014 (OJ L160) - 2014-05-29",
+      "sanctions": "TAQA - 583/2014 (OJ L160)",
       "aliases": ""
     },
     {
@@ -13726,7 +13708,7 @@
     {
       "name": "Sergei Leonidovich BARYBIN",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Сергей Леонидович БАРЫБИН"
     },
     {
@@ -13894,7 +13876,7 @@
     {
       "name": "Abd El Kader Mahmoud Mohamed El Sayed",
       "schema": "Person",
-      "sanctions": "TAQA - 577/2011 (OJ L159) - 2011-06-16",
+      "sanctions": "TAQA - 577/2011 (OJ L159)",
       "aliases": "Abdel Khader Mahmoud Mohamed el Sayed;Kader Es Sayed"
     },
     {
@@ -13996,7 +13978,7 @@
     {
       "name": "Business Lab",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": ""
     },
     {
@@ -14050,13 +14032,13 @@
     {
       "name": "Islamic Peacekeeping International Brigade",
       "schema": "Organization",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": "Brigada Internacional Islámica;Brigada Internacional Islâmica;International Battalion;International Brigade;Islamic International Brigade;Islamic Peacekeeping Army;Islamic Peacekeeping Battalion;Islamic Peacekeeping Brigade;the International Brigade;the Islamic Peacekeeping Army;the Islamic Peacekeeping Brigade"
     },
     {
       "name": "Polina Igorevna TSVETKOVA",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Полина Игоревна ЦВЕТКОВА;Поліна Iгорівна ЦВЄТКОВА"
     },
     {
@@ -14290,7 +14272,7 @@
     {
       "name": "Movement ‘Novorossiya’ of Igor STRELKOV",
       "schema": "Organization",
-      "sanctions": "UKR - 2020/1267 (OJ L298) - 2020-09-12",
+      "sanctions": "UKR - 2020/1267 (OJ L298)",
       "aliases": "Движение ‘Новороссия’ Игоря СТРЕЛКОВА"
     },
     {
@@ -14350,7 +14332,7 @@
     {
       "name": "Aleksandr Pavlovich BARANOV",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Александр Павлович БАРАНОВ"
     },
     {
@@ -14506,7 +14488,7 @@
     {
       "name": "Tariq Anwar El-Sayed Ahmed",
       "schema": "Person",
-      "sanctions": "TAQA - 577/2011 (OJ L159) - 2011-06-16",
+      "sanctions": "TAQA - 577/2011 (OJ L159)",
       "aliases": "Amr Al-Fatih Fathi;Hamdi Ahmad Farag;Tarek Anwar El Sayed Ahmad"
     },
     {
@@ -14542,7 +14524,7 @@
     {
       "name": "Al-Haramain (Bangladesh branch)",
       "schema": "Organization",
-      "sanctions": "TAQA - 316/2012 (OJ L103) - 2012-04-12",
+      "sanctions": "TAQA - 316/2012 (OJ L103)",
       "aliases": ""
     },
     {
@@ -14674,7 +14656,7 @@
     {
       "name": "Maksim Yuryevich KABANOV",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Максим Юрьевич КАБАНОВ"
     },
     {
@@ -14884,7 +14866,7 @@
     {
       "name": "Centre de Recherche de Kaboun",
       "schema": "Organization",
-      "sanctions": "CHEM - 2019/84 (OJ L18 I) - 2019-01-21;SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "CHEM - 2019/84 (OJ L18 I) - 2019-01-21;SYR - 2020/716 (OJ L168)",
       "aliases": "CERS;Centre d'Études et de Recherches Scientifiques;Centre d’Etude et de Recherche Scientifique (CERS);Centre d’études et de recherches syrien (CERS);SSRC;Scientific Studies and Research Center (SSRC);Scientific Studies and Research Centre"
     },
     {
@@ -14896,7 +14878,7 @@
     {
       "name": "Great Islamic Eastern Warriors Front",
       "schema": "Organization",
-      "sanctions": "TERR - 2025/206 (L 202500206) - 2025-02-01",
+      "sanctions": "TERR - 2025/206 (L 202500206)",
       "aliases": "Didysis islamo rytų karių frontas;Frente de Guerreros del Gran Oriente Islámico;Front der islamischen Kämpfer des Großen Ostens;Front islamique des combattants du Grand Orient;Front islamských bojovníkov Veľkého východu;Front van Voorvechters voor het Grote Islamitische Oosten;Fronta Mór Laochra Ioslamacha an Oirthir;Fronta islamskih bojevnikov velikega vzhoda;Fronta islámských bojovníků Velkého východu;Fronta ratnika velikog islamskog istoka;Fronte islamico dei combattenti del grande oriente;Förtrupperna för ett islamiskt Stororienten;Grande Frente Islâmica Oriental de Combatentes;IBDA-C;Islamski Front Bojowników o Wielki Wschód;Marele Front de Est Islamic al Războinicilor;Nagy Iszlám Keleti Harci Front;Suur Islami Idavõitlejate Rinne;il-Front Iżlamiku tal-Ġellieda tal-Lvant il-Kbir;İslami Büyük Doğu Akıncılar Cephesi;Μέγα Ισλαμικό Μέτωπο των Πολεμιστών της Ανατολής;Фронт на великите ислямски източни воини"
     },
     {
@@ -14974,7 +14956,7 @@
     {
       "name": "Kseniya Sergeevna KISELEVA",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Ксения Сергеевна КИСЕЛЕВА"
     },
     {
@@ -14992,7 +14974,7 @@
     {
       "name": "Sergey Gennadevich TSYPLAKOV",
       "schema": "Person",
-      "sanctions": "UKR - 2020/1267 (OJ L298) - 2020-09-12",
+      "sanctions": "UKR - 2020/1267 (OJ L298)",
       "aliases": "Serhiy Hennadiyovych TSYPLAKOV;Сергей Геннадьевич ЦЫПЛАКОВ;Сергій Геннадійович ЦИПЛАКОВ"
     },
     {
@@ -15118,7 +15100,7 @@
     {
       "name": "Mirza",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": ""
     },
     {
@@ -15136,7 +15118,7 @@
     {
       "name": "Nasim al Sahrawi",
       "schema": "Person",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": "Dass;Nessim Ben Romdhane Sahraoui"
     },
     {
@@ -15184,7 +15166,7 @@
     {
       "name": "Olga Igorevna BESEDINA",
       "schema": "Person",
-      "sanctions": "UKR - 2020/398 (OJ L78) - 2020-03-14",
+      "sanctions": "UKR - 2020/398 (OJ L78)",
       "aliases": "Olha Ihorivna BESEDINA;Ольга Ігорівна БЕСЕДІНА;Ольга Игоревна БЕСЕДИНА"
     },
     {
@@ -15220,7 +15202,7 @@
     {
       "name": "Iran Aircraft Industries",
       "schema": "Organization",
-      "sanctions": "IRN - 267/2012 (OJ L88) - 2012-03-23",
+      "sanctions": "IRN - 267/2012 (OJ L88)",
       "aliases": "IACI"
     },
     {
@@ -15232,7 +15214,7 @@
     {
       "name": "Naserin Vahid",
       "schema": "Organization",
-      "sanctions": "IRN - 267/2012 (OJ L88) - 2012-03-23",
+      "sanctions": "IRN - 267/2012 (OJ L88)",
       "aliases": ""
     },
     {
@@ -15334,7 +15316,7 @@
     {
       "name": "IRGC Qods Force",
       "schema": "Organization",
-      "sanctions": "IRN - 2024/2074 (OJ L29072024) - 2010-07-26;IRN - 267/2012 (OJ L88) - 2010-07-26;SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "IRN - 2024/2074 (OJ L29072024) - 2010-07-26;IRN - 267/2012 (OJ L88) - 2010-07-26;SYR - 2020/716 (OJ L168)",
       "aliases": "Az IRGC Qods Erői;Az Iszlám Forradalmi Gárda;Enota IRGC Qods;Forces Qods du Corps des gardiens de la révolution;Forza Qods dell'IRGC;Força Qods do CGRI;Forțele Qods ale IRGC;Fuerza Qods del IRGC;IRGC;IRGC Qods Erők;IRGC Qods spēki;IRGC Quds Force;IRGC Δύναμη Qods;IRGC:n Qods-erityisjoukot;Il-Forza Qods tal- IRGC;Iranian Revolutionary Guard Corps;Islamo revoliucijos gvardijos Qods pajėgos;Jednostka IRGC Qods;Jednotka Qods iránskych islamských revolučných gárd;La force Qods du Corps des gardiens de la révolution islamique (IRGC);Qods Erők;Qods Force;Qods-strijdkrachten van de IRG;Qods-styrkan inom Islamiska revolutionsgardet i Iran;Quds Force;Quds-Truppe im Korps der Islamischen Revolutionsgarden;Síly al-Kuds islámských revolučních gard;Сили „Qods“ (известни също като на Корпуса на пазителите на ислямската революция (IRGC)"
     },
     {
@@ -15400,7 +15382,7 @@
     {
       "name": "Ali Gholam SHAKURI",
       "schema": "Person",
-      "sanctions": "TERR - 2025/206 (L 202500206) - 2025-02-01",
+      "sanctions": "TERR - 2025/206 (L 202500206)",
       "aliases": ""
     },
     {
@@ -15520,13 +15502,13 @@
     {
       "name": "Military Intelligence Directorate [Syria]",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Dirección de Información militar [Siria];Directoraat militaire inlichtingen [Syrië];Directorat des renseignements militaires [Syrie];Direcção de Informações Militares [Síria];Direcția informațiilor militare [Siria];Direktorat Militärischer Nachrichtendienst [Syrien];Direktoratet for militære efterret-ninger [Syrien];Direktoratet för den militära underrättelse-tjänsten [Syrien];Direttorat tal-informazzjoni militari [Sirja];Direzione delle informazioni militari [Siria];Dyrekcja wywiadu wojskowego [Syria];Karinės žvalgybos direktoratas [Sirija];Katonai Hírszerzési Igazgatóság [szíria];Militārā izlūkdienesta direktorāts [Sīrija];Riaditeľstvo pre vojenské spravodajstvo [Sýria];Sõjaväeluuredirektoraat [Süüria];Vojaška obveščevalna služba [Sirija];sotilastiedustelun pääosasto [Syyria];ředitelství pro vojenské zpravodajství [Sýrie];Διεύθυνση στρατιωτικών πληροφοριών [Συρία];Дирекция за военно разузнаване [Сирия]"
     },
     {
       "name": "Sergei Yuryevich BEZPYATOV",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Sergey Yuryevich BEZPYATOV;Serhiy Yuryevich BEZPYATOV;Сергей Юрьевич БЕЗПЯТОВ"
     },
     {
@@ -15544,7 +15526,7 @@
     {
       "name": "Shakhese Behbud Sanat",
       "schema": "Organization",
-      "sanctions": "IRN - 267/2012 (OJ L88) - 2012-03-23",
+      "sanctions": "IRN - 267/2012 (OJ L88)",
       "aliases": ""
     },
     {
@@ -15568,13 +15550,13 @@
     {
       "name": "Sergey Alekseevich SHCHERBAKOV",
       "schema": "Person",
-      "sanctions": "UKR - 2020/1267 (OJ L298) - 2020-09-12",
+      "sanctions": "UKR - 2020/1267 (OJ L298)",
       "aliases": "Сергей Алексеевич ЩЕРБАКОВ"
     },
     {
       "name": "Libyan Islamic Fighting Group",
       "schema": "Organization",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": "Groupe libyen de combat pour l'Islam;Grupo Islâmico Combatente da Líbia;Grupp Ġellied Iżlamiku Libjan;LIFG;Либийска ислямска бойна група"
     },
     {
@@ -15610,7 +15592,7 @@
     {
       "name": "Air Force Intelligence Agency [Syria]",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "A légierő hírszerzési szolgálata [szíria];Direzione delle informazioni dell'aeronautica militare [Siria];Flygvapnets underrättelsetjänst [Syrien];Flyvevåbnets ef-terretnings- tjeneste [Syrien];Gaisa spēku izlūkdienests [Sīrija];Inlichtingendienst luchtmacht [Syrië];Karinių oro pajėgų žvalgybos tarnyba [Sirija];Lennuväe luureteenistus [Süüria];Nachrichtendienst der Luftwaffe [Syrien];Obveščevalna služba zračnih sil [Sirija];Service des renseignements de l'Armée de l'air [Syrie];Servicios de Información del Ejército del Aire [Siria];Serviciul de informații al Forțelor Armate Aeriene [Siria];Servizz tal-Informazzjoni tal- Armata tal-ajru [Sirja];Serviço de Informações da Força Aérea [Síria];Spravodajská služba vojenského letectva [Sýria];Urząd wywiadu sił powietrznych [Syria];ilmavoimien tiedustelupalvelu [Syyria];zpravodajská služba vojenského letectva [Sýrie];Υπηρεσία πληροφοριών της αεροπορίας [Συρία];Отдел за разузнаване на военновъздушните сили [Сирия]"
     },
     {
@@ -15778,7 +15760,7 @@
     {
       "name": "Khalistan Zindabad Force",
       "schema": "Organization",
-      "sanctions": "TERR - 2025/206 (L 202500206) - 2025-02-01",
+      "sanctions": "TERR - 2025/206 (L 202500206)",
       "aliases": "Força Khalistan Zindabad;Forța din Khalistan Zindabad;Fuerza de Jalistán Zindabad;Fórsa Zindabad na Cálastáine;Il-Forza Khalistan Zindabad;KZF;Khalistan Zindabad pajėgos;Khalistan Zindabadi Relvajõud;Khaliszán Zindabad Erő;Sila Kalistan Zindabad;Siły Chalistan Zindabad;Skupina Kalistan Zindabad;Snage Khalistan Zindabad;Δύναμη Κομάντο του Χαλιστάν;Силата на Калистан Зиндабад"
     },
     {
@@ -15814,7 +15796,7 @@
     {
       "name": "Ahmad Sheik ABDUL-QADER",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Ahmad Sheikh Abdul Qadir;Ahmad al-Sheik Abdulquader;أحمد الشيخ عبدالقادر"
     },
     {
@@ -15832,7 +15814,7 @@
     {
       "name": "Choson International Chemicals Joint Operation Company",
       "schema": "Organization",
-      "sanctions": "PRK - 2017/1509 (OJ L224) - 2017-09-01",
+      "sanctions": "PRK - 2017/1509 (OJ L224)",
       "aliases": "Chosun International Chemicals Joint Operation Company;International Chemical Joint Venture Corporation;Korea International Chemical Joint Venture Company"
     },
     {
@@ -15880,7 +15862,7 @@
     {
       "name": "Jemaah Islamiyah",
       "schema": "Organization",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": "Jama'ah Islamiyah;Jamaah Islamiyah;Jema'ah Islamiyah;Jemaah Islamiah;Jemaah Islamiya"
     },
     {
@@ -15928,7 +15910,7 @@
     {
       "name": "Dmitrii Aleksandrovich VASILIKHIN",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Дмитрий Александрович ВАСИЛИХИН"
     },
     {
@@ -15958,7 +15940,7 @@
     {
       "name": "Aman Damascus JSC",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Aman Damascus Joint Stock Company"
     },
     {
@@ -16024,7 +16006,7 @@
     {
       "name": "Viktor Viktorovich NIKOLAENKO",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Вiктор Вiкторович НIКОЛАЄНКО;Виктор Викторович НИКОЛАЕНКО;Віктор Вікторович НIКОЛАЄНКО"
     },
     {
@@ -16060,7 +16042,7 @@
     {
       "name": "Ekaterina Yurievna ARLAMENKOVA",
       "schema": "Person",
-      "sanctions": "UKR - 2025/2035 (OJ L202502035) - 2025-10-23",
+      "sanctions": "UKR - 2025/2035 (OJ L202502035) - 2025-10-24",
       "aliases": "Katerina Yurievna ARLAMENKOVA;Екатерина Юрьевна АРЛАМЕНКОВА;Катерина Юрьевна АРЛАМЕНКОВА"
     },
     {
@@ -16144,7 +16126,7 @@
     {
       "name": "Ramak Constructions Co.",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Sociedad de Construcciones Ramak"
     },
     {
@@ -16198,7 +16180,7 @@
     {
       "name": "Cham Holding",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": ""
     },
     {
@@ -16216,7 +16198,7 @@
     {
       "name": "Artur Vadimovich MAKIENKO",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Артур Вадимович МАКИЕНКО"
     },
     {
@@ -16342,7 +16324,7 @@
     {
       "name": "Al-Itihaad Al-Islamiya",
       "schema": "Organization",
-      "sanctions": "TAQA - 290/2013 (OJ L87) - 2013-03-26",
+      "sanctions": "TAQA - 290/2013 (OJ L87)",
       "aliases": "AIAI"
     },
     {
@@ -16402,7 +16384,7 @@
     {
       "name": "Vitalii Viktorovich NARIZHNY",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Вiталiй Вiкторович НАРIЖНИЙ;Виталий Викторович НАРИЖНЫЙ;Віталій Вікторович НАРIЖНИЙ"
     },
     {
@@ -16420,7 +16402,7 @@
     {
       "name": "Faycal Boughanemi",
       "schema": "Person",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": "Faical Boughanmi;Faysal al-Bughanimi"
     },
     {
@@ -16510,7 +16492,7 @@
     {
       "name": "Faouzi Ben Haj Hamda Ben Haj Hassen BEN ALI",
       "schema": "Person",
-      "sanctions": "TUN - 2026/238 (OJ L202600238) - 2026-01-30",
+      "sanctions": "TUN - 2026/238 (OJ L202600238)",
       "aliases": ""
     },
     {
@@ -16672,7 +16654,7 @@
     {
       "name": "Mobin Sanjesh",
       "schema": "Organization",
-      "sanctions": "IRN - 2025/1559 (OJ L202501559) - 2025-07-29",
+      "sanctions": "IRN - 2025/1559 (OJ L202501559)",
       "aliases": ""
     },
     {
@@ -16738,7 +16720,7 @@
     {
       "name": "Mojtaba Haeri",
       "schema": "Person",
-      "sanctions": "IRN - 267/2012 (OJ L88) - 2012-03-23",
+      "sanctions": "IRN - 267/2012 (OJ L88)",
       "aliases": ""
     },
     {
@@ -16798,7 +16780,7 @@
     {
       "name": "Najet Bent Haj Hamda Ben Raj Hassen BEN ALI",
       "schema": "Person",
-      "sanctions": "TUN - 2026/238 (OJ L202600238) - 2026-01-30",
+      "sanctions": "TUN - 2026/238 (OJ L202600238)",
       "aliases": ""
     },
     {
@@ -16846,7 +16828,7 @@
     {
       "name": "KOREA RYONGWANG TRADING CORPORATION",
       "schema": "Organization",
-      "sanctions": "PRK - 2020/1129 (OJ L247) - 2020-08-01",
+      "sanctions": "PRK - 2020/1129 (OJ L247)",
       "aliases": "Korean Ryengwang Trading Corporation"
     },
     {
@@ -17158,7 +17140,7 @@
     {
       "name": "Redendo Cain Dellosa",
       "schema": "Person",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": ""
     },
     {
@@ -17368,7 +17350,7 @@
     {
       "name": "Logarcheo AG",
       "schema": "Organization",
-      "sanctions": "IRQ - 785/2006 (OJ L138) - 2006-05-23",
+      "sanctions": "IRQ - 785/2006 (OJ L138)",
       "aliases": "Logarcheo S.A."
     },
     {
@@ -17512,7 +17494,7 @@
     {
       "name": "Al Wasel and Babel General Trading LLC",
       "schema": "Organization",
-      "sanctions": "IRQ - 785/2006 (OJ L138) - 2006-05-23",
+      "sanctions": "IRQ - 785/2006 (OJ L138)",
       "aliases": ""
     },
     {
@@ -17536,7 +17518,7 @@
     {
       "name": "Kirill Alekseevich PEROV",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Кирилл Алексеевич ПЕРОВ"
     },
     {
@@ -17644,7 +17626,7 @@
     {
       "name": "Ashtian Tablo",
       "schema": "Organization",
-      "sanctions": "IRN - 2018/827 (OJ L140) - 2018-06-07;IRN - 503/2011 (OJ L136) - 2011-05-24",
+      "sanctions": "IRN - 2018/827 (OJ L140);IRN - 503/2011 (OJ L136) - 2011-05-24",
       "aliases": "Bals Alman"
     },
     {
@@ -17686,7 +17668,7 @@
     {
       "name": "Hamsho International Group",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30;SYR - 2022/840 (OJ L148) - 2015-03-07",
+      "sanctions": "SYR - 2020/716 (OJ L168);SYR - 2022/840 (OJ L148) - 2015-03-07",
       "aliases": "Grúpa Trádála Hmisho;Hamcho International;Hamsho Group;Hamsho Trading;Hmisho Economic Group;Hmisho Trading Group"
     },
     {
@@ -17812,7 +17794,7 @@
     {
       "name": "Higher Institute for Applied Sciences and Technology",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "HIAST;ISSAT;Institut Supérieur des Sciences Appliquées et de Technologie;والتكنولوجيا المعد العالي العلوم التطبيقية"
     },
     {
@@ -17842,7 +17824,7 @@
     {
       "name": "Jamaat-ul-Dawa",
       "schema": "Organization",
-      "sanctions": "TAQA - 253/2012 (OJ L84) - 2012-03-22",
+      "sanctions": "TAQA - 253/2012 (OJ L84)",
       "aliases": "A tiszták hadserege;A tiszták és erényesek hadserege;Army of the Pure;Army of the Pure and Righteous;Army of the Righteous;Az erényesek hadserege;Ejército de los Justos;Ejército de los Puros;Ejército de los Puros y de los Justos;Exército dos Justos;Exército dos Puros;Exército dos Puros e dos Justos;FIF;Falah-i-Insaniat Foundation;JUD;Jama'at al-Dawa;Jama'at-i-Dawat;Jama'at-ud-Da'awa;Jama'at-ud-Da'awah;Jamaat ud-Daawa;Jamaat ul-Dawah;Jamaat-ud-Dawa;Jamaati-ud-Dawa;Jamaiat-ud-Dawa;LET;Lashkar e Tayyaba;Lashkar e-Tayyiba;Lashkar-e-Toiba;Lashkar-i-Taiba;Paasban-e-Ahle-Hadis;Paasban-e-Kashmir;Paasban-i-Ahle-Hadith;Pasban-e-Ahle-Hadith;Pasban-e-Kashmir;Pashan-e-ahle Hadis;al Mansooreen;al Mansoorian;Армията на праведните;Армията на „чистите“;Армията на „чистите“ и праведните"
     },
     {
@@ -18058,7 +18040,7 @@
     {
       "name": "Javedan Mehr Toos",
       "schema": "Organization",
-      "sanctions": "IRN - 267/2012 (OJ L88) - 2012-03-23",
+      "sanctions": "IRN - 267/2012 (OJ L88)",
       "aliases": ""
     },
     {
@@ -18076,7 +18058,7 @@
     {
       "name": "Galina Aleksandrovna DUBROVA",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Галина Александровна ДУБРОВА"
     },
     {
@@ -18226,7 +18208,7 @@
     {
       "name": "Abu Sayyaf Group",
       "schema": "Organization",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": "Abu Sayyaf Gruppe;Al Harakat Al Islamiyya;De Groep Abu Sayyaf;Groupe Abu Sayyaf;Grupo Abu Sayyaf;Gruppo Abu Sayyaf"
     },
     {
@@ -18328,7 +18310,7 @@
     {
       "name": "Khaireddin al-Sayyed",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Khairuddin as-Sayyed;Khayr al-Din AL-SAYYED;Khayr al-Din Abdul-Sattar al-Sayyed;Kheir Eddib Asayed;Kheir Eddin al-Sayyed;Kheredden al-Sayyed;Mohamed Khair al-Sayyed;خير الدين السيد"
     },
     {
@@ -18544,7 +18526,7 @@
     {
       "name": "Sobaeksu United Corp.",
       "schema": "Organization",
-      "sanctions": "PRK - 2017/1509 (OJ L224) - 2017-09-01",
+      "sanctions": "PRK - 2017/1509 (OJ L224)",
       "aliases": "Sobaeku United Corp."
     },
     {
@@ -18712,7 +18694,7 @@
     {
       "name": "Mada Transport",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": ""
     },
     {
@@ -18766,7 +18748,7 @@
     {
       "name": "Djamal Mostafa",
       "schema": "Person",
-      "sanctions": "TAQA - 577/2011 (OJ L159) - 2011-06-16",
+      "sanctions": "TAQA - 577/2011 (OJ L159)",
       "aliases": "Ali Barkani;Balkasam Kalad;Bekasam Kalad;Belkasam Kalad;Damel Mostafa;Djamel Mostafa;Djamel Mostefa;Djamel Moustfa;Djamel Mustafa;Fjamel Moustfa;Kalad Belkasam;Mostafa Djamel;Mostefa Djamel;Mustafa;Mustafa Djamel"
     },
     {
@@ -18796,7 +18778,7 @@
     {
       "name": "Aleksandr Nikoaevich BEBESHKO",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Александр Николаевич БЕБЕШКО"
     },
     {
@@ -18857,7 +18839,7 @@
       "name": "Anton Yurievich TIMOSHINOV",
       "schema": "Person",
       "sanctions": "UKR - 2023/806 (OJ L101) - 2022-12-16",
-      "aliases": "Anton Jurjevitj TIMOSJINOV;Anton Timošinov;Антон Юрьевич ТИМОШИНОВ"
+      "aliases": "Anton Jurjevitj TIMOSJINOV;Anton Timošinov;Evgeniy Grigorievitch KAPSHUK;Jevgenij Grigorjevitj KAPSJUK;Jevgenij Kapšuk;Антон Юрьевич ТИМОШИНОВ;Евгений Григорьевич КАПШУК"
     },
     {
       "name": "JSC AvtoVAZ",
@@ -18892,7 +18874,7 @@
     {
       "name": "Korea Pugang Mining and Machinery Corporation ltd",
       "schema": "Organization",
-      "sanctions": "PRK - 2017/1509 (OJ L224) - 2017-09-01",
+      "sanctions": "PRK - 2017/1509 (OJ L224)",
       "aliases": ""
     },
     {
@@ -19174,7 +19156,7 @@
     {
       "name": "Alyona Valeryevna BULGAKOVA",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Алёна Валерьевна БУЛГАКОВА"
     },
     {
@@ -19330,7 +19312,7 @@
     {
       "name": "Army of the Southeast",
       "schema": "Organization",
-      "sanctions": "UKR - 2019/1403 (OJ L236) - 2019-09-14",
+      "sanctions": "UKR - 2019/1403 (OJ L236)",
       "aliases": "Армии Юго-Востока"
     },
     {
@@ -19348,7 +19330,7 @@
     {
       "name": "MILIHOUSE",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Military Housing Establishment"
     },
     {
@@ -19552,7 +19534,7 @@
     {
       "name": "Drex Technologies S.A.",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": ""
     },
     {
@@ -19564,7 +19546,7 @@
     {
       "name": "Syrian National Security Bureau",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Biroul sirian de securitate națională;Bureau de la sécurité nationale syrien;Oficina de Seguridad Nacional siria;Serviço Nacional de Segurança sírio;Sirijos nacionalinio saugumo tarnyba;Sirski državni varnostni urad;Syriens nationale sikkerhedsbureau;Syriens nationella säkerhetsbyrå;Syrisch bureau van nationale veiligheid;Syrisches Büro für Nationale Sicherheit;Syrský národní bezpečnostní úřad;Syryjskie Biuro Bezpieczeństwa Narodowego;Syyrian kansallisen turvallisuuden virasto;Szíriai Nemzetbiztonsági Hivatal;Süüria riiklik julgeolekubüroo;Sýrsky národný bezpečnostný úrad;Sīrijas Valsts drošības birojs;Ufficio per la sicurezza nazionale siriana;Γραφείο εθνικής ασφάλειας της Συρίας;Сирийско национално бюро за сигурност"
     },
     {
@@ -19690,7 +19672,7 @@
     {
       "name": "Riyadus-Salikhin Reconnaissance and Sabotage Battalion of Chechen Martyrs",
       "schema": "Organization",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": "Batalhão de Reconhecimento e Sabotagem Riyadus-Salikhin;Batalhão de Reconhecimento e Sabotagem dos Mártires Chechenos Riyadus-Salikhin;Batalhão de Reconhecimento e Sabotagem dos Shahids (Mártires) Riyadu-Salikhin;Firqat al-Takhrib wa al-Istitla al-Askariyah li Shuhada Riyadh al-Salihin;Grupo de Sabotagem e de Vigilância Militar dos Mártires Riyadh al-Salihin;RSRSBCM;Riyadh-as-Saliheen;Riyadu-Salikhin Reconnaissance and Sabotage battalion of Shahids (Martyrs);Riyadus-Salikhin Reconnaissance and Sabotage Battalion;The Sabotage and Military Surveillance Group of the Riyadh al-Salihin Martyrs"
     },
     {
@@ -19798,7 +19780,7 @@
     {
       "name": "Abdelhamid Al Kurdi",
       "schema": "Person",
-      "sanctions": "TAQA - 2016/13 (OJ L4/10) - 2016-01-07",
+      "sanctions": "TAQA - 2016/13 (OJ L4/10)",
       "aliases": "Mohammad Tahir Hammid Hussein"
     },
     {
@@ -19858,7 +19840,7 @@
     {
       "name": "RABITA TRUST",
       "schema": "Organization",
-      "sanctions": "TAQA - 316/2012 (OJ L103) - 2012-04-12",
+      "sanctions": "TAQA - 316/2012 (OJ L103)",
       "aliases": ""
     },
     {
@@ -20026,7 +20008,7 @@
     {
       "name": "Abdallah BERRI",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Abdullah BERRI;عبدالله بري"
     },
     {
@@ -20104,7 +20086,7 @@
     {
       "name": "Azovsky likerovodochny zavod",
       "schema": "Organization",
-      "sanctions": "UKR - 2020/1267 (OJ L298) - 2020-09-12",
+      "sanctions": "UKR - 2020/1267 (OJ L298)",
       "aliases": "Crimean Republican Enterprise ‘Azov distillery plant’;Крымское республиканское предприятие ‘Азовский ликероводочный Завод’"
     },
     {
@@ -20284,7 +20266,7 @@
     {
       "name": "Ruslan Alexandrovich ROMASHKІN",
       "schema": "Person",
-      "sanctions": "UKR - 2020/398 (OJ L78) - 2020-03-14",
+      "sanctions": "UKR - 2020/398 (OJ L78)",
       "aliases": "Руслан Александрович РОМАШКИН"
     },
     {
@@ -20590,7 +20572,7 @@
     {
       "name": "Open Joint Stock Company ‘Foreign Economic Association’ ‘Technopromexport’",
       "schema": "Organization",
-      "sanctions": "UKR - 2019/1403 (OJ L236) - 2019-09-14",
+      "sanctions": "UKR - 2019/1403 (OJ L236)",
       "aliases": "OAO ‘VO Technopromexport’ (OAO ‘VO TPE’);Открытое акционерное общество Внешнеэкономическое объединение Технопромэкспорт"
     },
     {
@@ -20728,7 +20710,7 @@
     {
       "name": "Yasin Dhahi",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Yasin Ahmad DAHI;Yasin Dahi;ضاحي ياسين"
     },
     {
@@ -21034,7 +21016,7 @@
     {
       "name": "Kalmius battalion",
       "schema": "Organization",
-      "sanctions": "UKR - 2020/1267 (OJ L298) - 2020-09-12",
+      "sanctions": "UKR - 2020/1267 (OJ L298)",
       "aliases": "Батальон ‘Кальмиус’"
     },
     {
@@ -21172,7 +21154,7 @@
     {
       "name": "Abd Al-Majid Al-Zindani",
       "schema": "Person",
-      "sanctions": "TAQA - 597/2011 (OJ L162) - 2011-06-21",
+      "sanctions": "TAQA - 597/2011 (OJ L162)",
       "aliases": "Abd Al-Meguid Al-Zandani;Abd-al-Majid Aziz Al-Zindani;Abdelmajid Al-Zindani"
     },
     {
@@ -21202,7 +21184,7 @@
     {
       "name": "Al-Haramayn Foundation (Tanzania)",
       "schema": "Organization",
-      "sanctions": "TAQA - 316/2012 (OJ L103) - 2012-04-12",
+      "sanctions": "TAQA - 316/2012 (OJ L103)",
       "aliases": ""
     },
     {
@@ -21292,7 +21274,7 @@
     {
       "name": "Ramil Linarovich ZAMALETDINOV",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Рамиль Линарович ЗАМАЛЕТДИНОВ"
     },
     {
@@ -21352,7 +21334,7 @@
     {
       "name": "SOROH Al Cham Company",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Sociedad SOROH Al Cham;Sociedad Souruh;Souruh Company"
     },
     {
@@ -21376,7 +21358,7 @@
     {
       "name": "Vladimir Viktorovich ZHUK",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Владимир Викторович ЖУК"
     },
     {
@@ -21538,7 +21520,7 @@
     {
       "name": "Hava Peyma Sazi-e Iran",
       "schema": "Organization",
-      "sanctions": "IRN - 267/2012 (OJ L88) - 2012-03-23;UKR - 2023/192 (OJ L26I) - 2023-01-30",
+      "sanctions": "IRN - 267/2012 (OJ L88);UKR - 2023/192 (OJ L26I) - 2023-01-30",
       "aliases": "Corporația industriilor producătoare de aeronave din Iran;Empresa iraniana de indústrias de fabrico de aeronaves;HESA;HESA Trade Center;HTC;Havapeyma Sazhran;Havapeyma Sazi Iran;Hevapeimasazi;IAMCO;IAMI;Iran Aircraft Manufacturing Company;Iran Aircraft Manufacturing Industries;Iran Aircraft Manufacturing Industries Corporation;Karkhanejate Sanaye Havapaymaie Iran;شرکت صنایع هواپیماسازی ایران"
     },
     {
@@ -21754,7 +21736,7 @@
     {
       "name": "Mehdi Ben Mohamed Ben Mohamed Kammoun",
       "schema": "Person",
-      "sanctions": "TAQA - 36/2011 (OJ L14) - 2011-01-18",
+      "sanctions": "TAQA - 36/2011 (OJ L14)",
       "aliases": "Salmane"
     },
     {
@@ -21796,7 +21778,7 @@
     {
       "name": "Industrial Solutions",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": ""
     },
     {
@@ -21814,7 +21796,7 @@
     {
       "name": "Industrial Establishment of Defence",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Coefficient Defense Foundation;Defence Factories Establishment;EID;ETINDE;Establissement Industrial de la Defence;Establissements Industriels de la Defense;IED;Industrial Establishment for Defence;Industrial Establishment of Defense"
     },
     {
@@ -21916,7 +21898,7 @@
     {
       "name": "Ali WANUS",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Ali Wannous;علي وانوس"
     },
     {
@@ -22372,7 +22354,7 @@
     {
       "name": "Abu Mohammad Aminullah Peshawari",
       "schema": "Person",
-      "sanctions": "TAQA - 754/2013 (OJ L210) - 2013-08-05",
+      "sanctions": "TAQA - 754/2013 (OJ L210)",
       "aliases": "Abu Mohammad Amin Bishawri;Abu Mohammad Shaykh Aminullah Al- Bishauri;Fazeel-A-Tul Shaykh Abu Mohammed Ameen Al-Peshawari;Shaykh Abu Mohammed Ameen al-Peshawari;Shaykh Aminullah;Shaykh Aminullah Al-Peshawari;Sheik Aminullah"
     },
     {
@@ -22450,7 +22432,7 @@
     {
       "name": "Mohamad Iqbal Abdurrahman",
       "schema": "Person",
-      "sanctions": "TAQA - 597/2011 (OJ L162) - 2011-06-21",
+      "sanctions": "TAQA - 597/2011 (OJ L162)",
       "aliases": "Abu Jibril Abdurrahman;Fihiruddin Muqti;Fikiruddin Muqti;Mohamad Iqbal A Rahman;Mohamad Iqbal Abdul Rahman;Mohamad Iqbal Rahman"
     },
     {
@@ -22768,7 +22750,7 @@
     {
       "name": "Al-Haramayn Foundation (Kenya)",
       "schema": "Organization",
-      "sanctions": "TAQA - 316/2012 (OJ L103) - 2012-04-12",
+      "sanctions": "TAQA - 316/2012 (OJ L103)",
       "aliases": ""
     },
     {
@@ -22840,7 +22822,7 @@
     {
       "name": "Al-Haramain (Ethiopia branch)",
       "schema": "Organization",
-      "sanctions": "TAQA - 316/2012 (OJ L103) - 2012-04-12",
+      "sanctions": "TAQA - 316/2012 (OJ L103)",
       "aliases": ""
     },
     {
@@ -22864,7 +22846,7 @@
     {
       "name": "Kurdistan Freedom Hawks",
       "schema": "Organization",
-      "sanctions": "TERR - 2025/206 (L 202500206) - 2025-02-01",
+      "sanctions": "TERR - 2025/206 (L 202500206)",
       "aliases": "Fabhcúin Saoirse na Cordastáine;Falchi per la libertà del Kurdistan;Falcões da Liberdade do Curdistão;Faucons de la liberté du Kurdistan;Freiheitsfalken Kurdistans;Halcones de la Libertad del Kurdistán;Jastraby za slobodu Kurdistanu;Jastrzębie Wolności Kurdystanu;Jestřábi za osvobození Kurdistánu;Koerdische Vrijheidshaviken;Koerdische Vrijheidsvalken;Kurdistan Freedom Falcons;Kurdistani Vabastuskullid;Kurdistani Vabastuspistrikud;Kurdistano laisvės sakalai;Kurdistano laisvės vanagai;Kurdistans Frihedsfalke;Kurdistans frihetsfalkar;Kurdistans frihetshökar;Kurdistanski jastrebovi slobode;Kurdistanski sokoli slobode;Kurdistanski sokoli svobode;Kurdisztáni Szabadság Héjái;Kurdisztáni Szabadság Sólymai;Seabhaic Saoirse na Cordastáine;Sokoli za osvobození Kurdistánu;Sokoly za slobodu Kurdistanu;Sokoły Wolności Kurdystanu;TAK;Terêbazên Azadiya Kürdistan;Teyrbazen Azadiya Kurdistan;Teyrêbazên Azadîya Kurdistan;Vulturii Eiberării din Kurdistan;l-Falkuni għall-Ħelsien tal-Kurdistan;l-Isqra għall-Ħelsien tal-Kurdistan;Șoimii Eliberării din Kurdistan;Γεράκια της Λευτεριάς του Κουρδιστάν;Соколи за свободата на Кюрдистан;Ястреби за свободата на Кюрдистан"
     },
     {
@@ -22906,7 +22888,7 @@
     {
       "name": "Petr Vladimirovich PYATIBRATOV",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Pyotr Vladimirovich PYATIBRATOV;Петр Владимирович ПЯТИБРАТОВ;Пётр Владимирович ПЯТИБРАТОВ"
     },
     {
@@ -23200,7 +23182,7 @@
     {
       "name": "Amar ISMAEL",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Amar ISMAIL;Ammar ISMAEL;Ammar ISMAIL;عمار اسماعيل"
     },
     {
@@ -23230,7 +23212,7 @@
     {
       "name": "The Eastern Turkistan Islamic Party of Allah",
       "schema": "Organization",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": "Allah Kelet-türkisztáni Iszlám Pártja;Djamaat Turkistan;Eastern Turkistan Islamic Movement;Islamic Party of Turkestan;Kelet-türkisztáni Iszlám Párt;Movimento Islâmico do Turquestão Oriental;Partido Islâmico de Alá do Turquestão Oriental;Partido Islâmico do Turquestão;Partido Islâmico do Turquestão Oriental;The Eastern Turkistan Islamic Party;Türkisztáni Iszlám Párt;Източно туркистанска ислямска партия;Източно туркистанска ислямска партия на Аллах;Източно туркистанско ислямско движение;Ислямска партия на Туркистан"
     },
     {
@@ -23344,7 +23326,7 @@
     {
       "name": "Jabhat Fath al Sham",
       "schema": "Organization",
-      "sanctions": "TAQA - 2018/855 (OJ L146) - 2018-06-12;TAQA - 630/2014 (OJ L174) - 2014-06-13",
+      "sanctions": "TAQA - 2018/855 (OJ L146);TAQA - 630/2014 (OJ L174)",
       "aliases": "AQI;Al-Kaida v Iraku;Al-Nusra Front;Al-Nusrah Front;Al-Nusrah Front for the People of the Levant;Al-Qaida in Iraq;Al-Qaida no Iraque;Al-Qaida of Jihad in the Land of the Two Rivers;Al-Zarqawi-Netzwerk;Ansar al-Mujahideen Network;Assembly for the Liberation of Syria;Assembly for the Liberation of the Levant;Conquest of the Levant Front;Džihadska Al-Kaida v deželi dveh rek;Džihadska Kaida v deželi dveh rek;Estado Islâmico do Irão;Fatah al-Sham Front;Fateh al-Sham Front;Front for the Conquest of Syria;Front for the Conquest of Syria/the Levant;Front for the Liberation of the Levant;Grupa „Monoteizm i Jihad”;Gruppe ,Einheit Gottes und Heiliger Krieg';Hay'at Tahrir al-Sham (HTS);Hay'et Tahrir al-Sham;Hayat Tahrir al-Sham;ISI;Islamic State in Iraq and the Levant;Islamic State of Iraq;Islamska država v Iraku in Levantu;JTJ;Jabhat Fatah al-Sham;Jabhat Fateh Al-Sham;Jabhat Fath al-Sham;Jabhat al-Nusrah;Jabhet al-Nusra;Jama’at al-Tawhid Wa'al-Jihad;Levantine Mujahideen on the Battlefields of Jihad;Liberation of al-Sham Commission;Liberation of the Levant Organisation Tahrir al-Sham;Monoteizem in skupina džihad;Organizacija džihad v deželi dveh rek;Organizacijski sedež džihad/Dežela dveh rek;Organizacijski sedež džihad/Mezopotamija;Qaida of the Jihad in the Land of the Two Rivers;Tahrir al-Sham Hay'at;Tanzeem Qa’idat al Jihad/Bilad al Raafidaini;Tanzim Qa’idat Al-Jihad fi Bilad al-Rafidayn;The Front for the Liberation of al Sham;The Organization Base of Jihad/Country of the Two Rivers;The Organization Base of Jihad/Mesopotamia;The Organization of Jihad’s Base in the Country of the Two Rivers;al-Tawhid;al-Zarqawi network;mreža al-Zarqawi;rete al-Zarqawi;réseau al-Zarqawi;the Monotheism and Jihad Group;the Victory Front;Ал Кайда в Ирак;Ал Кайда на джихад в станата на двете реки;Базата на организацията на джихад/Месопотамия;Групата за монотеизъм и джихад;Ислямска държава Ирак;Ислямска държава в Ирак и в Изтока;Кайда на джихад в страната на двете реки;Мрежата „al-Zarqawi”;Организацията на основата на джихад в страната на двете реки;Организацията на основата на джихад/Страната на двете реки;Победният фронт;Фронтът Al-Nusrah за хората от Изтока"
     },
     {
@@ -23380,7 +23362,7 @@
     {
       "name": "Limited Liability Company ‘Foreign Economic Association’ ‘Technopromexport’",
       "schema": "Organization",
-      "sanctions": "UKR - 2020/1267 (OJ L298) - 2020-09-12",
+      "sanctions": "UKR - 2020/1267 (OJ L298)",
       "aliases": "OOO ‘VO Technopromexport’ (OOO ‘VO TPE’);Общество с ограниченной ответственностью ‘Внешнеэкономическое объединение Технопромэкспорт’"
     },
     {
@@ -23410,7 +23392,7 @@
     {
       "name": "Armed Islamic Group",
       "schema": "Organization",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": "Al Jamm'ah Al Islamiah Al-Musallah;GIA;Groupe Islamique Armé;Groupe islamique armé;Grupo Islâmico Armado;Grupp Islamiku Armat;Gruppo Islamico Armato;Grupul islamic armat;Ozbrojená islamská skupina;Ένοπλη Ισλαµική Οµάδα;Въоръжена ислямска група"
     },
     {
@@ -23440,7 +23422,7 @@
     {
       "name": "Kamal Eddin TU'MA",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": ""
     },
     {
@@ -23512,7 +23494,7 @@
     {
       "name": "Somali battalion",
       "schema": "Organization",
-      "sanctions": "UKR - 2020/1267 (OJ L298) - 2020-09-12",
+      "sanctions": "UKR - 2020/1267 (OJ L298)",
       "aliases": "Батальон ‘Сомали’"
     },
     {
@@ -23698,7 +23680,7 @@
     {
       "name": "Jamiat Ihya Ul Turath Al Islamia",
       "schema": "Organization",
-      "sanctions": "TAQA - 2015/1390 (OJ L215) - 2015-08-14;TAQA - 2026/1965 (OJ L202601965) - 2002-01-11",
+      "sanctions": "TAQA - 2015/1390 (OJ L215);TAQA - 2026/1965 (OJ L202601965) - 2002-01-11",
       "aliases": "ASC;Afghan Support Committee;Ahya Ul Turas;Al-Furqan Foundation Welfare Trust;Al-Furqan Welfare Foundation;Comité de Apoio ao Afeganistão;Comité de soutien afghan;Islami Pärandi Taaselustamise Ühing;Islami Pärandi Taaselustamise Ühing Aafrika Mandril, Jamia Ihya Ul Turath;Jamia Ihya Ul Turath;Jamiat Ayat-Ur-Rhas Al Islamia;Jamiat Ihia Al-Turath Al-Islamiya;Lajnat Ul Masa Eidatul Afghania;RIHS;Restauração do Património Social Islâmico do Continente Africano;Revival of Islamic Heritage Society;Revival of Islamic Society Heritage on the African Continent;Sociedade da Restauração do Património Islâmico;Αφγανική Επιτροπή Στήριξης"
     },
     {
@@ -23794,7 +23776,7 @@
     {
       "name": "Al Qa’ida",
       "schema": "Organization",
-      "sanctions": "TAQA - 316/2012 (OJ L103) - 2012-04-12",
+      "sanctions": "TAQA - 316/2012 (OJ L103)",
       "aliases": "Al Kaida;Al Qaeda;Al Qaida/Exército islâmico;Al Qa’ida / Islamska vojska;Al Qa’ida/ Islamic Army;Al Qa’ida/ Ислямска армия;Al Qa’ida/Armata islamică;Al-Kajdá;Al-Qaida;Armata islamică de eliberare a locurilor sfinte;Armée islamique pour la libération des lieux saints;Baza;Exército Islâmico de Libertação dos Lugares Santos;Fondation du salut islamique;Frente Islâmica Mundial para o Jihad Contra os Judeus e os Cruzados;Front islamique mondial pour le Jihad contre les Juifs et les croisés;Frontul islamic mondial pentru Jihadul împotriva evreilor și a cruciaților;Fundação da Salvação Islâmica;Fundația salvării islamice;Groupe pour la préservation des lieux saints;Grupo para a Preservação dos Lugares Santos;Grupul pentru păstrarea locurilor sfinte;Islamic Salvation Foundation;Islamska rešilna fundacija;Islamska vojska za osvoboditev svetih krajev;La Base;Organisation d'Oussama ben Laden;Organizacja Osamy Bin Ladena;Organização de Osama bin Laden;Organizația lui Osama ben Laden;Osama bin Laden-Netzwerk;Osama bin Laden-Organisation;Rede de Osama bin Laden;Rețeaua lui Osama ben Laden;Réseau d'Oussama ben Laden;Sieć Osamy Bin Lagena;Skupina za ohranitev svetih krajev;Svetovna islamska fronta za džihad proti Judom in križarjem;The Base;The Group for the Preservation of the Holy Sites;The Islamic Army for the Liberation of Holy Places;The World Islamic Front for Jihad Against Jews and Crusaders;Usama Bin Laden Network;Usama Bin Laden Organisation;Usama Bin Laden Organization;Usamah bin Laden Network;Usamah bin Laden Organisation;armée islamique;mreža Osame bin Ladna;organizace Usámy Bin Ládina;organizacija Osame bin Ladna;síť Usámy Bin Ládina;Όµιλος για τη Διαφύλαξη των Αγίων Τόπων;Αλ Κάιντα;Αλ Κάιντα/Ισλαμικός στρατός;Η Βάση;Ισλαµικό Ίδρυµα Σωτηρίας;Ισλαµικός Στρατός για την Απελευθέρωση των Αγίων Τόπων;Παγκόσµιο Ισλαµικό Μέτωπο για τον Ιερό Πόλεµο (Τζιχάντ) κατά των Εβραίων και Σταυροφόρων;Ал Кайда;Група за опазване на светите места;Ислямска армия за освобождение на светите места;Мрежа Осама бин Ладен;Организация „Осама бин Ладен“;Световен ислямски фронт за джихад срещу евреите и кръстоносците;Фондация за спасение на исляма;базата;∆ίκτυο του Οσάµα Μπιν Λάντεν"
     },
     {
@@ -23962,7 +23944,7 @@
     {
       "name": "Addounia TV",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Dounia TV"
     },
     {
@@ -24040,7 +24022,7 @@
     {
       "name": "Mehdi Ben Tijani Ben Haj Hamda Ben Haj Hassen BEN ALI",
       "schema": "Person",
-      "sanctions": "TUN - 2026/238 (OJ L202600238) - 2026-01-30",
+      "sanctions": "TUN - 2026/238 (OJ L202600238)",
       "aliases": ""
     },
     {
@@ -24088,7 +24070,7 @@
     {
       "name": "External Security Organisation",
       "schema": "Organization",
-      "sanctions": "TERR - 2025/206 (L 202500206) - 2025-02-01",
+      "sanctions": "TERR - 2025/206 (L 202500206)",
       "aliases": "Ala Militar do Hezbolá;Ala militar de Hezbalah;Ala militar de Hezbolá;Ala militar de Hisbolah;Ala militar de Hizb Allah;Ala militar de Hizbolah;Ala militar de Hizbu'llah;Ala militar de Hizbulah;Ala militar de Hizbulá;Ala militare di Hezbollah;Branche militaire du Hezbollah;Comhairle Jiohád;Conseil du Djihad;Consejo de la Yihad;Conselho da Jiade;Consiglio della Jihad;Consiliul Jihadului;Dzsihád Tanács;Džihaadi Nõukogu;Džihado taryba;Eagraíocht Slándála Seachtraí;Externe Veiligheidsorganisatie;Hezballah Military Wing;Hezballah karinis sparnas;Hezballahi sõjaline tiib;Hezbollah Military Wing;Hezbollah karinis sparnas;Hezbollahi sõjaline tiib;Hisbollah Military Wing;Hisbollah karinis sparnas;Hisbollahi sõjaline tiib;Hizb Allah Military Wing;Hizb Allah karinis sparnas;Hizb Allahi sõjaline tiib;Hizballah Katonai Szárny;Hizballah Military Wing;Hizballah karinis sparnas;Hizballahi sõjaline tiib;Hizbollah Military Wing;Hizbollah karinis sparnas;Hizbollahi sõjaline tiib;Hizbollahs militære fløj;Hizbollahs militære gren;Hizbollahs väpnade gren;Hizbu'llah Military Wing;Hizbullah Military Wing;Hizbullah karinis sparnas;Hizbullahi sõjaline tiib;Hizbu’llah karinis sparnas;Hizbu’llahi sõjaline tiib;Il-Fergħa Militari ta' Hizballah;Išorės saugumo organizaciją;Jihad Council;Külső Biztonsági Szervezet;Militaire vleugel van Hezballah;Militaire vleugel van Hezbollah;Militaire vleugel van Hisbollah;Militaire vleugel van Hizballah;Militaire vleugel van Hizbollah;Militaire vleugel van Hizbu'llah;Militaire vleugel van Hizbullah;Organisation de la sécurité extérieure;Organisation für äußere Sicherheit;Organizaciju za vanjsku sigurnost;Organización de Seguridad Exterior;Organizacja Bezpieczeństwa Zewnętrznego;Organização de Segurança Externa;Organizația pentru Securitate Externă;Organizzazione per la sicurezza esterna;Organizácie pre vonkajšiu bezpečnosť;Raad van de Jihad;Rada Dżihadu;Sciathán Míleata Hizbollah;Vijeće džihada;Vojaško krilo Hezbolaha;Vojenské krídlo Hizballáhu;Vojenské křídlo Hizballáhu;Vojno krilo Hezbolaha;Wojskowe Skrzydło Hezballah;Wojskowe Skrzydło Hezbollah;Wojskowe Skrzydło Hisbollah;Wojskowe Skrzydło Hizb Allah;Wojskowe Skrzydło Hizballah;Wojskowe Skrzydło Hizbollah;Wojskowe Skrzydło Hizbullah;Wojskowe Skrzydło Hizbu’llah;Zbrojne Ramię Hezbollahu;aripa militară a Hezbollahului;den eksterne sikkerhedsorganisation;\"l-\"\"Kunsill tal-Ġihad\";organizace pro vnější bezpečnost;službo za zunanjo varnost;ulkoisesta turvallisuudesta vastaava organisaatio;välisjulgeolekuorganisatsioon;Ārējās drošības organizācija;Οργανισμού Εξωτερικής Ασφαλείας;Στρατιωτική πτέρυγα της Χεζμπολάχ;Συμβούλιο της Τζιχάντ;Военно крило на ливанската „Хизбула;Военно крило на „Хизбула“;Организацията за външна сигурност"
     },
     {
@@ -24142,7 +24124,7 @@
     {
       "name": "Iranian Aviation Industries Organization",
       "schema": "Organization",
-      "sanctions": "IRN - 267/2012 (OJ L88) - 2012-03-23",
+      "sanctions": "IRN - 267/2012 (OJ L88)",
       "aliases": "IAIO"
     },
     {
@@ -24160,7 +24142,7 @@
     {
       "name": "Pio Abogne De Vera",
       "schema": "Person",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": "Dave;Ismael;Ismael De Vera;Ismail;Khalid;Leo;Manex;Tito Art"
     },
     {
@@ -24286,7 +24268,7 @@
     {
       "name": "Expert Partners",
       "schema": "Organization",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": ""
     },
     {
@@ -24994,7 +24976,7 @@
     {
       "name": "Mansour Arbabsiar",
       "schema": "Person",
-      "sanctions": "TERR - 2025/206 (L 202500206) - 2025-02-01",
+      "sanctions": "TERR - 2025/206 (L 202500206)",
       "aliases": "Manssor ARBABSIAR;Mansur ARBABSIAR"
     },
     {
@@ -25552,7 +25534,7 @@
     {
       "name": "Mohammad Hassan Akhund",
       "schema": "Person",
-      "sanctions": "AFG - 2017/404 (OJ L63) - 2017-03-10",
+      "sanctions": "AFG - 2017/404 (OJ L63)",
       "aliases": ""
     },
     {
@@ -26548,7 +26530,7 @@
     {
       "name": "Amr Najib Armanazi",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Amr ARMANAZI;Amr Muhammad Najib Al-Armanazi;Amrou Al-Armanazy"
     },
     {
@@ -26950,7 +26932,7 @@
     {
       "name": "Anton Igorevich STAROSTIN",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Антон Игоревич СТАРОСТИН"
     },
     {
@@ -27004,7 +26986,7 @@
     {
       "name": "Irina Yulyevna KUKSENKOVA",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Irina Yulyevna SOKIRKO;Iрина Юліївна КУКСЕНКОВА;Iрина Юліївна СОКИРКО;Ирина Юлиевна КУКСЕНКОВА;Ирина Юлиевна СОКИРКО"
     },
     {
@@ -27082,7 +27064,7 @@
     {
       "name": "Ismail Ismail",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Isma'Il Isma'il;Ismael ISMAEL"
     },
     {
@@ -27112,7 +27094,7 @@
     {
       "name": "Moussa Thiegboro CAMARA",
       "schema": "Person",
-      "sanctions": "GIN - 2021/1301 (OJ L283) - 2021-08-07",
+      "sanctions": "GIN - 2021/1301 (OJ L283)",
       "aliases": "Moussa Tiégboro CAMARA"
     },
     {
@@ -27496,7 +27478,7 @@
     {
       "name": "Yanina Petrovna PAVLENKO",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Янина Петровна ПАВЛЕНКО;Яніна Петрівна ПАВЛЕНКО"
     },
     {
@@ -27592,7 +27574,7 @@
     {
       "name": "Larisa Leonidovna AIRAPETYAN",
       "schema": "Person",
-      "sanctions": "UKR - 2020/1267 (OJ L298) - 2020-09-12",
+      "sanctions": "UKR - 2020/1267 (OJ L298)",
       "aliases": "Larisa AIRAPETYAN;Larisa Leonidovna ZHILKO;Larysa AIRAPETYAN;Larysa AYRAPETYAN;Лариса Леонидовна АЙРАПЕТЯН;Лариса Леонидовна ЖИЛКО;Лариса Леонідівна АЙРАПЕТЯН"
     },
     {
@@ -27862,7 +27844,7 @@
     {
       "name": "Zouheir Al Maghribi",
       "schema": "Person",
-      "sanctions": "TAQA - 36/2011 (OJ L14) - 2011-01-18",
+      "sanctions": "TAQA - 36/2011 (OJ L14)",
       "aliases": "Abderrahmane Al Maghribi;Mohamed Abbattay;Said Bahaji"
     },
     {
@@ -27904,7 +27886,7 @@
     {
       "name": "Yurii Yuryevich NESTERENKO",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Юрий Юрьевич НЕСТЕРЕНКО;Юрій Юрійович НЕСТЄРЕНКО"
     },
     {
@@ -27934,7 +27916,7 @@
     {
       "name": "Mohamad Ghazi JALALI",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Mohammad Ghazi al-Jalali"
     },
     {
@@ -28096,7 +28078,7 @@
     {
       "name": "Abdul Hadi",
       "schema": "Person",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": "Abd Al-Hadi;Abdul Karim;Bukhori;Bukhory;Gun Gun Rusman Gunawan;Rusman Gunawan"
     },
     {
@@ -28234,7 +28216,7 @@
     {
       "name": "Vladislav Vladimirovich ZHUKOV",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Владислав Владимирович ЖУКОВ"
     },
     {
@@ -28258,7 +28240,7 @@
     {
       "name": "Nesrine Bent Zine El Abidine Ben Haj Hamda BEN ALI",
       "schema": "Person",
-      "sanctions": "TUN - 2020/115 (OJ L22) - 2020-01-29",
+      "sanctions": "TUN - 2020/115 (OJ L22)",
       "aliases": ""
     },
     {
@@ -28414,7 +28396,7 @@
     {
       "name": "Usama bin Muhammad bin Awad bin Ladin",
       "schema": "Person",
-      "sanctions": "TAQA - 596/2013 (OJ L172) - 2013-06-24",
+      "sanctions": "TAQA - 596/2013 (OJ L172)",
       "aliases": "Abu Abdallah Abd Al-Hakim;Al Qaqa;Ben Laden Osama;Ben Laden Ossama;Ben Laden Usama;Bin Laden Osama Mohamed Awdh;Bin Laden Usamah Bin Muhammad;Osama bin Ladin;Osama bin Muhammad bin Awad bin Ladin;Shaykh Usama Bin Ladin;Usama Bin Muhammed Bin Awad, Osama Bin Laden;Usama Muhammed Awad Bin Laden;Usama bin Laden;Usama bin Ladin;Usamah Bin Muhammad Bin Ladin"
     },
     {
@@ -28552,13 +28534,13 @@
     {
       "name": "Svetlana Nikolaevna SHABELNIKOVA",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Светлана Николаевна ШАБЕЛЬНИКОВА"
     },
     {
       "name": "Yurii Yuryevich YURYEV",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Юрий Юрьевич ЮРЬЕВ"
     },
     {
@@ -28576,13 +28558,13 @@
     {
       "name": "Sergei Vasilievich BOGATYRENKO",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Sergey Vasilievich BOGATYRENKO;Сергей Васильевич БОГАТЫРЕНКО"
     },
     {
       "name": "Oksana Gennadyevna DOBROREZ",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Оксана Геннадьевна ДОБРОРЕЗ"
     },
     {
@@ -28594,7 +28576,7 @@
     {
       "name": "Artyom Aleksandrovich GORDIENKO",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Артём Александрович ГОРДИЕНКО"
     },
     {
@@ -28768,7 +28750,7 @@
     {
       "name": "Aung Kyaw Zaw",
       "schema": "Person",
-      "sanctions": "MMR - 2019/672 (OJ L114) - 2019-05-01",
+      "sanctions": "MMR - 2019/672 (OJ L114)",
       "aliases": ""
     },
     {
@@ -28780,7 +28762,7 @@
     {
       "name": "Kinda AL-SHAMMAT",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Shmat"
     },
     {
@@ -29002,7 +28984,7 @@
     {
       "name": "Mohammad Ali JAFARI",
       "schema": "Person",
-      "sanctions": "IRN - 2020/510 (OJ L113) - 2020-04-08;IRN - 2022/1010 (OJ L170) - 2008-06-23;SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "IRN - 2020/510 (OJ L113);IRN - 2022/1010 (OJ L170) - 2008-06-23;SYR - 2020/716 (OJ L168)",
       "aliases": "Aziz Jafari;Ja'fari, Aziz;Ja'fari, Mohammad Ali;Jaafari, Aziz;Jafari, Ali;Jafari, Mohammad Ali;Jafari‐Naja‐fabadi, Mohammad Ali;Mohamed Ali JAFARI;Mohammad Ali JA'FARI;Mohammad Ali JAAFARI;Mohammad Ali JAFARI-NAJAFABADI;Mohammad-Ali JAFARI;Mohammed Ali JAFARI;Muhammad Ali JAFARI;محمد علي جعفري"
     },
     {
@@ -29020,7 +29002,7 @@
     {
       "name": "Mohamed Hamcho",
       "schema": "Person",
-      "sanctions": "SYR - 2015/108 (OJ L20) - 2015-01-26;SYR - 2020/716 (OJ L168) - 2015-01-27",
+      "sanctions": "SYR - 2015/108 (OJ L20);SYR - 2020/716 (OJ L168) - 2015-01-27",
       "aliases": "Mohammed HAMCHO;محمد حمشو"
     },
     {
@@ -29128,7 +29110,7 @@
     {
       "name": "Anatoly Vladimirovich SYSOYEV",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Анатолий Владимирович СЫСОЕВ"
     },
     {
@@ -29272,13 +29254,13 @@
     {
       "name": "Yelena Leonidovna DMITRUK",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Елена Леонидовна ДМИТРУК;Олена Леонідівна ДМИТРУК"
     },
     {
       "name": "Aleksei Nikolaevich TIKHOMIROV",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Алексей Николаевич ТИХОМИРОВ"
     },
     {
@@ -29314,7 +29296,7 @@
     {
       "name": "Sergei Sergeevich DOBROVOLSKY",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Сергей Сергеевич ДОБРОВОЛЬСКИЙ"
     },
     {
@@ -29326,7 +29308,7 @@
     {
       "name": "Sergei Valerievich MAKAROV",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Сергей Валериевич МАКАРОВ"
     },
     {
@@ -29348,10 +29330,22 @@
       "aliases": "Ivan Vladimirovich SANAYEV;Ivan Vladimirovitj SANAJEV;Иван Владимирович САНАЕВ"
     },
     {
+      "name": "Герман ПРОКОПИВ",
+      "schema": "Person",
+      "sanctions": "UKR - 2020/1267 (OJ L298) - 2014-04-29",
+      "aliases": "German PROKOPIV;Herman PROKOPIV;Li Van Chol;Герман ПРОКОПІВ;Ли Ван Чоль"
+    },
+    {
       "name": "Inocencio Antonio FIGUEROA ARIZALETA",
       "schema": "Person",
       "sanctions": "VEN - 2025/44 (OJ L10012025) - 2025-01-10",
       "aliases": "Inocencio Antonio FIGUEROA ARIZALETAN;Inocencio Antonio FIGUEROA ARIZALETAS"
+    },
+    {
+      "name": "Akin KOCAK",
+      "schema": "Person",
+      "sanctions": "UKR - 2025/2588 (OJ L202502588) - 2025-12-15",
+      "aliases": "Etibar EYYUB"
     },
     {
       "name": "Vladimirovich DVORKOVICH",
@@ -29362,7 +29356,7 @@
     {
       "name": "Zakariya Essabar",
       "schema": "Person",
-      "sanctions": "TAQA - 597/2011 (OJ L162) - 2011-06-21",
+      "sanctions": "TAQA - 597/2011 (OJ L162)",
       "aliases": "Zakarya Essabar"
     },
     {
@@ -29542,7 +29536,7 @@
     {
       "name": "Anatoly Mkanovich AVIDZBA",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Анатолий Мканович АВИДЗБА"
     },
     {
@@ -29758,13 +29752,13 @@
     {
       "name": "Ibrahim Salih Mohammed AL-YACOUB",
       "schema": "Person",
-      "sanctions": "TERR - 2025/206 (L 202500206) - 2025-02-01",
+      "sanctions": "TERR - 2025/206 (L 202500206)",
       "aliases": "Ibrahim Salih Mohamed AL-YACUB"
     },
     {
       "name": "Abdelkarim Hussein Mohamed AL-NASSER",
       "schema": "Person",
-      "sanctions": "TERR - 2025/206 (L 202500206) - 2025-02-01",
+      "sanctions": "TERR - 2025/206 (L 202500206)",
       "aliases": "Abdelkarim Huseyn Mohamed AL-NASSER"
     },
     {
@@ -30010,7 +30004,7 @@
     {
       "name": "Sergey Gennadyievich ARBUZOV",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Serhiy Hennadiyovych ARBUZOV;Сергей Геннадьевич АРБУЗОВ;Сергій Геннадійович АРБУЗОВ"
     },
     {
@@ -30094,7 +30088,7 @@
     {
       "name": "Vladimir Petrovich KONONOV",
       "schema": "Person",
-      "sanctions": "UKR - 2020/1267 (OJ L298) - 2020-09-12",
+      "sanctions": "UKR - 2020/1267 (OJ L298)",
       "aliases": "Tsar;Volodymyr Petrovych KONONOV;Владимир Петровнч КОНОНОВ;Володимир Петрович КОНОНОВ"
     },
     {
@@ -30184,7 +30178,7 @@
     {
       "name": "Lubana MUSHAWEH",
       "schema": "Person",
-      "sanctions": "SYR - 2020/1505 (OJ L342I) - 2020-10-16;SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/1505 (OJ L342I) - 2020-10-16;SYR - 2020/716 (OJ L168)",
       "aliases": "Loubana MOUCHAWEH;Loubana Mshaweh;Lubana MOUCHAWEH;Lubana MSHAWWEH;Lubana MUSHAWWEH;Lubana Mshaweh;Lubanah MSHAWEH;Lubanah MSHAWWEH;Lubanah MUSHAWEH;Lubanah MUSHAWWEH;لبانة مشوح"
     },
     {
@@ -30442,7 +30436,7 @@
     {
       "name": "Mohammed Omar Ghulam Nabi",
       "schema": "Person",
-      "sanctions": "AFG - 2018/648 (OJ L108) - 2000-04-12;TAQA - 1239/2007 (OJ L280) - 2007-10-23",
+      "sanctions": "AFG - 2018/648 (OJ L108) - 2000-04-12;TAQA - 1239/2007 (OJ L280)",
       "aliases": "Mohammed Omar"
     },
     {
@@ -30454,7 +30448,7 @@
     {
       "name": "Fateh Najm Eddine Farraj",
       "schema": "Person",
-      "sanctions": "TAQA - 2016/47 (OJ L12) - 2016-01-19",
+      "sanctions": "TAQA - 2016/47 (OJ L12)",
       "aliases": "Faraj Ahmad Najmuddin;Mullah Krekar;Najmuddin Faraj Ahmad"
     },
     {
@@ -30472,7 +30466,7 @@
     {
       "name": "Vasilina Vasilyevna KULIYEVA",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Василина Васильевна КУЛИЕВА"
     },
     {
@@ -30676,7 +30670,7 @@
     {
       "name": "Viktor Ivanovych Ratushniak",
       "schema": "Person",
-      "sanctions": "UKR - 2019/352 (OJ L64) - 2019-03-05",
+      "sanctions": "UKR - 2019/352 (OJ L64)",
       "aliases": "Віктор Іванович Ратушняк"
     },
     {
@@ -30766,7 +30760,7 @@
     {
       "name": "Zine El Abidine Ben Haj Hamda Ben Haj Hassen BEN ALI",
       "schema": "Person",
-      "sanctions": "TUN - 2026/238 (OJ L202600238) - 2026-01-30",
+      "sanctions": "TUN - 2026/238 (OJ L202600238)",
       "aliases": ""
     },
     {
@@ -31144,7 +31138,7 @@
     {
       "name": "Saqar Al Jadawi",
       "schema": "Person",
-      "sanctions": "TAQA - 110/2010 (OJ L36) - 2010-02-05",
+      "sanctions": "TAQA - 110/2010 (OJ L36)",
       "aliases": "Salem Ahmed Salem Hamdan;Salim Ahmad Salim Hamdan;Saqar Aljawadi;Saqr Al-Jaddawi"
     },
     {
@@ -31348,7 +31342,7 @@
     {
       "name": "Akhmed Rajapovich Chataev",
       "schema": "Person",
-      "sanctions": "TAQA - 2016/47 (OJ L12) - 2016-01-19",
+      "sanctions": "TAQA - 2016/47 (OJ L12)",
       "aliases": "Akhmad Shishani;David Mayer;Elmir Sene;Odnorukiy"
     },
     {
@@ -31792,7 +31786,7 @@
     {
       "name": "Abdullah Ahmed Abdullah El Alfi",
       "schema": "Person",
-      "sanctions": "TAQA - 2145/2004 (OJ L370) - 2004-12-15",
+      "sanctions": "TAQA - 2145/2004 (OJ L370)",
       "aliases": "Abu Mariam;Abu Mohamed Al-Masri;Saleh"
     },
     {
@@ -31828,7 +31822,7 @@
     {
       "name": "Aleksandr Yurievich TIMOFEEV",
       "schema": "Person",
-      "sanctions": "UKR - 2020/398 (OJ L78) - 2020-03-14",
+      "sanctions": "UKR - 2020/398 (OJ L78)",
       "aliases": "Oleksandr Yuriyovych TYMOFEYEV;Александр Юрьевич ТИМОФЕЕВ;Олександр Юрійович ТИМОФЕЄВ"
     },
     {
@@ -32074,7 +32068,7 @@
     {
       "name": "Belhassen Ben Mohamed Ben Rhouma TRABELSI",
       "schema": "Person",
-      "sanctions": "TUN - 2026/238 (OJ L202600238) - 2026-01-30",
+      "sanctions": "TUN - 2026/238 (OJ L202600238)",
       "aliases": ""
     },
     {
@@ -32092,7 +32086,7 @@
     {
       "name": "Salwwan Samir",
       "schema": "Person",
-      "sanctions": "TERR - 2025/206 (L 202500206) - 2025-02-01",
+      "sanctions": "TERR - 2025/206 (L 202500206)",
       "aliases": "Garbaya Ahmed;Hasan Izz AL-DIN;Izz Hasan AL-DIN;Sa’id"
     },
     {
@@ -32332,7 +32326,7 @@
     {
       "name": "Mohamed Imed Ben Mohamed Naceur Ben Mohamed TRABELSI",
       "schema": "Person",
-      "sanctions": "TUN - 2026/238 (OJ L202600238) - 2026-01-30",
+      "sanctions": "TUN - 2026/238 (OJ L202600238)",
       "aliases": ""
     },
     {
@@ -32368,7 +32362,7 @@
     {
       "name": "Abd al-Hadi al-Ansari",
       "schema": "Person",
-      "sanctions": "TAQA - 2016/13 (OJ L4/10) - 2016-01-07",
+      "sanctions": "TAQA - 2016/13 (OJ L4/10)",
       "aliases": "Abd al-Hadi al-Iraqi;Abd al-Muhayman;Abdal Al-Hadi Al-Iraqi;Abdul Hadi Arif Ali;Abdul Hadi al-Taweel;Abu Abdallah;Abu Ayub;Nashwan Abd Al-Razzaq Abd Al-Baqi;Omar Uthman Mohammed"
     },
     {
@@ -32392,7 +32386,7 @@
     {
       "name": "Bin Khalid Fahd Bin Abdallah",
       "schema": "Person",
-      "sanctions": "TERR - 2025/206 (L 202500206) - 2025-02-01",
+      "sanctions": "TERR - 2025/206 (L 202500206)",
       "aliases": "Ali Salem;Bin Khalid Fahd Bin Adballah;Henin Ashraf Refaat Nabith;Khalid Sheikh MOHAMMED;Wadood Khalid Abdul;Wadood Khalid Adbul"
     },
     {
@@ -32422,7 +32416,7 @@
     {
       "name": "Ahmed, Abubakar Khalfan",
       "schema": "Person",
-      "sanctions": "TAQA - 1001/2010 (OJ L290) - 2010-11-05",
+      "sanctions": "TAQA - 1001/2010 (OJ L290)",
       "aliases": "Abubakary Khalfan Ahmed Ghailani;Ahmad Khalafan Ghilani;Ahmad, Abu Bakr;Ahmed Ghailani;Ahmed Khalfan Ghailani;Ahmed Tanzanianul;Ahmed The Tanzanian;Ahmed el Tanzano;Ahmed le Tanzanien;Ahmed, A;Ahmed, Abubakar;Ahmed, Abubakar K.;Ahmed, Abubakary K.;Ahmed, Ahmed Khalfan;Al Tanzani, Ahmad;Ali, Ahmed Khalfan;Bakr, Abu;Foopie;Fupi;Haytham al-Kini;Hussein, Mahafudh Abubakar Ahmed Abdallah;Khabar, Abu;Khalfan, Ahmed;Mohammed, Shariff Omar"
     },
     {
@@ -32440,7 +32434,7 @@
     {
       "name": "Aboud Rogo Mohammed",
       "schema": "Person",
-      "sanctions": "SOM - 2017/395 (OJ L60) - 2017-03-08",
+      "sanctions": "SOM - 2017/395 (OJ L60)",
       "aliases": "Aboud Mohammad Rogo;Aboud Mohammed Rogo;Aboud Rogo Mohamed;Aboud Rogo Muhammad;Aboud Seif Rogo;Sheikh Aboud Rogo"
     },
     {
@@ -32470,7 +32464,7 @@
     {
       "name": "Fahd Mohamed Sakher Ben Moncef Ben Mohamed Hfaiez MATERI",
       "schema": "Person",
-      "sanctions": "TUN - 2020/115 (OJ L22) - 2020-01-29",
+      "sanctions": "TUN - 2020/115 (OJ L22)",
       "aliases": ""
     },
     {
@@ -32494,13 +32488,13 @@
     {
       "name": "Mustafa Kamel Mustafa",
       "schema": "Person",
-      "sanctions": "TAQA - 914/2014 (OJ L248) - 2014-08-21",
+      "sanctions": "TAQA - 914/2014 (OJ L248)",
       "aliases": "Abu Hamza;Abu Hamza Al-Masri;Adam Ramsey Eaman;Al-Misri Abu Hamza;Kamel Mustapha Mustapha;Mostafa Kamel Mostafa;Mostafa Kamel Mostafa Ibrahim;Mustapha Kamel Mustapha"
     },
     {
       "name": "Abu Umar Umar",
       "schema": "Person",
-      "sanctions": "TAQA - 731/2013 (OJ L203) - 2013-07-29",
+      "sanctions": "TAQA - 731/2013 (OJ L203)",
       "aliases": "Abu Ismail;Abu Omar Abu Umar;Abu Qatada Al-Filistini;Abu Umr Takfiri;Al-Samman Uthman;Omar Mahmoud Uthman;Omar Mohammed Othman;Umar Uthman"
     },
     {
@@ -32554,7 +32548,7 @@
     {
       "name": "Mohamed Slim Ben Mohamed Hassen Ben Salah CHIBOUB",
       "schema": "Person",
-      "sanctions": "TUN - 2026/238 (OJ L202600238) - 2026-01-30",
+      "sanctions": "TUN - 2026/238 (OJ L202600238)",
       "aliases": ""
     },
     {
@@ -32920,7 +32914,7 @@
     {
       "name": "Arkady Viktorovich BAKHIN",
       "schema": "Person",
-      "sanctions": "UKR - 2020/398 (OJ L78) - 2020-03-14",
+      "sanctions": "UKR - 2020/398 (OJ L78)",
       "aliases": "Аркадий Викторович БАХИН"
     },
     {
@@ -33106,7 +33100,7 @@
     {
       "name": "Jamil AL-HASSAN",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Jameel AL-HASSAN;Jameel HASSAN;Jamil HASSAN;جميل حسن"
     },
     {
@@ -33166,7 +33160,7 @@
     {
       "name": "Александр Викторович ГАЛКИН",
       "schema": "Person",
-      "sanctions": "UKR - 2020/398 (OJ L78) - 2020-03-14",
+      "sanctions": "UKR - 2020/398 (OJ L78)",
       "aliases": "Aleksandr Viktorovich GALKIN"
     },
     {
@@ -33766,7 +33760,7 @@
     {
       "name": "Serhiy Vitaliyovich KURCHENKO",
       "schema": "Person",
-      "sanctions": "UKR - 2019/352 (OJ L64) - 2019-03-05;UKR - 2022/658 (OJ L120) - 2022-04-21",
+      "sanctions": "UKR - 2019/352 (OJ L64);UKR - 2022/658 (OJ L120) - 2022-04-21",
       "aliases": "Serhij Vitalijovytj KURTJENKO;Serhiy Vitalyovych Kurchenko;Сергiй Вiталiйович КУРЧЕНКО;Сергей Витальевич КУРЧЕНКО;Сергій Віталійович Курченко"
     },
     {
@@ -33838,7 +33832,7 @@
     {
       "name": "Konstantin Valerevich MALOFEEV",
       "schema": "Person",
-      "sanctions": "UKR - 2020/398 (OJ L78) - 2020-03-14",
+      "sanctions": "UKR - 2020/398 (OJ L78)",
       "aliases": "Константин Валерьевич МАЛОФЕЕВ"
     },
     {
@@ -34462,7 +34456,7 @@
     {
       "name": "Bashar AL-ASSAD",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "بشارالاسد"
     },
     {
@@ -34660,7 +34654,7 @@
     {
       "name": "Mounir El Motassadeq",
       "schema": "Person",
-      "sanctions": "TAQA - 36/2011 (OJ L14) - 2011-01-18",
+      "sanctions": "TAQA - 36/2011 (OJ L14)",
       "aliases": "Mounir El Moutassadeq"
     },
     {
@@ -34834,7 +34828,7 @@
     {
       "name": "Bushra AL-ASSAD",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Bouchra Al Assad;Bushra Shawkat;بشرى الأسد"
     },
     {
@@ -34882,7 +34876,7 @@
     {
       "name": "Abdul Hakim al Hashim Murad",
       "schema": "Person",
-      "sanctions": "TAQA - 577/2011 (OJ L159) - 2011-06-16",
+      "sanctions": "TAQA - 577/2011 (OJ L159)",
       "aliases": "Abdul Hakim Ali Hashim Murad;Abdul Hakim Ali al-Hashem Murad;Abdul Hakim Hasim Murad;Abdul Hakim MURAD;Saeed Ahmed;Saeed Akman"
     },
     {
@@ -34894,7 +34888,7 @@
     {
       "name": "Abdul Rahman Said Yasin",
       "schema": "Person",
-      "sanctions": "TAQA - 866/2003 (OJ L124) - 2003-05-19",
+      "sanctions": "TAQA - 866/2003 (OJ L124)",
       "aliases": "Abdul Rahman S. Taha;Abdul Rahman S. Taher;Abdul Rahman Yasin;Aboud Yasin"
     },
     {
@@ -34924,7 +34918,7 @@
     {
       "name": "Adnan Abdou AL-SEKHNI",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Adnan Abdo AL SIKHNY;Adnan Abdo AL-SEKHNI;Adnan Abdo AL-SEKHNY;Adnan Abdo AL-SIKHNI;Adnan Abdou AL SIKHNY;Adnan Abdou AL-SEKHNY;Adnan Abdou AL-SIKHNI;عدنان عبدو السخني"
     },
     {
@@ -34954,7 +34948,7 @@
     {
       "name": "Aleksandr Akimovich KARAMAN",
       "schema": "Person",
-      "sanctions": "UKR - 2020/398 (OJ L78) - 2020-03-14",
+      "sanctions": "UKR - 2020/398 (OJ L78)",
       "aliases": "Alexandru CARAMAN;Александр Акимович КАРАМАН"
     },
     {
@@ -34972,7 +34966,7 @@
     {
       "name": "Abd Al-Aziz al-Masri",
       "schema": "Person",
-      "sanctions": "TAQA - 34/2012 (OJ L15) - 2012-01-17",
+      "sanctions": "TAQA - 34/2012 (OJ L15)",
       "aliases": "Ali Salim;Ali Sayyid Muhamed Mustafa Bakri"
     },
     {
@@ -35122,7 +35116,7 @@
     {
       "name": "Maung Maung Soe",
       "schema": "Person",
-      "sanctions": "MMR - 2019/672 (OJ L114) - 2019-05-01",
+      "sanctions": "MMR - 2019/672 (OJ L114)",
       "aliases": ""
     },
     {
@@ -35656,7 +35650,7 @@
     {
       "name": "Assadollah ASSADI",
       "schema": "Person",
-      "sanctions": "TERR - 2025/206 (L 202500206) - 2025-02-01",
+      "sanctions": "TERR - 2025/206 (L 202500206)",
       "aliases": "Assadollah Asadi"
     },
     {
@@ -35692,7 +35686,7 @@
     {
       "name": "Hani al-Sayyid El Sebai",
       "schema": "Person",
-      "sanctions": "TAQA - 97/2012 (OJ L35) - 2012-02-06",
+      "sanctions": "TAQA - 97/2012 (OJ L35)",
       "aliases": "Abu Akram;Abu Karim;Abu Tusnin;El-Sababt;Hani Al-Sayyid Al-Sebai Yusif;Hani El Sayyed Elsebai Yusef;Hani Elsayed Youssef;Hani Yousef Al-Sebai;Hani Youssef;Hani Yusef;Hani al-Sayyid Al Siba’i;Hani al-Sayyid Al-Sabai;Hani al-Sayyid El Sabaay;Hany Youseff"
     },
     {
@@ -35884,7 +35878,7 @@
     {
       "name": "Doku Khamatovich Umarov",
       "schema": "Person",
-      "sanctions": "TAQA - 2015/64 (OJ L11) - 2015-01-17",
+      "sanctions": "TAQA - 2015/64 (OJ L11)",
       "aliases": "Doku Chamatowicz Umarow;Doku Hamatovič Umarov;Lom-ali Butaev;Lom-ali Butayev;Доку Хаматович Умаров"
     },
     {
@@ -36046,7 +36040,7 @@
     {
       "name": "Andrei Olegovich SHIPITSIN",
       "schema": "Person",
-      "sanctions": "UKR - 2020/1267 (OJ L298) - 2020-09-12",
+      "sanctions": "UKR - 2020/1267 (OJ L298)",
       "aliases": "Андрей Олегович ШИПИЦИН"
     },
     {
@@ -36394,7 +36388,7 @@
     {
       "name": "Aleksey Mikhailovich SALYAEV",
       "schema": "Person",
-      "sanctions": "UKR - 2020/1267 (OJ L298) - 2020-09-12",
+      "sanctions": "UKR - 2020/1267 (OJ L298)",
       "aliases": "Aleksey Mikhailovich SALYAYEV;Алексей Михайлович САЛЯЕВ"
     },
     {
@@ -36694,7 +36688,7 @@
     {
       "name": "Ramzi Mohamed Abdullah Binalshibh",
       "schema": "Person",
-      "sanctions": "TAQA - 36/2011 (OJ L14) - 2011-01-18",
+      "sanctions": "TAQA - 36/2011 (OJ L14)",
       "aliases": "Abu Ubaydah;Mohamed Ali Abdullah Bawazir;Ramsi Mohamed Abdullah Binalshibh;Ramzi Bin Al Shibh;Ramzi Binalshib;Ramzi Mohamed Abdellah Omar;Ramzi Mohamed Abdellah Omar Hassan Alassiri;Ramzi Mohamed Abdullah Binalsheidah;Ramzi Mohammed Abdullah Binalshibh;Ramzi Omar;\"Umar Muhammad \"\"Abdallah Ba\"\" Amar\""
     },
     {
@@ -36718,7 +36712,7 @@
     {
       "name": "Mafouz Walad Al-Walid",
       "schema": "Person",
-      "sanctions": "TAQA - 597/2011 (OJ L162) - 2011-06-21",
+      "sanctions": "TAQA - 597/2011 (OJ L162)",
       "aliases": "Abu Hafs Mauretańczyk;Abu Hafs a mauritániai;Abu Hafs de Mauritaniër;Abu Hafs el Mauritano;Abu Hafs il Mauritano;Abu Hafs il-Mawritani;Abu Hafs the Mauritanian;Khalid Al-Shanqiti;Mahfouz Ould Al-Walid"
     },
     {
@@ -36778,7 +36772,7 @@
     {
       "name": "Mohamed Dib Zeitun",
       "schema": "Person",
-      "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
+      "sanctions": "SYR - 2020/716 (OJ L168)",
       "aliases": "Mohammed Dib Zeitoun;Muhammad Dib ZAYTUN;محمد ديب زيتون"
     },
     {
@@ -36952,7 +36946,7 @@
     {
       "name": "Radulan Sahiron",
       "schema": "Person",
-      "sanctions": "TAQA - 2017/1773 (OJ L251) - 2017-09-30",
+      "sanctions": "TAQA - 2017/1773 (OJ L251)",
       "aliases": "Commander Putol;Radulan Sahirun;Radulan Sajirun;Radullan Sahiron"
     },
     {
@@ -37000,7 +36994,7 @@
     {
       "name": "Omar El Mouhajer",
       "schema": "Person",
-      "sanctions": "TAQA - 2015/64 (OJ L11) - 2015-01-17",
+      "sanctions": "TAQA - 2015/64 (OJ L11)",
       "aliases": "Saber;Sami Ben Khamis Ben Saleh Elsseid"
     },
     {
@@ -37150,7 +37144,7 @@
     {
       "name": "Abdul Reza SHAHLAI",
       "schema": "Person",
-      "sanctions": "TERR - 2025/206 (L 202500206) - 2025-02-01",
+      "sanctions": "TERR - 2025/206 (L 202500206)",
       "aliases": "Abd-al Reza Shalai;Abdol Reza Shala'i;Abdolreza Shahla'i;Abdorreza Shahlai;Abdul-Reza Shahlaee;Haj Yusef;Haji Yusif;Hajj Yusef;Hajji Yasir;Hajji Yusif;Yusuf Abu-al-Karkh"
     },
     {
@@ -37210,7 +37204,7 @@
     {
       "name": "Se Bong Paek",
       "schema": "Person",
-      "sanctions": "PRK - 2017/993 (OJ L149) - 2017-06-14;PRK - 2022/1503 (OJ L235) - 2017-06-02",
+      "sanctions": "PRK - 2017/993 (OJ L149);PRK - 2022/1503 (OJ L235) - 2017-06-02",
       "aliases": "Se Pong Paek;Se-bong PAEK"
     },
     {
@@ -37312,7 +37306,7 @@
     {
       "name": "Aleksey Vladimirovich SHATOKHIN",
       "schema": "Person",
-      "sanctions": "UKR - 2020/1267 (OJ L298) - 2020-09-12",
+      "sanctions": "UKR - 2020/1267 (OJ L298)",
       "aliases": "Алексей Владимирович ШАТОХИН"
     },
     {
@@ -37390,13 +37384,13 @@
     {
       "name": "Mohamed Mourad Ben Mohamed Ben Rehouma TRABELSI",
       "schema": "Person",
-      "sanctions": "TUN - 2026/238 (OJ L202600238) - 2026-01-30",
+      "sanctions": "TUN - 2026/238 (OJ L202600238)",
       "aliases": ""
     },
     {
       "name": "Moncef Ben Mohamed Ben Rhouma TRABELSI",
       "schema": "Person",
-      "sanctions": "TUN - 2026/238 (OJ L202600238) - 2026-01-30",
+      "sanctions": "TUN - 2026/238 (OJ L202600238)",
       "aliases": ""
     },
     {
@@ -37438,7 +37432,7 @@
     {
       "name": "Abu Zoubair",
       "schema": "Person",
-      "sanctions": "TERR - 2025/206 (L 202500206) - 2025-02-01",
+      "sanctions": "TERR - 2025/206 (L 202500206)",
       "aliases": "Abu Zubair;Mohammed BOUYERI;Sobiar"
     },
     {
@@ -37582,7 +37576,7 @@
     {
       "name": "Oleg Viktorovich NOVITSKY",
       "schema": "Person",
-      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-06-15",
+      "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Олег Викторович НОВИЦКИЙ"
     },
     {
