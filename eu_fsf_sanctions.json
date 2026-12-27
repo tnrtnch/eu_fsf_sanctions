@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T08:00:44.474468+00:00",
+  "generated_at": "2026-12-27T08:01:10.094236+00:00",
   "items": [
     {
       "name": "OJSC EHMZ named after N. D. Zelinsky",
@@ -5598,12 +5598,6 @@
       "schema": "Organization",
       "sanctions": "UKR - 2026/2281 (OJ L202602281) - 2026-10-12",
       "aliases": "Акционерное общество концерн радиостроения вега"
-    },
-    {
-      "name": "Semyon Alexeyevich MASHKAUTSAN",
-      "schema": "Person",
-      "sanctions": "UKR - 2024/753 (OJ L23022024) - 2024-02-23",
-      "aliases": "Salah MASHKAUTSAN;Semjon Maškaucan;Салах Алексеевич МАШКАУЦАН;Семен Алексеевич МАШКАУЦАН"
     },
     {
       "name": "Aktsionernoe obschestvo Uralplastik",
@@ -23954,12 +23948,6 @@
       "aliases": ""
     },
     {
-      "name": "Yuriy Anatolevich PODALINSKIY",
-      "schema": "Person",
-      "sanctions": "UKR - 2026/2281 (OJ L202602281) - 2026-10-12",
-      "aliases": "Юрий Анатольевич ПОДАЛИНСКИЙ"
-    },
-    {
       "name": "Joint Stock Company “Black Sea Development and Reconstruction Bank”",
       "schema": "Organization",
       "sanctions": "UKR - 2025/389 (OJ L24022025) - 2025-02-24",
@@ -29574,12 +29562,6 @@
       "schema": "Person",
       "sanctions": "UKR - 2026/2292 (OJ L202602292) - 2026-10-12",
       "aliases": "Рамиль Линарович ЗАМАЛЕТДИНОВ"
-    },
-    {
-      "name": "Wilson JOSEPH",
-      "schema": "Person",
-      "sanctions": "HTI - 2024/291 (OJ L15012024) - 2023-12-08",
-      "aliases": "Lanmo San Jou"
     },
     {
       "name": "Aktsionernoe obschestvo Tsentr sudoremonta Dalzavod",
@@ -37766,6 +37748,12 @@
       "aliases": "Константин Игоревич ДОМОГАЦКИЙ"
     },
     {
+      "name": "Yuriy Anatolevich PODALINSKIY",
+      "schema": "Person",
+      "sanctions": "UKR - 2026/2281 (OJ L202602281) - 2026-10-12",
+      "aliases": "Юрий Анатольевич ПОДАЛИНСКИЙ"
+    },
+    {
       "name": "Viktor Fedorovich TAGUNOV",
       "schema": "Person",
       "sanctions": "UKR - 2026/2281 (OJ L202602281) - 2026-10-12",
@@ -38028,6 +38016,12 @@
       "schema": "Person",
       "sanctions": "SYR - 2020/716 (OJ L168) - 2020-05-30",
       "aliases": "Wafeeq NASSER;وفيق ناصر"
+    },
+    {
+      "name": "Semyon Alexeyevich MASHKAUTSAN",
+      "schema": "Person",
+      "sanctions": "UKR - 2024/753 (OJ L23022024) - 2024-02-23",
+      "aliases": "Salah MASHKAUTSAN;Semjon Maškaucan;Салах Алексеевич МАШКАУЦАН;Семен Алексеевич МАШКАУЦАН"
     },
     {
       "name": "Saleh AL-ABDULLAH",
@@ -38598,6 +38592,12 @@
       "schema": "Person",
       "sanctions": "HTI - 2025/1433 (OJ L202501433) - 2025-07-15",
       "aliases": "Jeff;Jeff LAROSE;Taliban"
+    },
+    {
+      "name": "Wilson JOSEPH",
+      "schema": "Person",
+      "sanctions": "HTI - 2024/291 (OJ L15012024) - 2023-12-08",
+      "aliases": "Lanmo San Jou"
     },
     {
       "name": "Vladimirovich DVORKOVICH",
