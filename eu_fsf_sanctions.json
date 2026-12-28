@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T08:01:10.094236+00:00",
+  "generated_at": "2026-12-28T09:09:17.635615+00:00",
   "items": [
     {
       "name": "OJSC EHMZ named after N. D. Zelinsky",
@@ -6306,12 +6306,6 @@
       "schema": "Person",
       "sanctions": "UKR - 2026/2281 (OJ L202602281) - 2026-10-12",
       "aliases": "Сергей Сергеевич ЖЕРДЕВ"
-    },
-    {
-      "name": "PAK In Su",
-      "schema": "Person",
-      "sanctions": "PRK - 2022/1331 (OJ L201) - 2018-01-22",
-      "aliases": "Daniel Pak;박인수"
     },
     {
       "name": "Vladimir Nikolaevich ANDREEV",
@@ -14526,12 +14520,6 @@
       "schema": "Organization",
       "sanctions": "UKR - 2023/571 (OJ L75 I) - 2018-07-31",
       "aliases": "Akcinė bendrovė „Zaliv Shipyard“;Brodogradilište JSC Zaliv Shipyard;Delniška družba Ladjedelnica Zaliv;El astillero JSC Zaliv;Scheepswerf JSC Zaliv;stocznia JSC Zaliv;Ναυπηγείο JSC Zaliv;Корабостроителен завод „Залив“;Судостроительный завод 'Залив'"
-    },
-    {
-      "name": "Sergey Vladimirovich PAVLOV",
-      "schema": "Person",
-      "sanctions": "UKR - 2026/2281 (OJ L202602281) - 2026-10-12",
-      "aliases": "Сергей Владимирович ПАВЛОВ"
     },
     {
       "name": "Limited Liability Company “Plant of Special Equipment”",
@@ -37370,6 +37358,12 @@
       "aliases": "Роза Петровна ИВАНОВА"
     },
     {
+      "name": "Sergey Vladimirovich PAVLOV",
+      "schema": "Person",
+      "sanctions": "UKR - 2026/2281 (OJ L202602281) - 2026-10-12",
+      "aliases": "Сергей Владимирович ПАВЛОВ"
+    },
+    {
       "name": "Galina Evgenyevna PUMPYANSKAYA",
       "schema": "Person",
       "sanctions": "UKR - 2025/527 (OJ L202500527) - 2022-03-09",
@@ -37674,6 +37668,12 @@
       "schema": "Person",
       "sanctions": "BLR - 2021/997 (OJ L219I) - 2021-06-21",
       "aliases": "Sergej Viktorovitj SJATILO;Siarhei Viktaravich SHATSILA;Siarhej Viktaravitj SJATSILA;Сергей Викторович ШАТИЛО;Сяргей Віктаравіч ШАЦІЛА"
+    },
+    {
+      "name": "PAK In Su",
+      "schema": "Person",
+      "sanctions": "PRK - 2022/1331 (OJ L201) - 2018-01-22",
+      "aliases": "Daniel Pak;박인수"
     },
     {
       "name": "Michel RUKUNDA",
