@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:09:17.635615+00:00",
+  "generated_at": "2026-12-29T08:59:14.187042+00:00",
   "items": [
     {
       "name": "OJSC EHMZ named after N. D. Zelinsky",
@@ -30770,12 +30770,6 @@
       "aliases": ""
     },
     {
-      "name": "Ali SALEHI",
-      "schema": "Person",
-      "sanctions": "IRN - 2025/776 (OJ L202500776) - 2025-04-14",
-      "aliases": ""
-    },
-    {
       "name": "Mohammad Barzan Ibrahim Hasan Al-Tikriti",
       "schema": "Person",
       "sanctions": "IRQ - 924/2004 (OJ L163) - 2004-04-29",
@@ -37847,6 +37841,12 @@
       "name": "Ismail Barhoum",
       "schema": "Person",
       "sanctions": "HAM - 2024/1838 (OJ L28062023) - 2024-06-28",
+      "aliases": ""
+    },
+    {
+      "name": "Ali SALEHI",
+      "schema": "Person",
+      "sanctions": "IRN - 2025/776 (OJ L202500776) - 2025-04-14",
       "aliases": ""
     },
     {
